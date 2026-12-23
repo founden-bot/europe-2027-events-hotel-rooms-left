@@ -1,13 +1,14 @@
 # Which hotels still have a room for Europe's big dates of 2027
 
-39 fairs, congresses, matches and festivals of 2027, and how many of the small hotels nearest to each still had a room for its nights, fewest first.
+44 fairs, congresses, matches and festivals of 2027, and how many of the small hotels nearest to each still had a room for its nights, fewest first.
 
-**On 23 Dec 2026 we opened 425 hotel pages one by one: 303 hotels had a room, 122 did not.**
+**On 23 Dec 2026 we opened 486 hotel pages one by one: 339 hotels had a room, 147 did not.**
 
 | Event | City | Dates | Nights looked up | Hotels with a room |
 |---|---|---|---|---|
 | [Total solar eclipse 2027](https://boutiqo.co/events/solar-eclipse-marbella) | Marbella | 2 Aug 2027 | 1 to 3 Aug 2027 | none of 11 |
 | [Total solar eclipse 2027](https://boutiqo.co/events/solar-eclipse-malaga) | Malaga | 2 Aug 2027 | 1 to 3 Aug 2027 | 1 of 11 |
+| [Cosmoprof Bologna 2027](https://boutiqo.co/events/cosmoprof-bologna) | Bologna | 18 to 21 Mar 2027 | 17 to 20 Mar 2027 | 3 of 21 |
 | [Champions League final 2027](https://boutiqo.co/events/champions-league-final-madrid) | Madrid | 5 Jun 2027 | 4 to 6 Jun 2027 | 2 of 12 |
 | [Basel Fasnacht 2027](https://boutiqo.co/events/basel-fasnacht) | Basel | 15 to 18 Feb 2027 | 14 to 18 Feb 2027 | 4 of 11 |
 | [Salone del Mobile 2027](https://boutiqo.co/events/salone-del-mobile-milan) | Milan | 13 to 18 Apr 2027 | 12 to 15 Apr 2027 | 4 of 11 |
@@ -22,11 +23,14 @@
 | [Six Nations in Edinburgh 2027](https://boutiqo.co/events/six-nations-edinburgh-2027) | Edinburgh | 6 Feb to 5 Mar 2027 | 5 to 7 Mar 2027 | 8 of 12 |
 | [Watches and Wonders 2027](https://boutiqo.co/events/watches-and-wonders-geneva) | Geneva | 5 to 11 Apr 2027 | 8 to 11 Apr 2027 | 8 of 12 |
 | [ISE Barcelona 2027](https://boutiqo.co/events/ise-barcelona) | Barcelona | 2 to 5 Feb 2027 | 1 to 4 Feb 2027 | 8 of 11 |
+| [Milan Fashion Week 2027](https://boutiqo.co/events/milan-fashion-week) | Milan | 23 Feb to 1 Mar 2027 | 23 to 27 Feb 2027 | 8 of 11 |
 | [Semana Santa 2027](https://boutiqo.co/events/semana-santa-seville) | Seville | 21 to 28 Mar 2027 | 24 to 28 Mar 2027 | 8 of 11 |
 | [Oktoberfest 2027](https://boutiqo.co/events/oktoberfest-munich) | Munich | 18 Sep to 3 Oct 2027 | 17 to 20 Sep 2027 | 8 of 11 |
 | [Pitti Uomo January 2027](https://boutiqo.co/events/pitti-uomo-florence) | Florence | 12 to 15 Jan 2027 | 11 to 14 Jan 2027 | 9 of 12 |
 | [FITUR 2027](https://boutiqo.co/events/fitur-madrid) | Madrid | 20 to 24 Jan 2027 | 19 to 22 Jan 2027 | 9 of 12 |
 | [Six Nations in Dublin 2027](https://boutiqo.co/events/six-nations-dublin-2027) | Dublin | 5 Feb to 13 Mar 2027 | 5 to 7 Feb 2027 | 9 of 12 |
+| [ECR 2027 (European Congress of Radiology)](https://boutiqo.co/events/ecr-radiology-congress-vienna) | Vienna | 3 to 7 Mar 2027 | 2 to 6 Mar 2027 | 7 of 9 |
+| [Seafood Expo Global 2027](https://boutiqo.co/events/seafood-expo-global-barcelona) | Barcelona | 20 to 22 Apr 2027 | 19 to 22 Apr 2027 | 7 of 9 |
 | [King's Day 2027](https://boutiqo.co/events/kings-day-amsterdam) | Amsterdam | 26 to 27 Apr 2027 | 25 to 28 Apr 2027 | 7 of 9 |
 | [Cologne Carnival 2027](https://boutiqo.co/events/cologne-carnival) | Cologne | 4 to 9 Feb 2027 | 6 to 9 Feb 2027 | 8 of 10 |
 | [St. Patrick's Festival 2027](https://boutiqo.co/events/st-patricks-festival-dublin) | Dublin | 13 to 17 Mar 2027 | 15 to 18 Mar 2027 | 8 of 10 |
@@ -42,6 +46,7 @@
 | [Stockholm Furniture Fair 2027](https://boutiqo.co/events/stockholm-furniture-fair) | Stockholm | 9 to 12 Feb 2027 | 8 to 12 Feb 2027 | 10 of 10 |
 | [Berlinale 2027](https://boutiqo.co/events/berlinale-berlin) | Berlin | 10 to 21 Feb 2027 | 12 to 15 Feb 2027 | 12 of 12 |
 | [Six Nations at Twickenham 2027](https://boutiqo.co/events/six-nations-twickenham-2027) | London | 14 Feb to 13 Mar 2027 | 13 to 15 Feb 2027 | 12 of 12 |
+| [Paris Fashion Week March 2027](https://boutiqo.co/events/paris-fashion-week) | Paris | 1 to 9 Mar 2027 | 1 to 5 Mar 2027 | 11 of 11 |
 | [Barcelona Marathon 2027](https://boutiqo.co/events/barcelona-marathon) | Barcelona | 14 Mar 2027 | 12 to 15 Mar 2027 | 12 of 12 |
 | [KubeCon Europe 2027](https://boutiqo.co/events/kubecon-europe-barcelona) | Barcelona | 15 to 18 Mar 2027 | 14 to 18 Mar 2027 | 9 of 9 |
 | [The London Book Fair 2027](https://boutiqo.co/events/london-book-fair-excel) | London | 16 to 18 Mar 2027 | 15 to 18 Mar 2027 | 10 of 10 |
