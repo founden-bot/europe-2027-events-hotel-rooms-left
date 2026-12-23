@@ -1,6 +1,7 @@
 event,city,event_starts,event_ends,nights_from,nights_to,hotels_opened,hotels_with_a_room,looked_on,page
 Total solar eclipse 2027,Marbella,2027-08-02,2027-08-02,2027-08-01,2027-08-03,11,0,2026-12-23,https://boutiqo.co/events/solar-eclipse-marbella
 Total solar eclipse 2027,Malaga,2027-08-02,2027-08-02,2027-08-01,2027-08-03,11,1,2026-12-23,https://boutiqo.co/events/solar-eclipse-malaga
+Cosmoprof Bologna 2027,Bologna,2027-03-18,2027-03-21,2027-03-17,2027-03-20,21,3,2026-12-23,https://boutiqo.co/events/cosmoprof-bologna
 Champions League final 2027,Madrid,2027-06-05,2027-06-05,2027-06-04,2027-06-06,12,2,2026-12-23,https://boutiqo.co/events/champions-league-final-madrid
 Basel Fasnacht 2027,Basel,2027-02-15,2027-02-18,2027-02-14,2027-02-18,11,4,2026-12-23,https://boutiqo.co/events/basel-fasnacht
 Salone del Mobile 2027,Milan,2027-04-13,2027-04-18,2027-04-12,2027-04-15,11,4,2026-12-23,https://boutiqo.co/events/salone-del-mobile-milan
@@ -15,11 +16,14 @@ FOSDEM 2027,Brussels,2027-01-30,2027-01-31,2027-01-29,2027-02-01,9,6,2026-12-23,
 Six Nations in Edinburgh 2027,Edinburgh,2027-02-06,2027-03-05,2027-03-05,2027-03-07,12,8,2026-12-23,https://boutiqo.co/events/six-nations-edinburgh-2027
 Watches and Wonders 2027,Geneva,2027-04-05,2027-04-11,2027-04-08,2027-04-11,12,8,2026-12-23,https://boutiqo.co/events/watches-and-wonders-geneva
 ISE Barcelona 2027,Barcelona,2027-02-02,2027-02-05,2027-02-01,2027-02-04,11,8,2026-12-23,https://boutiqo.co/events/ise-barcelona
+Milan Fashion Week 2027,Milan,2027-02-23,2027-03-01,2027-02-23,2027-02-27,11,8,2026-12-23,https://boutiqo.co/events/milan-fashion-week
 Semana Santa 2027,Seville,2027-03-21,2027-03-28,2027-03-24,2027-03-28,11,8,2026-12-23,https://boutiqo.co/events/semana-santa-seville
 Oktoberfest 2027,Munich,2027-09-18,2027-10-03,2027-09-17,2027-09-20,11,8,2026-12-23,https://boutiqo.co/events/oktoberfest-munich
 Pitti Uomo January 2027,Florence,2027-01-12,2027-01-15,2027-01-11,2027-01-14,12,9,2026-12-23,https://boutiqo.co/events/pitti-uomo-florence
 FITUR 2027,Madrid,2027-01-20,2027-01-24,2027-01-19,2027-01-22,12,9,2026-12-23,https://boutiqo.co/events/fitur-madrid
 Six Nations in Dublin 2027,Dublin,2027-02-05,2027-03-13,2027-02-05,2027-02-07,12,9,2026-12-23,https://boutiqo.co/events/six-nations-dublin-2027
+ECR 2027 (European Congress of Radiology),Vienna,2027-03-03,2027-03-07,2027-03-02,2027-03-06,9,7,2026-12-23,https://boutiqo.co/events/ecr-radiology-congress-vienna
+Seafood Expo Global 2027,Barcelona,2027-04-20,2027-04-22,2027-04-19,2027-04-22,9,7,2026-12-23,https://boutiqo.co/events/seafood-expo-global-barcelona
 King's Day 2027,Amsterdam,2027-04-26,2027-04-27,2027-04-25,2027-04-28,9,7,2026-12-23,https://boutiqo.co/events/kings-day-amsterdam
 Cologne Carnival 2027,Cologne,2027-02-04,2027-02-09,2027-02-06,2027-02-09,10,8,2026-12-23,https://boutiqo.co/events/cologne-carnival
 St. Patrick's Festival 2027,Dublin,2027-03-13,2027-03-17,2027-03-15,2027-03-18,10,8,2026-12-23,https://boutiqo.co/events/st-patricks-festival-dublin
@@ -35,6 +39,7 @@ Six Nations in Paris 2027,Paris,2027-02-06,2027-02-21,2027-02-05,2027-02-07,12,1
 Stockholm Furniture Fair 2027,Stockholm,2027-02-09,2027-02-12,2027-02-08,2027-02-12,10,10,2026-12-23,https://boutiqo.co/events/stockholm-furniture-fair
 Berlinale 2027,Berlin,2027-02-10,2027-02-21,2027-02-12,2027-02-15,12,12,2026-12-23,https://boutiqo.co/events/berlinale-berlin
 Six Nations at Twickenham 2027,London,2027-02-14,2027-03-13,2027-02-13,2027-02-15,12,12,2026-12-23,https://boutiqo.co/events/six-nations-twickenham-2027
+Paris Fashion Week March 2027,Paris,2027-03-01,2027-03-09,2027-03-01,2027-03-05,11,11,2026-12-23,https://boutiqo.co/events/paris-fashion-week
 Barcelona Marathon 2027,Barcelona,2027-03-14,2027-03-14,2027-03-12,2027-03-15,12,12,2026-12-23,https://boutiqo.co/events/barcelona-marathon
 KubeCon Europe 2027,Barcelona,2027-03-15,2027-03-18,2027-03-14,2027-03-18,9,9,2026-12-23,https://boutiqo.co/events/kubecon-europe-barcelona
 The London Book Fair 2027,London,2027-03-16,2027-03-18,2027-03-15,2027-03-18,10,10,2026-12-23,https://boutiqo.co/events/london-book-fair-excel
