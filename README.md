@@ -1,0 +1,62 @@
+# Which hotels still have a room for Europe's big dates of 2027
+
+39 fairs, congresses, matches and festivals of 2027, and how many of the small hotels nearest to each still had a room for its nights, fewest first.
+
+**On 23 Dec 2026 we opened 425 hotel pages one by one: 303 hotels had a room, 122 did not.**
+
+| Event | City | Dates | Nights looked up | Hotels with a room |
+|---|---|---|---|---|
+| [Total solar eclipse 2027](https://boutiqo.co/events/solar-eclipse-marbella) | Marbella | 2 Aug 2027 | 1 to 3 Aug 2027 | none of 11 |
+| [Total solar eclipse 2027](https://boutiqo.co/events/solar-eclipse-malaga) | Malaga | 2 Aug 2027 | 1 to 3 Aug 2027 | 1 of 11 |
+| [Champions League final 2027](https://boutiqo.co/events/champions-league-final-madrid) | Madrid | 5 Jun 2027 | 4 to 6 Jun 2027 | 2 of 12 |
+| [Basel Fasnacht 2027](https://boutiqo.co/events/basel-fasnacht) | Basel | 15 to 18 Feb 2027 | 14 to 18 Feb 2027 | 4 of 11 |
+| [Salone del Mobile 2027](https://boutiqo.co/events/salone-del-mobile-milan) | Milan | 13 to 18 Apr 2027 | 12 to 15 Apr 2027 | 4 of 11 |
+| [Bologna Children's Book Fair 2027](https://boutiqo.co/events/bologna-childrens-book-fair) | Bologna | 5 to 8 Apr 2027 | 4 to 8 Apr 2027 | 4 of 10 |
+| [MWC Barcelona 2027](https://boutiqo.co/events/mwc-barcelona) | Barcelona | 1 to 4 Mar 2027 | 28 Feb to 4 Mar 2027 | 6 of 11 |
+| [Tour de France start 2027](https://boutiqo.co/events/tour-de-france-edinburgh) | Edinburgh | 2 Jul 2027 | 1 to 3 Jul 2027 | 6 of 11 |
+| [Edinburgh Fringe 2027](https://boutiqo.co/events/edinburgh-fringe) | Edinburgh | 6 to 30 Aug 2027 | 6 to 9 Aug 2027 | 7 of 12 |
+| [Las Fallas 2027](https://boutiqo.co/events/las-fallas-valencia) | Valencia | 15 to 19 Mar 2027 | 17 to 20 Mar 2027 | 6 of 10 |
+| [Venice Carnival 2027](https://boutiqo.co/events/venice-carnival) | Venice | 23 Jan to 9 Feb 2027 | 5 to 9 Feb 2027 | 7 of 11 |
+| [BAU 2027](https://boutiqo.co/events/bau-munich) | Munich | 11 to 15 Jan 2027 | 11 to 14 Jan 2027 | 6 of 9 |
+| [FOSDEM 2027](https://boutiqo.co/events/fosdem-brussels) | Brussels | 30 to 31 Jan 2027 | 29 Jan to 1 Feb 2027 | 6 of 9 |
+| [Six Nations in Edinburgh 2027](https://boutiqo.co/events/six-nations-edinburgh-2027) | Edinburgh | 6 Feb to 5 Mar 2027 | 5 to 7 Mar 2027 | 8 of 12 |
+| [Watches and Wonders 2027](https://boutiqo.co/events/watches-and-wonders-geneva) | Geneva | 5 to 11 Apr 2027 | 8 to 11 Apr 2027 | 8 of 12 |
+| [ISE Barcelona 2027](https://boutiqo.co/events/ise-barcelona) | Barcelona | 2 to 5 Feb 2027 | 1 to 4 Feb 2027 | 8 of 11 |
+| [Semana Santa 2027](https://boutiqo.co/events/semana-santa-seville) | Seville | 21 to 28 Mar 2027 | 24 to 28 Mar 2027 | 8 of 11 |
+| [Oktoberfest 2027](https://boutiqo.co/events/oktoberfest-munich) | Munich | 18 Sep to 3 Oct 2027 | 17 to 20 Sep 2027 | 8 of 11 |
+| [Pitti Uomo January 2027](https://boutiqo.co/events/pitti-uomo-florence) | Florence | 12 to 15 Jan 2027 | 11 to 14 Jan 2027 | 9 of 12 |
+| [FITUR 2027](https://boutiqo.co/events/fitur-madrid) | Madrid | 20 to 24 Jan 2027 | 19 to 22 Jan 2027 | 9 of 12 |
+| [Six Nations in Dublin 2027](https://boutiqo.co/events/six-nations-dublin-2027) | Dublin | 5 Feb to 13 Mar 2027 | 5 to 7 Feb 2027 | 9 of 12 |
+| [King's Day 2027](https://boutiqo.co/events/kings-day-amsterdam) | Amsterdam | 26 to 27 Apr 2027 | 25 to 28 Apr 2027 | 7 of 9 |
+| [Cologne Carnival 2027](https://boutiqo.co/events/cologne-carnival) | Cologne | 4 to 9 Feb 2027 | 6 to 9 Feb 2027 | 8 of 10 |
+| [St. Patrick's Festival 2027](https://boutiqo.co/events/st-patricks-festival-dublin) | Dublin | 13 to 17 Mar 2027 | 15 to 18 Mar 2027 | 8 of 10 |
+| [ITB Berlin 2027](https://boutiqo.co/events/itb-berlin) | Berlin | 16 to 18 Mar 2027 | 15 to 18 Mar 2027 | 8 of 10 |
+| [Paris Marathon 2027](https://boutiqo.co/events/paris-marathon) | Paris | 4 Apr 2027 | 2 to 5 Apr 2027 | 9 of 11 |
+| [MIDO 2027](https://boutiqo.co/events/mido-milan) | Milan | 6 to 8 Feb 2027 | 5 to 8 Feb 2027 | 8 of 9 |
+| [Copenhagen Fashion Week February 2027](https://boutiqo.co/events/copenhagen-fashion-week) | Copenhagen | 1 to 5 Feb 2027 | 1 to 4 Feb 2027 | 9 of 10 |
+| [Wimbledon 2027](https://boutiqo.co/events/wimbledon-london) | London | 28 Jun to 11 Jul 2027 | 27 to 30 Jun 2027 | 10 of 11 |
+| [Nice Carnival 2027](https://boutiqo.co/events/nice-carnival) | Nice | 9 to 28 Feb 2027 | 12 to 15 Feb 2027 | 11 of 12 |
+| [Six Nations in Rome 2027](https://boutiqo.co/events/six-nations-rome-2027) | Rome | 13 Feb to 13 Mar 2027 | 12 to 15 Feb 2027 | 11 of 12 |
+| [Rome Marathon 2027](https://boutiqo.co/events/rome-marathon) | Rome | 14 Mar 2027 | 12 to 15 Mar 2027 | 11 of 12 |
+| [Six Nations in Paris 2027](https://boutiqo.co/events/six-nations-paris-2027) | Paris | 6 to 21 Feb 2027 | 5 to 7 Feb 2027 | 12 of 12 |
+| [Stockholm Furniture Fair 2027](https://boutiqo.co/events/stockholm-furniture-fair) | Stockholm | 9 to 12 Feb 2027 | 8 to 12 Feb 2027 | 10 of 10 |
+| [Berlinale 2027](https://boutiqo.co/events/berlinale-berlin) | Berlin | 10 to 21 Feb 2027 | 12 to 15 Feb 2027 | 12 of 12 |
+| [Six Nations at Twickenham 2027](https://boutiqo.co/events/six-nations-twickenham-2027) | London | 14 Feb to 13 Mar 2027 | 13 to 15 Feb 2027 | 12 of 12 |
+| [Barcelona Marathon 2027](https://boutiqo.co/events/barcelona-marathon) | Barcelona | 14 Mar 2027 | 12 to 15 Mar 2027 | 12 of 12 |
+| [KubeCon Europe 2027](https://boutiqo.co/events/kubecon-europe-barcelona) | Barcelona | 15 to 18 Mar 2027 | 14 to 18 Mar 2027 | 9 of 9 |
+| [The London Book Fair 2027](https://boutiqo.co/events/london-book-fair-excel) | London | 16 to 18 Mar 2027 | 15 to 18 Mar 2027 | 10 of 10 |
+
+The hotels by name, with the way to the venue, are on each event's page. The whole ranking, with later readings: [hotels left for the big dates of 2027](https://boutiqo.co/events).
+
+## How it was read
+
+- Every hotel's own page on Booking.com was opened with the nights in the table. A hotel counts as having no room only when that page itself said so for those nights, or offered them only as part of a longer stay.
+- The hotels are the ones nearest the event, or nearest the part of town its visitors stay in, from a selection of 2,897 small hotels in 60 European cities. A full row does not mean a full city.
+- Rooms come back when people cancel, and some hotels open their calendar later. Look at the date of the reading before you quote it.
+- No prices are given: they change by the hour.
+
+## Use it
+
+`rooms-left.csv` holds the same table. You may use it with a link to https://boutiqo.co/events.
+
+Made by [Boutiqo](https://boutiqo.co), a guide to small hotels in European cities. We earn a commission when someone books through our pages, at no extra cost to them. The reading and this text were made with AI.
