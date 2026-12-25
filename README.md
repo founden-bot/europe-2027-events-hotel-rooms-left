@@ -60,6 +60,19 @@ The hotels by name, with the way to the venue, are on each event's page. The who
 - Rooms come back when people cancel, and some hotels open their calendar later. Look at the date of the reading before you quote it.
 - No prices are given: they change by the hour.
 
+## 25 December 2026 additions: Six Nations, Spring long weekends, and multi-town guides
+
+Checked on Booking.com on 25 December 2026 (signed out, English, Hotels filter `ht_id=204`, two adults, one room):
+
+- **Six Nations 2027 (`six-nations-2027.csv`):** all 15 matches across Dublin, Edinburgh, Cardiff, London, Paris and Rome, beside a quiet weekend without rugby (26 to 28 Feb 2027). Cardiff is tightest: 23 hotels left for Wales v England and 27 for Wales v Ireland against 46 on a quiet weekend. Dublin drops from 158 to 96 for Ireland v France (13 March, start of St Patrick's Festival). Full guides: [English](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend), [French](https://boutiqo.co/fr/evenements/tournoi-des-six-nations-2027).
+- **Easter & Ascension 2027 across 24 European cities (`spring-2027-easter-ascension.csv`):** 26 to 29 March vs 6 to 9 May 2027. Bruges is the only city already above 80% unavailable on both weekends (89 hotels / 82% unavailable at Easter; 83 hotels / 84% unavailable at Ascension). Ascension has fewer hotels left than Easter in 21 of the 24 cities, led by Venice (283 to 219, -23%, as the Biennale opens on 8 May); Seville goes the other way (171 at Easter during Holy Week vs 201 at Ascension). Full guides: [Easter 2027](https://boutiqo.co/blog/best-boutique-hotels-in-europe-for-easter-and-april-spring-breaks), [May 2027](https://boutiqo.co/blog/best-boutique-hotels-in-europe-for-may-spring-bank-holiday-and-long-weekends), and [2027 long-weekend planner](https://boutiqo.co/bank-holiday-city-breaks-2027) (also in [DE](https://boutiqo.co/de/brueckentage-2027), [FR](https://boutiqo.co/fr/ponts-2027) and [NL](https://boutiqo.co/nl/lange-weekenden-2027)).
+- **February half-term 2027 (15 to 18 Feb):** 30 of 38 small hotels checked across 17 European cities still had one room, suite or apartment for two adults and two children (8 and 6). [Full guide](https://boutiqo.co/blog/february-half-term-2027-city-breaks-family-rooms).
+- **Multi-town 2027 event readings:**
+  - [Total solar eclipse in Spain (2 Aug 2027)](https://boutiqo.co/events/solar-eclipse-2027-spain): 72 hotels and 921 other stays across 26 towns (checked 2026-12-23).
+  - [Eurovision 2027 in Burgas (13 to 16 May)](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay): 303 hotels and 1670 other stays across 13 towns (checked 2026-12-25).
+  - [Ryder Cup 2027 in Adare (16 to 20 Sep)](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay): 5 hotels across 20 towns along the railway and shuttle routes (checked 2026-12-25).
+  - [The Open 2027 in St Andrews (14 to 19 Jul)](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay): 4 hotels and 15 other stays across 22 towns (checked 2026-12-25).
+
 ## Use it
 
 `rooms-left.csv` holds the same table. You may use it with a link to https://boutiqo.co/events.
