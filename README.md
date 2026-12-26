@@ -1,5 +1,20 @@
 # Which hotels still have a room for Europe's big dates of 2027
 
+## Updated Dec 26, 2026: Host-City & Surrounding-Town Room Counts
+
+Live guides with Screen-1 bookable stays on [Boutiqo](https://boutiqo.co), checked Dec 25-26, 2026:
+
+![Six Nations 2027: Cardiff has 23 hotels left](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/six-nations-2027-hotels-left.png)
+
+- **Six Nations 2027 (all 15 match weekends):** Cardiff is down to 23 hotels for Wales v England (Mar 5-7) and 27 for Wales v Ireland (Feb 19-21), versus 46 on a quiet weekend; Dublin drops to 96 for Ireland v France on St Patrick's Festival weekend (Mar 12-14). [Full 15-match table & open rooms](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend)
+- **Ryder Cup 2027 at Adare Manor (Sept 16-20):** Only 5 hotels left across 20 Irish towns (+ 94 homes and apartments). [20-town rail & room guide](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay)
+- **The Open 2027 at St Andrews (July 14-19):** 1 hotel left in Fife (10 km south of St Andrews), 2 in Dundee, 1 in Perth across 22 towns. [22-town room guide](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay)
+- **Total Solar Eclipse 2027 in Spain (Aug 2, 2027):** Ceuta and Algeciras at 0 hotels left, Tarifa and Marbella at 1 each, Cadiz (6), Jerez (8), Ronda (5), Malaga (29). [26-town totality & room table](https://boutiqo.co/events/solar-eclipse-2027-spain)
+- **Eurovision 2027 in Burgas (May 2027):** [Burgas & Black Sea coast room guide](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay)
+- **European Hotel Weekend Extra-Cost Map (25 cities + 42-city CSV):** Median 2-night parking + breakfast costs from EUR 264 in Copenhagen to EUR 100 in Budapest. [Interactive map](https://boutiqo.co/hotel-weekend-costs) | [CSV](https://boutiqo.co/hotel-weekend-costs/data.csv)
+
+---
+
 44 fairs, congresses, matches and festivals of 2027, and how many of the small hotels nearest to each still had a room for its nights, fewest first.
 
 **On 23 Dec 2026 we opened 486 hotel pages one by one: 339 hotels had a room, 147 did not.**
