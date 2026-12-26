@@ -93,3 +93,10 @@ Checked on Booking.com on 25 December 2026 (signed out, English, Hotels filter `
 `rooms-left.csv` holds the same table. You may use it with a link to https://boutiqo.co/events.
 
 Made by [Boutiqo](https://boutiqo.co), a guide to small hotels in European cities. We earn a commission when someone books through our pages, at no extra cost to them. The reading and this text were made with AI.
+
+## 2027 Municipal Hotel Tourist Taxes (30 European Cities)
+
+When budgeting a 2027 event trip or winter city break, check local municipal hotel taxes excluded from headline room rates (Amsterdam rises to 16% on 1 Jan 2027, Vienna 5% to 8%, Edinburgh 5%, Paris EUR 8.45/night, Barcelona EUR 8.40/night; London, Dublin, Madrid, Munich, Copenhagen, Stockholm, and Zurich charge EUR 0):
+
+- **Interactive 5-language 2027 City Tax & Extras Calculator:** [EN](https://boutiqo.co/europe-hotel-tax-calculator?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027) · [DE](https://boutiqo.co/de/hotelsteuer-rechner?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027) · [FR](https://boutiqo.co/fr/calculateur-taxe-sejour?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027) · [NL](https://boutiqo.co/nl/toeristenbelasting-hotel-rekenhulp?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027) · [ES](https://boutiqo.co/es/calculadora-tasa-turistica?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027)
+- **January & Valentine's 2027 Boutique City Breaks:** [January 2027 Planner](https://boutiqo.co/january-2027?utm_source=github&utm_medium=events-repo&utm_campaign=january-q1-2027) · [Valentine's Weekend 2027 (Feb 12-15)](https://boutiqo.co/valentines-2027?utm_source=github&utm_medium=events-repo&utm_campaign=january-q1-2027)
