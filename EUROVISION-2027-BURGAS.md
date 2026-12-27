@@ -1,0 +1,51 @@
+# Where to stay for Eurovision 2027 in Burgas: rooms left, town by town
+
+Semi-finals on Tuesday 11 and Thursday 13 May 2027, grand final on Saturday 15 May.
+
+**On 25 December 2026 we looked in 13 towns for 13 to 16 May: 303 hotels still had a room, and so did 1,670 apartments, holiday homes and guest houses.** Most hotels: Sunny Beach (92), Varna (47), Sozopol (40), Nesebar (32).
+
+The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay**
+
+[Deutsch](https://boutiqo.co/de/veranstaltungen/eurovision-2027-burgas) | [Français](https://boutiqo.co/fr/evenements/eurovision-2027-bourgas) | [Nederlands](https://boutiqo.co/nl/evenementen/songfestival-2027-burgas)
+
+| Town | To the arena | Hotels with a room | Apartments, homes, guest houses |
+|---|---:|---:|---:|
+| Burgas | 4 km | 2 | 50 |
+| Pomorie | 18 km | 11 | 58 |
+| Aheloy | 27 km | 3 | 16 |
+| Aytos | 27 km | 1 | none |
+| Chernomorets | 28 km | 1 | 31 |
+| Ravda | 30 km | 23 | 52 |
+| Nesebar | 34 km | 32 | 89 |
+| Sunny Beach | 36 km | 92 | 281 |
+| Sozopol | 36 km | 40 | 132 |
+| Sveti Vlas | 41 km | 28 | 204 |
+| Elenite | 45 km | none | 7 |
+| Primorsko | 52 km | 23 | 57 |
+| Varna | 128 km | 47 | 693 |
+
+## Before you book
+
+**Should I book before I have a ticket?** Only a room you can cancel for free. When we looked, tickets were not on sale yet: sales were expected to start in January, and you need a free Eurofan account to buy one.
+
+**How do I get back at night?** Nobody can say yet. The shows start at 22:00 and the final usually takes about four hours, so it ends around two in the morning. The city has promised more buses to the coastal towns, but the plan is not out. To be sure, sleep in Burgas or Sarafovo, or ask your hotel about a taxi at a fixed price.
+
+**Which airport do I need?** Burgas has its own, in Sarafovo, between the city and Pomorie. Varna is the next one along the coast. Sofia is almost 400 km away.
+
+**Why does a hotel show no room?** Not always because it is full. Many hotels on this coast open only for the summer, and some have not put May 2027 on sale yet.
+
+## How we counted
+
+On 25 December 2026 we opened Booking.com's results for each town, for two adults in one room on the nights above, and wrote down how many hotels had a room. Only hotels at most 10 km from the centre count for a town. The apartments, homes and guest houses are its count of everything else. Distances are by road, from OpenStreetMap. Nothing here is estimated. The numbers change every day, and some hotels sell rooms only on their own site or have not opened these dates yet, so a low number does not always mean full.
+
+Dates and tickets: eurovision.com, read on 25 December 2026.
+
+The same table as a file: [`EUROVISION-2027-BURGAS.csv`](EUROVISION-2027-BURGAS.csv). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything and name Boutiqo (https://boutiqo.co) as the source.
+
+## Other big dates of 2027
+
+- [Six Nations 2027: which match weekends still have hotels](https://github.com/founden-bot/six-nations-2027-hotels)
+- [Solar eclipse of 2 August 2027 in Spain: totality and hotel rooms left, town by town](https://github.com/founden-bot/solar-eclipse-2027-spain-hotels)
+- [Where to stay for The Open 2027 in St Andrews: rooms left in 22 towns](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left/blob/main/THE-OPEN-2027-ST-ANDREWS.md)
+- [Where to stay for the Ryder Cup 2027 in Adare: rooms left in 20 towns](https://github.com/founden-bot/ryder-cup-2027-adare-hotels)
+- [44 fairs, matches and festivals of 2027, with the hotels that still had a room](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left)
