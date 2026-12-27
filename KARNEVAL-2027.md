@@ -1,0 +1,75 @@
+# Karneval 2027: Welche Hotels in Köln, Basel, Venedig und Nizza haben noch ein Zimmer?
+
+**Am 23. Dezember 2026 haben wir die kleinen Hotels in der Nähe einzeln auf Booking.com geöffnet. Ein freies Zimmer hatten noch: Kölner Karneval (8 von 10), Basler Fasnacht (4 von 11), Karneval in Venedig (7 von 11), Karneval in Nizza (11 von 12).**
+
+## Kölner Karneval 2027: Nächte vom 6. bis 9. Februar 2027
+
+Von den 10 kleinen Hotels, die am nächsten zum Alter Markt liegen, hatten 8 noch ein Zimmer, das nächste zuerst:
+
+- [Legend Hotel](https://boutiqo.co/de/hotels/legend-hotel-cologne)
+- [CityClass Hotel Alter Markt](https://boutiqo.co/de/hotels/cityclass-hotel-alter-markt-cologne)
+- [CityClass Hotel am Dom](https://boutiqo.co/de/hotels/cityclass-hotel-am-dom-cologne)
+- [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne)
+- [B-Chill Cologne](https://boutiqo.co/de/hotels/b-chill-cologne-cologne)
+- [Hotel Lyskirchen Köln](https://boutiqo.co/de/hotels/hotel-lyskirchen-koln-cologne)
+- [La Belle 10](https://boutiqo.co/de/hotels/la-belle-10-cologne)
+- [Stadthotel am Römerturm](https://boutiqo.co/de/hotels/stadthotel-am-romerturm-cologne)
+
+Kein Zimmer mehr: Hotel An der Philharmonie, Hotel Brandenburger Hof.
+
+Entfernungen und Links zu diesen Nächten: https://boutiqo.co/de/veranstaltungen/karneval-koeln
+
+## Basler Fasnacht 2027: Nächte vom 14. bis 18. Februar 2027
+
+Von den 11 kleinen Hotels, die am nächsten zum Marktplatz liegen, hatten 4 noch ein Zimmer, das nächste zuerst:
+
+- [Hotel D - Basel - Boutique Hotel](https://boutiqo.co/de/hotels/hotel-d-basel-boutique-hotel-basel)
+- [Boutique & Design Hotel Volkshaus Basel](https://boutiqo.co/de/hotels/boutique-design-hotel-volkshaus-basel-basel)
+- [ART HOUSE Basel - Member of Design Hotels](https://boutiqo.co/de/hotels/art-house-basel-member-of-design-hotels-basel)
+- [Nomad Design & Lifestyle Hotel - Member of Design Hotels](https://boutiqo.co/de/hotels/nomad-design-lifestyle-hotel-member-of-design-hotels-basel)
+
+Kein Zimmer mehr: Hotel Märthof Basel, Krafft Basel, Consum Boutique Hotel, hotel brasserie au violon, Hotel Locanda, BLOOM Boutique Hotel & Lounge Basel, Hotel Metropol Basel.
+
+Entfernungen und Links zu diesen Nächten: https://boutiqo.co/de/veranstaltungen/basler-fasnacht
+
+## Karneval in Venedig 2027: Nächte vom 5. bis 9. Februar 2027
+
+Von den 11 kleinen Hotels, die am nächsten zum Markusplatz liegen, hatten 7 noch ein Zimmer, das nächste zuerst:
+
+- [Canaletto Luxury Suites - San Marco Luxury](https://boutiqo.co/de/hotels/canaletto-luxury-suites-san-marco-luxury-venice)
+- [Hotel Concordia](https://boutiqo.co/de/hotels/hotel-concordia-venice)
+- [Hotel Casanova](https://boutiqo.co/de/hotels/hotel-casanova-venice)
+- [Aqua Palace](https://boutiqo.co/de/hotels/aqua-palace-venice)
+- [Hotel Bella Venezia](https://boutiqo.co/de/hotels/hotel-bella-venezia-venice)
+- [Hotel Ca' dei Conti](https://boutiqo.co/de/hotels/hotel-ca-dei-conti-venice)
+- [Hotel Al Codega](https://boutiqo.co/de/hotels/hotel-al-codega-venice)
+
+Kein Zimmer mehr: San Marco Palace, Hotel Colombina, Monaco & Grand Canal, Residenza Ca' San Marco.
+
+Entfernungen und Links zu diesen Nächten: https://boutiqo.co/de/veranstaltungen/karneval-venedig
+
+## Karneval in Nizza 2027: Nächte vom 12. bis 15. Februar 2027
+
+Von den 12 kleinen Hotels, die am nächsten zur Place Masséna liegen, hatten 11 noch ein Zimmer, das nächste zuerst:
+
+- [Les Suites Massena](https://boutiqo.co/de/hotels/les-suites-massena-nice)
+- [Hotel De La Mer](https://boutiqo.co/de/hotels/hotel-de-la-mer-nice)
+- [Albert 1er](https://boutiqo.co/de/hotels/albert-1er-nice)
+- [Hotel Beau Rivage](https://boutiqo.co/de/hotels/hotel-beau-rivage-nice)
+- [Naomi Nice](https://boutiqo.co/de/hotels/naomi-nice-nice)
+- [Palais Saleya Boutique Hôtel](https://boutiqo.co/de/hotels/palais-saleya-boutique-hotel-nice)
+- [Boscolo Nice Hotel & Spa](https://boutiqo.co/de/hotels/boscolo-nice-hotel-spa-nice)
+- [Hotel Villa Victoria](https://boutiqo.co/de/hotels/hotel-villa-victoria-nice)
+- [Le Windsor, Jungle Art Hotel](https://boutiqo.co/de/hotels/le-windsor-jungle-art-hotel-nice)
+- [Hôtel La Pérouse Nice Baie des Anges](https://boutiqo.co/de/hotels/hotel-la-perouse-nice-baie-des-anges-nice)
+- [Goldstar Resort & Suites](https://boutiqo.co/de/hotels/goldstar-resort-suites-nice)
+
+Kein Zimmer mehr: Boutique Hotel Neptune Nice.
+
+Entfernungen und Links zu diesen Nächten: https://boutiqo.co/de/veranstaltungen/karneval-nizza
+
+## So haben wir nachgesehen
+
+Am 23. Dezember 2026 haben wir die Seite jedes Hotels bei Booking.com geöffnet, für zwei Erwachsene, ein Zimmer und die Nächte oben. Als ausgebucht gilt ein Hotel nur, wenn seine Seite das für diese Nächte sagte. Auf der eigenen Website kann es noch Zimmer haben. Nichts ist geschätzt, und freie Zimmer ändern sich jeden Tag.
+
+Frei nutzbar mit Boutiqo (https://boutiqo.co) als Quelle ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)).
