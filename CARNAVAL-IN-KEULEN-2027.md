@@ -6,14 +6,14 @@
 
 Van de 10 kleine hotels die het dichtst bij de Alter Markt liggen, hadden er 8 nog een kamer, het dichtstbijzijnde eerst:
 
-- [Legend Hotel](https://boutiqo.co/stays/legend-hotel-cologne)
-- [CityClass Hotel Alter Markt](https://boutiqo.co/stays/cityclass-hotel-alter-markt-cologne)
-- [CityClass Hotel am Dom](https://boutiqo.co/stays/cityclass-hotel-am-dom-cologne)
-- [Prevôt Restaurant & Hotel](https://boutiqo.co/stays/prevot-restaurant-hotel-cologne)
-- [B-Chill Cologne](https://boutiqo.co/stays/b-chill-cologne-cologne)
-- [Hotel Lyskirchen Köln](https://boutiqo.co/stays/hotel-lyskirchen-koln-cologne)
-- [La Belle 10](https://boutiqo.co/stays/la-belle-10-cologne)
-- [Stadthotel am Römerturm](https://boutiqo.co/stays/stadthotel-am-romerturm-cologne)
+- [Legend Hotel](https://boutiqo.co/stays/legend-hotel-cologne?checkin=2027-02-06&checkout=2027-02-09)
+- [CityClass Hotel Alter Markt](https://boutiqo.co/stays/cityclass-hotel-alter-markt-cologne?checkin=2027-02-06&checkout=2027-02-09)
+- [CityClass Hotel am Dom](https://boutiqo.co/stays/cityclass-hotel-am-dom-cologne?checkin=2027-02-06&checkout=2027-02-09)
+- [Prevôt Restaurant & Hotel](https://boutiqo.co/stays/prevot-restaurant-hotel-cologne?checkin=2027-02-06&checkout=2027-02-09)
+- [B-Chill Cologne](https://boutiqo.co/stays/b-chill-cologne-cologne?checkin=2027-02-06&checkout=2027-02-09)
+- [Hotel Lyskirchen Köln](https://boutiqo.co/stays/hotel-lyskirchen-koln-cologne?checkin=2027-02-06&checkout=2027-02-09)
+- [La Belle 10](https://boutiqo.co/stays/la-belle-10-cologne?checkin=2027-02-06&checkout=2027-02-09)
+- [Stadthotel am Römerturm](https://boutiqo.co/stays/stadthotel-am-romerturm-cologne?checkin=2027-02-06&checkout=2027-02-09)
 
 Geen kamer meer: Hotel An der Philharmonie, Hotel Brandenburger Hof.
 
@@ -23,13 +23,13 @@ Afstanden en links naar deze nachten: https://boutiqo.co/nl/evenementen/carnaval
 
 Van de 11 kleine hotels die het dichtst bij het San Marcoplein liggen, hadden er 7 nog een kamer, het dichtstbijzijnde eerst:
 
-- [Canaletto Luxury Suites - San Marco Luxury](https://boutiqo.co/stays/canaletto-luxury-suites-san-marco-luxury-venice)
-- [Hotel Concordia](https://boutiqo.co/stays/hotel-concordia-venice)
-- [Hotel Casanova](https://boutiqo.co/stays/hotel-casanova-venice)
-- [Aqua Palace](https://boutiqo.co/stays/aqua-palace-venice)
-- [Hotel Bella Venezia](https://boutiqo.co/stays/hotel-bella-venezia-venice)
-- [Hotel Ca' dei Conti](https://boutiqo.co/stays/hotel-ca-dei-conti-venice)
-- [Hotel Al Codega](https://boutiqo.co/stays/hotel-al-codega-venice)
+- [Canaletto Luxury Suites - San Marco Luxury](https://boutiqo.co/stays/canaletto-luxury-suites-san-marco-luxury-venice?checkin=2027-02-05&checkout=2027-02-09)
+- [Hotel Concordia](https://boutiqo.co/stays/hotel-concordia-venice?checkin=2027-02-05&checkout=2027-02-09)
+- [Hotel Casanova](https://boutiqo.co/stays/hotel-casanova-venice?checkin=2027-02-05&checkout=2027-02-09)
+- [Aqua Palace](https://boutiqo.co/stays/aqua-palace-venice?checkin=2027-02-05&checkout=2027-02-09)
+- [Hotel Bella Venezia](https://boutiqo.co/stays/hotel-bella-venezia-venice?checkin=2027-02-05&checkout=2027-02-09)
+- [Hotel Ca' dei Conti](https://boutiqo.co/stays/hotel-ca-dei-conti-venice?checkin=2027-02-05&checkout=2027-02-09)
+- [Hotel Al Codega](https://boutiqo.co/stays/hotel-al-codega-venice?checkin=2027-02-05&checkout=2027-02-09)
 
 Geen kamer meer: San Marco Palace, Hotel Colombina, Monaco & Grand Canal, Residenza Ca' San Marco.
 
@@ -39,17 +39,17 @@ Afstanden en links naar deze nachten: https://boutiqo.co/nl/evenementen/carnaval
 
 Van de 12 kleine hotels die het dichtst bij Place Masséna liggen, hadden er 11 nog een kamer, het dichtstbijzijnde eerst:
 
-- [Les Suites Massena](https://boutiqo.co/stays/les-suites-massena-nice)
-- [Hotel De La Mer](https://boutiqo.co/stays/hotel-de-la-mer-nice)
-- [Albert 1er](https://boutiqo.co/stays/albert-1er-nice)
-- [Hotel Beau Rivage](https://boutiqo.co/stays/hotel-beau-rivage-nice)
-- [Naomi Nice](https://boutiqo.co/stays/naomi-nice-nice)
-- [Palais Saleya Boutique Hôtel](https://boutiqo.co/stays/palais-saleya-boutique-hotel-nice)
-- [Boscolo Nice Hotel & Spa](https://boutiqo.co/stays/boscolo-nice-hotel-spa-nice)
-- [Hotel Villa Victoria](https://boutiqo.co/stays/hotel-villa-victoria-nice)
-- [Le Windsor, Jungle Art Hotel](https://boutiqo.co/stays/le-windsor-jungle-art-hotel-nice)
-- [Hôtel La Pérouse Nice Baie des Anges](https://boutiqo.co/stays/hotel-la-perouse-nice-baie-des-anges-nice)
-- [Goldstar Resort & Suites](https://boutiqo.co/stays/goldstar-resort-suites-nice)
+- [Les Suites Massena](https://boutiqo.co/stays/les-suites-massena-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Hotel De La Mer](https://boutiqo.co/stays/hotel-de-la-mer-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Albert 1er](https://boutiqo.co/stays/albert-1er-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Hotel Beau Rivage](https://boutiqo.co/stays/hotel-beau-rivage-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Naomi Nice](https://boutiqo.co/stays/naomi-nice-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Palais Saleya Boutique Hôtel](https://boutiqo.co/stays/palais-saleya-boutique-hotel-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Boscolo Nice Hotel & Spa](https://boutiqo.co/stays/boscolo-nice-hotel-spa-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Hotel Villa Victoria](https://boutiqo.co/stays/hotel-villa-victoria-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Le Windsor, Jungle Art Hotel](https://boutiqo.co/stays/le-windsor-jungle-art-hotel-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Hôtel La Pérouse Nice Baie des Anges](https://boutiqo.co/stays/hotel-la-perouse-nice-baie-des-anges-nice?checkin=2027-02-12&checkout=2027-02-15)
+- [Goldstar Resort & Suites](https://boutiqo.co/stays/goldstar-resort-suites-nice?checkin=2027-02-12&checkout=2027-02-15)
 
 Geen kamer meer: Boutique Hotel Neptune Nice.
 
@@ -59,10 +59,10 @@ Afstanden en links naar deze nachten: https://boutiqo.co/nl/evenementen/carnaval
 
 Van de 11 kleine hotels die het dichtst bij de Marktplatz liggen, hadden er 4 nog een kamer, het dichtstbijzijnde eerst:
 
-- [Hotel D - Basel - Boutique Hotel](https://boutiqo.co/stays/hotel-d-basel-boutique-hotel-basel)
-- [Boutique & Design Hotel Volkshaus Basel](https://boutiqo.co/stays/boutique-design-hotel-volkshaus-basel-basel)
-- [ART HOUSE Basel - Member of Design Hotels](https://boutiqo.co/stays/art-house-basel-member-of-design-hotels-basel)
-- [Nomad Design & Lifestyle Hotel - Member of Design Hotels](https://boutiqo.co/stays/nomad-design-lifestyle-hotel-member-of-design-hotels-basel)
+- [Hotel D - Basel - Boutique Hotel](https://boutiqo.co/stays/hotel-d-basel-boutique-hotel-basel?checkin=2027-02-14&checkout=2027-02-18)
+- [Boutique & Design Hotel Volkshaus Basel](https://boutiqo.co/stays/boutique-design-hotel-volkshaus-basel-basel?checkin=2027-02-14&checkout=2027-02-18)
+- [ART HOUSE Basel - Member of Design Hotels](https://boutiqo.co/stays/art-house-basel-member-of-design-hotels-basel?checkin=2027-02-14&checkout=2027-02-18)
+- [Nomad Design & Lifestyle Hotel - Member of Design Hotels](https://boutiqo.co/stays/nomad-design-lifestyle-hotel-member-of-design-hotels-basel?checkin=2027-02-14&checkout=2027-02-18)
 
 Geen kamer meer: Hotel Märthof Basel, Krafft Basel, Consum Boutique Hotel, hotel brasserie au violon, Hotel Locanda, BLOOM Boutique Hotel & Lounge Basel, Hotel Metropol Basel.
 
