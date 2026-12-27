@@ -6,12 +6,12 @@
 
 De los 10 hoteles pequeños más cercanos a la Plaza del Ayuntamiento, 6 tenían habitación, primero el más cercano:
 
-- [NALU Valencia Boutique Rooms](https://boutiqo.co/stays/nalu-valencia-boutique-rooms-valencia)
-- [MYR Marqués House Hotel](https://boutiqo.co/stays/myr-marques-house-hotel-valencia)
-- [Plaza Mercado by MYR Hotels](https://boutiqo.co/stays/plaza-mercado-by-myr-hotels-valencia)
-- [SH Ingles Boutique Hotel](https://boutiqo.co/stays/sh-ingles-boutique-hotel-valencia)
-- [ESTIMAR Valencia](https://boutiqo.co/stays/estimar-valencia-valencia)
-- [Caro Hotel](https://boutiqo.co/stays/caro-hotel-valencia)
+- [NALU Valencia Boutique Rooms](https://boutiqo.co/stays/nalu-valencia-boutique-rooms-valencia?checkin=2027-03-17&checkout=2027-03-20)
+- [MYR Marqués House Hotel](https://boutiqo.co/stays/myr-marques-house-hotel-valencia?checkin=2027-03-17&checkout=2027-03-20)
+- [Plaza Mercado by MYR Hotels](https://boutiqo.co/stays/plaza-mercado-by-myr-hotels-valencia?checkin=2027-03-17&checkout=2027-03-20)
+- [SH Ingles Boutique Hotel](https://boutiqo.co/stays/sh-ingles-boutique-hotel-valencia?checkin=2027-03-17&checkout=2027-03-20)
+- [ESTIMAR Valencia](https://boutiqo.co/stays/estimar-valencia-valencia?checkin=2027-03-17&checkout=2027-03-20)
+- [Caro Hotel](https://boutiqo.co/stays/caro-hotel-valencia?checkin=2027-03-17&checkout=2027-03-20)
 
 Sin habitación: The Valentia Cabillers, The Valentia Corretgería, Palacio Vallier by MYR Hotels, Ad Hoc Carmen.
 
@@ -21,14 +21,14 @@ Distancias y enlaces a esas noches (página en inglés): https://boutiqo.co/even
 
 De los 11 hoteles pequeños más cercanos a la Catedral, 8 tenían habitación, primero el más cercano:
 
-- [EME Catedral Mercer Hotel](https://boutiqo.co/stays/eme-catedral-mercer-hotel-seville)
-- [Arco de la Seda - Hotel Boutique](https://boutiqo.co/stays/arco-de-la-seda-hotel-boutique-seville)
-- [Hotel Palacio Alcázar](https://boutiqo.co/stays/hotel-palacio-alcazar-seville)
-- [Hotel Casa 1800 Sevilla](https://boutiqo.co/stays/hotel-casa-1800-sevilla-seville)
-- [Basic Hotel Sevilla Catedral](https://boutiqo.co/stays/basic-hotel-sevilla-catedral-seville)
-- [Mercer Plaza Sevilla](https://boutiqo.co/stays/mercer-plaza-sevilla-seville)
-- [Halo Boutique Hotel](https://boutiqo.co/stays/halo-boutique-hotel-seville)
-- [Posada de los Venerables](https://boutiqo.co/stays/posada-de-los-venerables-seville)
+- [EME Catedral Mercer Hotel](https://boutiqo.co/stays/eme-catedral-mercer-hotel-seville?checkin=2027-03-24&checkout=2027-03-28)
+- [Arco de la Seda - Hotel Boutique](https://boutiqo.co/stays/arco-de-la-seda-hotel-boutique-seville?checkin=2027-03-24&checkout=2027-03-28)
+- [Hotel Palacio Alcázar](https://boutiqo.co/stays/hotel-palacio-alcazar-seville?checkin=2027-03-24&checkout=2027-03-28)
+- [Hotel Casa 1800 Sevilla](https://boutiqo.co/stays/hotel-casa-1800-sevilla-seville?checkin=2027-03-24&checkout=2027-03-28)
+- [Basic Hotel Sevilla Catedral](https://boutiqo.co/stays/basic-hotel-sevilla-catedral-seville?checkin=2027-03-24&checkout=2027-03-28)
+- [Mercer Plaza Sevilla](https://boutiqo.co/stays/mercer-plaza-sevilla-seville?checkin=2027-03-24&checkout=2027-03-28)
+- [Halo Boutique Hotel](https://boutiqo.co/stays/halo-boutique-hotel-seville?checkin=2027-03-24&checkout=2027-03-28)
+- [Posada de los Venerables](https://boutiqo.co/stays/posada-de-los-venerables-seville?checkin=2027-03-24&checkout=2027-03-28)
 
 Sin habitación: Hotel Doña María, La Puerta de Palacio - Adults Only, El Rey Moro Hotel Boutique.
 
