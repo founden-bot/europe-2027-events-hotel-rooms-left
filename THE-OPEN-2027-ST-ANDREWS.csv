@@ -1,0 +1,23 @@
+town,area,km_by_road,without_a_car,hotels_with_a_room,other_places_with_a_room,checkin,checkout,looked_on
+St Andrews,Fife,0.9,,1,2,2027-07-14,2027-07-19,2026-12-25
+Guardbridge,Fife,6.5,,0,0,2027-07-14,2027-07-19,2026-12-25
+Leuchars,Fife,8.3,shuttle bus from the station,0,0,2027-07-14,2027-07-19,2026-12-25
+Strathkinness,Fife,8.5,,0,0,2027-07-14,2027-07-19,2026-12-25
+Kingsbarns,Fife,11.9,coast bus 95,0,0,2027-07-14,2027-07-19,2026-12-25
+Ceres,Fife,13.1,,0,0,2027-07-14,2027-07-19,2026-12-25
+Cupar,Fife,15.5,direct train to Leuchars,0,1,2027-07-14,2027-07-19,2026-12-25
+Anstruther,Fife,16.0,coast bus 95,0,2,2027-07-14,2027-07-19,2026-12-25
+Crail,Fife,16.8,coast bus 95,0,0,2027-07-14,2027-07-19,2026-12-25
+Tayport,Fife,17.5,,0,0,2027-07-14,2027-07-19,2026-12-25
+Newport-on-Tay,Fife,17.7,,0,0,2027-07-14,2027-07-19,2026-12-25
+Pittenweem,Fife,18.0,coast bus 95,0,0,2027-07-14,2027-07-19,2026-12-25
+Lower Largo,Fife,19.0,coast bus 95,0,0,2027-07-14,2027-07-19,2026-12-25
+Elie,Fife,21.1,coast bus 95,0,1,2027-07-14,2027-07-19,2026-12-25
+Dundee,Dundee,21.6,direct train to Leuchars,2,4,2027-07-14,2027-07-19,2026-12-25
+Broughty Ferry,Dundee,26.7,,0,3,2027-07-14,2027-07-19,2026-12-25
+Leven,Fife,27.1,coast bus 95,0,0,2027-07-14,2027-07-19,2026-12-25
+Falkland,Fife,33.5,,0,0,2027-07-14,2027-07-19,2026-12-25
+Glenrothes,Fife,35.3,,0,0,2027-07-14,2027-07-19,2026-12-25
+Carnoustie,Angus,39.6,,0,0,2027-07-14,2027-07-19,2026-12-25
+Kirkcaldy,Fife,40.4,direct train to Leuchars,0,0,2027-07-14,2027-07-19,2026-12-25
+Perth,Perth and Kinross,55.8,,1,2,2027-07-14,2027-07-19,2026-12-25
