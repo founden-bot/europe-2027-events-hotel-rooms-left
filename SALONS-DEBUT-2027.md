@@ -1,6 +1,6 @@
-# Salons de janvier à mars 2027 : où dormir à Paris, Lyon, Bruxelles et Nice ?
+# Salons de janvier à mars 2027 : où dormir à Paris, Lyon, Bruxelles, Genève et Nice ?
 
-**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 12 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
+**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 14 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
 
@@ -73,6 +73,30 @@ De petits hôtels proches de la gare Châtelet-Les Halles :
 - [Grand Hôtel Du Palais Royal](https://boutiqo.co/fr/hotels/grand-hotel-du-palais-royal-paris?checkin=2027-01-25&checkout=2027-01-28&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 
 Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/premiere-vision-paris
+
+## Pharmapack 2027
+
+Logez près d'une station de la ligne 12 du métro, comme Sèvres-Babylone, Rue du Bac ou Concorde : elle va directement à Porte de Versailles, l'arrêt des halls. Pharmapack a lieu le mercredi 27 et le jeudi 28 janvier 2027, dans le hall 4.
+
+De petits hôtels proches de la station Sèvres-Babylone :
+
+- [Hôtel Des Grands Voyageurs](https://boutiqo.co/fr/hotels/hotel-des-grands-voyageurs-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1): environ 8 minutes à pied, réception ouverte toute la nuit
+- [Hotel & Spa La Belle Juliette](https://boutiqo.co/fr/hotels/hotel-spa-la-belle-juliette-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1): environ 8 minutes à pied
+- [Hôtel Pont Royal](https://boutiqo.co/fr/hotels/hotel-pont-royal-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
+- [Hotel Montalembert](https://boutiqo.co/fr/hotels/hotel-montalembert-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
+- [Hôtel Madison](https://boutiqo.co/fr/hotels/hotel-madison-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
+
+## Art Genève 2027
+
+Logez près de la gare Cornavin ou sur les quais de la rive droite : un train direct met environ sept minutes jusqu'à la gare de l'aéroport, et Palexpo est à dix minutes à pied. Art Genève se tient du jeudi 28 au dimanche 31 janvier 2027.
+
+De petits hôtels proches de la gare Cornavin :
+
+- [Hotel Cornavin](https://boutiqo.co/fr/hotels/hotel-cornavin-geneva?checkin=2027-01-29&checkout=2027-01-31&adults=2): environ 1 minute à pied, réception ouverte toute la nuit
+- [Hotel D Geneva](https://boutiqo.co/fr/hotels/hotel-d-geneva-geneva?checkin=2027-01-29&checkout=2027-01-31&adults=2): environ 5 minutes à pied, réception ouverte toute la nuit
+- [Auteuil Manotel](https://boutiqo.co/fr/hotels/auteuil-manotel-geneva?checkin=2027-01-29&checkout=2027-01-31&adults=2): environ 6 minutes à pied
+- [Hotel d'Allèves](https://boutiqo.co/fr/hotels/hotel-d-alleves-geneva?checkin=2027-01-29&checkout=2027-01-31&adults=2): environ 6 minutes à pied
+- [Royal Manotel](https://boutiqo.co/fr/hotels/royal-manotel-geneva?checkin=2027-01-29&checkout=2027-01-31&adults=2): environ 7 minutes à pied
 
 ## IMCAS World Congress 2027
 
