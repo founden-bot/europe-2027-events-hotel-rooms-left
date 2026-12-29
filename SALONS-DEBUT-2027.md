@@ -16,7 +16,7 @@ Les petits hôtels les plus proches de la station Louise :
 - [Harmon House - Hotel & Spa](https://boutiqo.co/fr/hotels/harmon-house-hotel-spa-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): environ 10 minutes à pied
 - [Hotel Manos Premier](https://boutiqo.co/fr/hotels/hotel-manos-premier-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): environ 15 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/salon-auto-bruxelles
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/salon-auto-bruxelles?checkin=2027-01-08&checkout=2027-01-10&adults=2#prices
 
 ## Pitti Uomo, janvier 2027
 
@@ -30,7 +30,7 @@ Les petits hôtels les plus proches de la Fortezza da Basso qui avaient encore u
 - [Palazzo Castri 1874 Spa & Garden](https://boutiqo.co/fr/hotels/palazzo-castri-1874-spa-garden-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): environ 7 minutes à pied
 - [Corte Guelfa](https://boutiqo.co/fr/hotels/corte-guelfa-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): environ 9 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/pitti-uomo-florence
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/pitti-uomo-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1#prices
 
 ## Maison&Objet janvier 2027
 
@@ -44,7 +44,7 @@ Les petits hôtels les plus proches de la gare Châtelet-Les Halles :
 - [Hôtel Duo](https://boutiqo.co/fr/hotels/hotel-duo-paris?checkin=2027-01-13&checkout=2027-01-16&adults=2): environ 10 minutes à pied
 - [Grand Hôtel Du Palais Royal](https://boutiqo.co/fr/hotels/grand-hotel-du-palais-royal-paris?checkin=2027-01-13&checkout=2027-01-16&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/maison-objet-paris-janvier
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/maison-objet-paris-janvier?checkin=2027-01-13&checkout=2027-01-16&adults=2#prices
 
 ## Fashion Week homme de Milan, janvier 2027
 
@@ -58,7 +58,7 @@ Les petits hôtels les plus proches de la Via Monte Napoleone :
 - [The Corner Duomo Hotel](https://boutiqo.co/fr/hotels/the-corner-duomo-hotel-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): environ 5 minutes à pied
 - [AH - Duomo Essence](https://boutiqo.co/fr/hotels/ah-duomo-essence-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): environ 6 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fashion-week-homme-milan
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fashion-week-homme-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2#prices
 
 ## Who's Next et Salon de la Lingerie, janvier 2027
 
@@ -72,7 +72,7 @@ Les petits hôtels les plus proches de la station Sèvres-Babylone :
 - [Hotel Montalembert](https://boutiqo.co/fr/hotels/hotel-montalembert-paris?checkin=2027-01-15&checkout=2027-01-18&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 - [Hôtel Madison](https://boutiqo.co/fr/hotels/hotel-madison-paris?checkin=2027-01-15&checkout=2027-01-18&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/whos-next-salon-lingerie-paris
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/whos-next-salon-lingerie-paris?checkin=2027-01-15&checkout=2027-01-18&adults=1#prices
 
 ## ICE Barcelone 2027
 
@@ -86,7 +86,7 @@ Les petits hôtels les plus proches de la Plaça d'Espanya :
 - [Acevi Villarroel](https://boutiqo.co/fr/hotels/acevi-villarroel-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): environ 20 minutes à pied
 - [Casa Elliot Hotel](https://boutiqo.co/fr/hotels/casa-elliot-hotel-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): environ 25 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/ice-barcelone
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/ice-barcelone?checkin=2027-01-17&checkout=2027-01-20&adults=1#prices
 
 ## Semaines de la mode masculine et de la haute couture, janvier 2027
 
@@ -100,7 +100,7 @@ Les petits hôtels les plus proches des Tuileries :
 - [Hotel Lumen Paris Louvre](https://boutiqo.co/fr/hotels/hotel-lumen-paris-louvre-paris?checkin=2027-01-18&checkout=2027-01-24&adults=2): environ 4 minutes à pied, réception ouverte toute la nuit
 - [Hotel Duminy-Vendome](https://boutiqo.co/fr/hotels/hotel-duminy-vendome-paris?checkin=2027-01-18&checkout=2027-01-24&adults=2): environ 4 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/mode-masculine-haute-couture-paris
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/mode-masculine-haute-couture-paris?checkin=2027-01-18&checkout=2027-01-24&adults=2#prices
 
 ## FITUR 2027
 
@@ -114,7 +114,7 @@ Les petits hôtels les plus proches de la gare Nuevos Ministerios qui avaient en
 - [Relais & Châteaux Hotel Orfila](https://boutiqo.co/fr/hotels/relais-chateaux-hotel-orfila-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): environ 2,1 km
 - [Casa Almagro by The Pavilions Hotels & Resorts](https://boutiqo.co/fr/hotels/casa-almagro-by-the-pavilions-hotels-resorts-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): environ 2,1 km
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fitur-madrid
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fitur-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1#prices
 
 ## Sirha Lyon 2027
 
@@ -128,7 +128,7 @@ Les petits hôtels les plus proches de la place Bellecour :
 - [Boscolo Lyon Hôtel & Spa](https://boutiqo.co/fr/hotels/boscolo-lyon-hotel-spa-lyon?checkin=2027-01-20&checkout=2027-01-23&adults=2): environ 9 minutes à pied
 - [Hôtel Alexandra](https://boutiqo.co/fr/hotels/hotel-alexandra-lyon?checkin=2027-01-20&checkout=2027-01-23&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/sirha-lyon
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/sirha-lyon?checkin=2027-01-20&checkout=2027-01-23&adults=2#prices
 
 ## Motor Bike Expo 2027
 
@@ -142,7 +142,7 @@ Les petits hôtels les plus proches de la gare Porta Nuova :
 - [Boutique Hotel Trieste - Adults Only](https://boutiqo.co/fr/hotels/boutique-hotel-trieste-adults-only-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): environ 15 minutes à pied
 - [Casa Turandot Verona](https://boutiqo.co/fr/hotels/casa-turandot-verona-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): environ 20 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/motor-bike-expo-verone
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/motor-bike-expo-verone?checkin=2027-01-22&checkout=2027-01-24&adults=2#prices
 
 ## BRAFA 2027
 
@@ -156,7 +156,7 @@ Les petits hôtels les plus proches de la station Louise :
 - [Harmon House - Hotel & Spa](https://boutiqo.co/fr/hotels/harmon-house-hotel-spa-brussels?checkin=2027-01-23&checkout=2027-01-25&adults=2): environ 10 minutes à pied
 - [Hotel Manos Premier](https://boutiqo.co/fr/hotels/hotel-manos-premier-brussels?checkin=2027-01-23&checkout=2027-01-25&adults=2): environ 15 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/brafa-bruxelles
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/brafa-bruxelles?checkin=2027-01-23&checkout=2027-01-25&adults=2#prices
 
 ## Première Vision Paris, janvier 2027
 
@@ -170,7 +170,7 @@ Les petits hôtels les plus proches de la gare Châtelet-Les Halles :
 - [Hôtel Duo](https://boutiqo.co/fr/hotels/hotel-duo-paris?checkin=2027-01-25&checkout=2027-01-28&adults=1): environ 10 minutes à pied
 - [Grand Hôtel Du Palais Royal](https://boutiqo.co/fr/hotels/grand-hotel-du-palais-royal-paris?checkin=2027-01-25&checkout=2027-01-28&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/premiere-vision-paris
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/premiere-vision-paris?checkin=2027-01-25&checkout=2027-01-28&adults=1#prices
 
 ## Pharmapack 2027
 
@@ -184,7 +184,7 @@ Les petits hôtels les plus proches de la station Sèvres-Babylone :
 - [Hotel Montalembert](https://boutiqo.co/fr/hotels/hotel-montalembert-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 - [Hôtel Madison](https://boutiqo.co/fr/hotels/hotel-madison-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/pharmapack-paris
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/pharmapack-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1#prices
 
 ## Art Genève 2027
 
@@ -198,7 +198,7 @@ Les petits hôtels les plus proches de la gare Cornavin :
 - [Hotel d'Allèves](https://boutiqo.co/fr/hotels/hotel-d-alleves-geneva?checkin=2027-01-29&checkout=2027-01-31&adults=2): environ 6 minutes à pied
 - [Royal Manotel](https://boutiqo.co/fr/hotels/royal-manotel-geneva?checkin=2027-01-29&checkout=2027-01-31&adults=2): environ 7 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/art-geneve
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/art-geneve?checkin=2027-01-29&checkout=2027-01-31&adults=2#prices
 
 ## IMCAS World Congress 2027
 
@@ -212,7 +212,7 @@ Les petits hôtels les plus proches de la Porte Maillot :
 - [Hôtel Napoleon Paris](https://boutiqo.co/fr/hotels/hotel-napoleon-paris-paris?checkin=2027-01-27&checkout=2027-01-30&adults=1): environ 20 minutes à pied, réception ouverte toute la nuit
 - [Hôtel de Banville](https://boutiqo.co/fr/hotels/hotel-de-banville-paris?checkin=2027-01-27&checkout=2027-01-30&adults=1): environ 20 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/imcas-world-congress-paris
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/imcas-world-congress-paris?checkin=2027-01-27&checkout=2027-01-30&adults=1#prices
 
 ## FOSDEM 2027
 
@@ -226,7 +226,7 @@ Les petits hôtels les plus proches du campus de l'ULB qui avaient encore une ch
 - [Hotel Manos Premier](https://boutiqo.co/fr/hotels/hotel-manos-premier-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): environ 2,5 km
 - [Harmon House - Hotel & Spa](https://boutiqo.co/fr/hotels/harmon-house-hotel-spa-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): environ 2,6 km
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fosdem-bruxelles
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fosdem-bruxelles?checkin=2027-01-29&checkout=2027-02-01&adults=1#prices
 
 ## Copenhagen Fashion Week, février 2027
 
@@ -240,7 +240,7 @@ Les petits hôtels les plus proches de Kongens Nytorv qui avaient encore une cha
 - [Hotel Petra](https://boutiqo.co/fr/hotels/hotel-petra-copenhagen?checkin=2027-02-01&checkout=2027-02-04&adults=2): environ 9 minutes à pied
 - [Admiral Hotel Copenhagen](https://boutiqo.co/fr/hotels/admiral-hotel-copenhagen-copenhagen?checkin=2027-02-01&checkout=2027-02-04&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/copenhagen-fashion-week
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/copenhagen-fashion-week?checkin=2027-02-01&checkout=2027-02-04&adults=2#prices
 
 ## ISE Barcelone 2027
 
@@ -254,7 +254,7 @@ Les petits hôtels les plus proches de la Plaça d'Espanya qui avaient encore un
 - [U232 Hotel](https://boutiqo.co/fr/hotels/u232-hotel-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): environ 25 minutes à pied, réception ouverte toute la nuit
 - [Antiga Casa Buenavista](https://boutiqo.co/fr/hotels/antiga-casa-buenavista-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): environ 25 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/ise-barcelone
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/ise-barcelone?checkin=2027-02-01&checkout=2027-02-04&adults=1#prices
 
 ## Rétromobile 2027
 
@@ -268,7 +268,7 @@ Les petits hôtels les plus proches de la station Sèvres-Babylone :
 - [Hotel Montalembert](https://boutiqo.co/fr/hotels/hotel-montalembert-paris?checkin=2027-02-05&checkout=2027-02-07&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
 - [Hôtel Madison](https://boutiqo.co/fr/hotels/hotel-madison-paris?checkin=2027-02-05&checkout=2027-02-07&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/retromobile-paris
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/retromobile-paris?checkin=2027-02-05&checkout=2027-02-07&adults=2#prices
 
 ## Paris Packaging Week 2027
 
@@ -282,7 +282,7 @@ Les petits hôtels les plus proches de la station Sèvres-Babylone :
 - [Hotel Montalembert](https://boutiqo.co/fr/hotels/hotel-montalembert-paris?checkin=2027-02-02&checkout=2027-02-04&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 - [Hôtel Madison](https://boutiqo.co/fr/hotels/hotel-madison-paris?checkin=2027-02-02&checkout=2027-02-04&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/paris-packaging-week
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/paris-packaging-week?checkin=2027-02-02&checkout=2027-02-04&adults=1#prices
 
 ## MIDO 2027
 
@@ -296,7 +296,7 @@ Les petits hôtels les plus proches de la gare Cadorna qui avaient encore une ch
 - [Hotel Mentana, by R Collection Hotels](https://boutiqo.co/fr/hotels/hotel-mentana-by-r-collection-hotels-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): environ 15 minutes à pied
 - [Hotel Santa Marta Suites](https://boutiqo.co/fr/hotels/hotel-santa-marta-suites-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): environ 15 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/mido-milan
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/mido-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1#prices
 
 ## Wine Paris 2027
 
@@ -310,7 +310,7 @@ Les petits hôtels les plus proches de la station Sèvres-Babylone :
 - [Hotel Montalembert](https://boutiqo.co/fr/hotels/hotel-montalembert-paris?checkin=2027-02-14&checkout=2027-02-17&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 - [Hôtel Madison](https://boutiqo.co/fr/hotels/hotel-madison-paris?checkin=2027-02-14&checkout=2027-02-17&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/wine-paris
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/wine-paris?checkin=2027-02-14&checkout=2027-02-17&adults=1#prices
 
 ## Salon de l'Agriculture 2027
 
@@ -324,7 +324,7 @@ Les petits hôtels les plus proches de la station Sèvres-Babylone :
 - [Hotel Montalembert](https://boutiqo.co/fr/hotels/hotel-montalembert-paris?checkin=2027-02-26&checkout=2027-02-28&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
 - [Hôtel Madison](https://boutiqo.co/fr/hotels/hotel-madison-paris?checkin=2027-02-26&checkout=2027-02-28&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/salon-de-l-agriculture-paris
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/salon-de-l-agriculture-paris?checkin=2027-02-26&checkout=2027-02-28&adults=2#prices
 
 ## Fashion Week de Milan 2027
 
@@ -338,7 +338,7 @@ Les petits hôtels les plus proches de la Via Monte Napoleone qui avaient encore
 - [Milhouse Suites Duomo](https://boutiqo.co/fr/hotels/milhouse-suites-duomo-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2): environ 7 minutes à pied
 - [The Street Milano Duomo, a Design Boutique Hotel](https://boutiqo.co/fr/hotels/the-street-milano-duomo-a-design-boutique-hotel-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2): environ 7 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fashion-week-milan
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fashion-week-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2#prices
 
 ## Fashion Week de Paris, mars 2027
 
@@ -352,7 +352,7 @@ Les petits hôtels les plus proches des Tuileries qui avaient encore une chambre
 - [Hotel Lumen Paris Louvre](https://boutiqo.co/fr/hotels/hotel-lumen-paris-louvre-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2): environ 4 minutes à pied, réception ouverte toute la nuit
 - [Hotel Duminy-Vendome](https://boutiqo.co/fr/hotels/hotel-duminy-vendome-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2): environ 4 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fashion-week-paris
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/fashion-week-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2#prices
 
 ## Global Industrie 2027
 
@@ -366,7 +366,7 @@ Les petits hôtels les plus proches de la place Bellecour :
 - [Boscolo Lyon Hôtel & Spa](https://boutiqo.co/fr/hotels/boscolo-lyon-hotel-spa-lyon?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 9 minutes à pied
 - [Hôtel Alexandra](https://boutiqo.co/fr/hotels/hotel-alexandra-lyon?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/global-industrie-lyon
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/global-industrie-lyon?checkin=2027-03-14&checkout=2027-03-18&adults=1#prices
 
 ## MIPIM 2027
 
@@ -380,7 +380,7 @@ Les petits hôtels les plus proches de la gare de Nice-Ville :
 - [Boscolo Nice Hotel & Spa](https://boutiqo.co/fr/hotels/boscolo-nice-hotel-spa-nice?checkin=2027-03-15&checkout=2027-03-18&adults=1): environ 10 minutes à pied
 - [Gounod Hotel](https://boutiqo.co/fr/hotels/gounod-hotel-nice?checkin=2027-03-15&checkout=2027-03-18&adults=1): environ 10 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/mipim-cannes-dormir-a-nice
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/mipim-cannes-dormir-a-nice?checkin=2027-03-15&checkout=2027-03-18&adults=1#prices
 
 ## KubeCon Europe 2027
 
@@ -394,7 +394,7 @@ Les petits hôtels les plus proches de la Plaça d'Espanya qui avaient encore un
 - [Casa Elliot Hotel](https://boutiqo.co/fr/hotels/casa-elliot-hotel-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 25 minutes à pied
 - [Hotel Brummell](https://boutiqo.co/fr/hotels/hotel-brummell-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 25 minutes à pied
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/kubecon-europe-barcelone
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/kubecon-europe-barcelone?checkin=2027-03-14&checkout=2027-03-18&adults=1#prices
 
 ## Cosmoprof Bologne 2027
 
@@ -406,7 +406,7 @@ Les petits hôtels les plus proches de la gare Bologna Centrale qui avaient enco
 - [Grand Hotel Majestic gia' Baglioni](https://boutiqo.co/fr/hotels/grand-hotel-majestic-gia-baglioni-bologna?checkin=2027-03-17&checkout=2027-03-20&adults=1): environ 20 minutes à pied
 - [Suite Hotel Elite](https://boutiqo.co/fr/hotels/suite-hotel-elite-bologna?checkin=2027-03-17&checkout=2027-03-20&adults=1): environ 1,9 km, réception ouverte toute la nuit
 
-Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/cosmoprof-bologne
+Tous les hôtels, avec distances, chambres libres et prix du jour : https://boutiqo.co/fr/evenements/cosmoprof-bologne?checkin=2027-03-17&checkout=2027-03-20&adults=1#prices
 
 ## Comment la liste est faite
 
