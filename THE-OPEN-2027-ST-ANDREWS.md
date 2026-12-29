@@ -31,6 +31,14 @@ The hotels that had a room, by name, with links to their dates: **https://boutiq
 | Kirkcaldy | 40 km | direct train to Leuchars | none | none |
 | Perth | 56 km |  | 1 | 2 |
 
+## Hotels that had a room, by name
+
+Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The link opens them on these nights.
+
+- **[Dundee](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#dundee):** Malmaison Dundee; Woodlands Hotel
+- **[St Andrews](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#st-andrews):** The Inn at Lathones
+- **[Perth](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#perth):** St Johns Barossa Gardens
+
 ## Before you book
 
 **Can I drive to the Old Course?** Only as far as the Park & Ride: all public parking is there. The bus from it to the course is free, and you cannot leave the car there overnight.
