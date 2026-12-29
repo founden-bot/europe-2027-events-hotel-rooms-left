@@ -1,6 +1,6 @@
 # Salons de janvier à mars 2027 : où dormir à Paris, Lyon, Bruxelles, Genève, Barcelone, Madrid, Milan, Florence et Nice ?
 
-**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 21 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
+**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 25 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
 
@@ -160,6 +160,18 @@ Les petits hôtels les plus proches du campus de l'ULB qui avaient encore une ch
 - [Hotel Manos Premier](https://boutiqo.co/fr/hotels/hotel-manos-premier-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): environ 2,5 km
 - [Harmon House - Hotel & Spa](https://boutiqo.co/fr/hotels/harmon-house-hotel-spa-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): environ 2,6 km
 
+## Copenhagen Fashion Week, février 2027
+
+Logez près de Kongens Nytorv, au cœur de la vieille ville : les quatre lignes de métro s'y arrêtent, et chaque défilé est à un court trajet. La semaine a lieu du lundi 1er au vendredi 5 février 2027.
+
+Les petits hôtels les plus proches de Kongens Nytorv qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+
+- [Boutique Hotel Herman K](https://boutiqo.co/fr/hotels/boutique-hotel-herman-k-copenhagen?checkin=2027-02-01&checkout=2027-02-04&adults=2): environ 3 minutes à pied, réception ouverte toute la nuit
+- [Hotel Sanders](https://boutiqo.co/fr/hotels/hotel-sanders-copenhagen?checkin=2027-02-01&checkout=2027-02-04&adults=2): environ 3 minutes à pied
+- [Hotel Skt. Annæ](https://boutiqo.co/fr/hotels/hotel-skt-ann-copenhagen?checkin=2027-02-01&checkout=2027-02-04&adults=2): environ 7 minutes à pied, réception ouverte toute la nuit
+- [Hotel Petra](https://boutiqo.co/fr/hotels/hotel-petra-copenhagen?checkin=2027-02-01&checkout=2027-02-04&adults=2): environ 9 minutes à pied
+- [Admiral Hotel Copenhagen](https://boutiqo.co/fr/hotels/admiral-hotel-copenhagen-copenhagen?checkin=2027-02-01&checkout=2027-02-04&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
+
 ## ISE Barcelone 2027
 
 Logez autour de la Plaça d'Espanya, à Sant Antoni ou dans l'Eixample gauche : des trains FGC relient la Plaça d'Espanya à Europa | Fira, l'arrêt du salon. Integrated Systems Europe a lieu du mardi 2 au vendredi 5 février 2027.
@@ -240,6 +252,30 @@ Les petits hôtels les plus proches de la station Sèvres-Babylone :
 
 Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/salon-de-l-agriculture-paris
 
+## Fashion Week de Milan 2027
+
+Logez entre le Duomo, Monte Napoleone et Brera : les défilés sont répartis dans toute la ville, et du centre aucun n'est loin. La semaine de la femme a lieu du mardi 23 février au lundi 1er mars 2027.
+
+Les petits hôtels les plus proches de la Via Monte Napoleone qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+
+- [Hotel Manzoni](https://boutiqo.co/fr/hotels/hotel-manzoni-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2): environ 3 minutes à pied
+- [Sospeso Boutique Hotel](https://boutiqo.co/fr/hotels/sospeso-boutique-hotel-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2): environ 4 minutes à pied
+- [Sina De La Ville](https://boutiqo.co/fr/hotels/sina-de-la-ville-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2): environ 6 minutes à pied
+- [Milhouse Suites Duomo](https://boutiqo.co/fr/hotels/milhouse-suites-duomo-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2): environ 7 minutes à pied
+- [The Street Milano Duomo, a Design Boutique Hotel](https://boutiqo.co/fr/hotels/the-street-milano-duomo-a-design-boutique-hotel-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2): environ 7 minutes à pied, réception ouverte toute la nuit
+
+## Fashion Week de Paris, mars 2027
+
+Logez autour des Tuileries, du Palais-Royal ou dans le Marais : les défilés ont lieu dans toute la ville, et la ligne 1 du métro relie ces quartiers aux Champs-Élysées. La semaine de la femme a lieu du lundi 1er au mardi 9 mars 2027.
+
+Les petits hôtels les plus proches des Tuileries qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+
+- [Hôtel Regina Louvre](https://boutiqo.co/fr/hotels/hotel-regina-louvre-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2): environ 2 minutes à pied, réception ouverte toute la nuit
+- [Hôtel Le Pradey](https://boutiqo.co/fr/hotels/hotel-le-pradey-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2): environ 2 minutes à pied, réception ouverte toute la nuit
+- [Hotel Louvre Montana](https://boutiqo.co/fr/hotels/hotel-louvre-montana-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2): environ 2 minutes à pied, réception ouverte toute la nuit
+- [Hotel Lumen Paris Louvre](https://boutiqo.co/fr/hotels/hotel-lumen-paris-louvre-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2): environ 4 minutes à pied, réception ouverte toute la nuit
+- [Hotel Duminy-Vendome](https://boutiqo.co/fr/hotels/hotel-duminy-vendome-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2): environ 4 minutes à pied, réception ouverte toute la nuit
+
 ## Global Industrie 2027
 
 Dormez dans le centre près d'un arrêt de la ligne D du métro, comme Bellecour, Vieux Lyon ou Saxe-Gambetta : elle vous mène à Grange Blanche, d'où le tram T5 continue vers Eurexpo. Global Industrie a lieu du lundi 15 au jeudi 18 mars 2027.
@@ -279,6 +315,16 @@ Les petits hôtels les plus proches de la Plaça d'Espanya qui avaient encore un
 - [Hotel Concordia Barcelona](https://boutiqo.co/fr/hotels/hotel-concordia-barcelona-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 15 minutes à pied
 - [Casa Elliot Hotel](https://boutiqo.co/fr/hotels/casa-elliot-hotel-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 25 minutes à pied
 - [Hotel Brummell](https://boutiqo.co/fr/hotels/hotel-brummell-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 25 minutes à pied
+
+## Cosmoprof Bologne 2027
+
+Logez entre la gare Bologna Centrale et la vieille ville : les bus 35 et 38 vont de la gare au salon, et le soir vous allez dîner à pied sous les arcades. Le Cosmoprof a lieu du jeudi 18 au dimanche 21 mars 2027.
+
+Les petits hôtels les plus proches de la gare Bologna Centrale qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+
+- [Central City Inn](https://boutiqo.co/fr/hotels/central-city-inn-bologna?checkin=2027-03-17&checkout=2027-03-20&adults=1): environ 8 minutes à pied
+- [Grand Hotel Majestic gia' Baglioni](https://boutiqo.co/fr/hotels/grand-hotel-majestic-gia-baglioni-bologna?checkin=2027-03-17&checkout=2027-03-20&adults=1): environ 20 minutes à pied
+- [Suite Hotel Elite](https://boutiqo.co/fr/hotels/suite-hotel-elite-bologna?checkin=2027-03-17&checkout=2027-03-20&adults=1): environ 1,9 km, réception ouverte toute la nuit
 
 ## Comment la liste est faite
 
