@@ -1,6 +1,6 @@
-# Salons de janvier à mars 2027 : où dormir à Paris, Lyon, Bruxelles, Genève, Barcelone, Madrid, Milan, Florence et Nice ?
+# Salons de janvier à mars 2027 : où dormir à Paris, Lyon, Bruxelles, Genève, Barcelone, Madrid, Milan, Vérone, Florence et Nice ?
 
-**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 26 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
+**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 29 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
 
@@ -42,6 +42,18 @@ Les petits hôtels les plus proches de la gare Châtelet-Les Halles :
 
 Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/maison-objet-paris-janvier
 
+## Fashion Week homme de Milan, janvier 2027
+
+Logez entre le Duomo, Monte Napoleone et Brera : les défilés sont répartis dans toute la ville et, depuis le centre, aucun n'est loin. La semaine masculine a lieu du vendredi 15 au mardi 19 janvier 2027.
+
+Les petits hôtels les plus proches de la Via Monte Napoleone :
+
+- [Portrait Milano - Lungarno Collection](https://boutiqo.co/fr/hotels/portrait-milano-lungarno-collection-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): environ 2 minutes à pied
+- [Hotel Manzoni](https://boutiqo.co/fr/hotels/hotel-manzoni-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): environ 3 minutes à pied
+- [Sospeso Boutique Hotel](https://boutiqo.co/fr/hotels/sospeso-boutique-hotel-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): environ 4 minutes à pied
+- [The Corner Duomo Hotel](https://boutiqo.co/fr/hotels/the-corner-duomo-hotel-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): environ 5 minutes à pied
+- [AH - Duomo Essence](https://boutiqo.co/fr/hotels/ah-duomo-essence-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): environ 6 minutes à pied
+
 ## Who's Next et Salon de la Lingerie, janvier 2027
 
 Dormez près d'un arrêt de la ligne 12 du métro, comme Sèvres-Babylone, Rue du Bac ou Concorde : elle va directement à Porte de Versailles, la station du salon. Who's Next et le Salon International de la Lingerie ont lieu tous les deux du samedi 16 au lundi 18 janvier 2027.
@@ -55,6 +67,18 @@ Les petits hôtels les plus proches de la station Sèvres-Babylone :
 - [Hôtel Madison](https://boutiqo.co/fr/hotels/hotel-madison-paris?checkin=2027-01-15&checkout=2027-01-18&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 
 Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/whos-next-salon-lingerie-paris
+
+## ICE Barcelone 2027
+
+Logez autour de la Plaça d'Espanya, à Sant Antoni ou dans l'Eixample gauche : des trains FGC relient la Plaça d'Espanya à Europa | Fira, l'arrêt du salon. ICE a lieu du lundi 18 au mercredi 20 janvier 2027.
+
+Les petits hôtels les plus proches de la Plaça d'Espanya :
+
+- [Hotel Villa Emilia](https://boutiqo.co/fr/hotels/hotel-villa-emilia-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
+- [Hotel Abbot](https://boutiqo.co/fr/hotels/hotel-abbot-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
+- [Hotel Concordia Barcelona](https://boutiqo.co/fr/hotels/hotel-concordia-barcelona-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): environ 15 minutes à pied
+- [Acevi Villarroel](https://boutiqo.co/fr/hotels/acevi-villarroel-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): environ 20 minutes à pied
+- [Casa Elliot Hotel](https://boutiqo.co/fr/hotels/casa-elliot-hotel-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): environ 25 minutes à pied
 
 ## Semaines de la mode masculine et de la haute couture, janvier 2027
 
@@ -93,6 +117,18 @@ Les petits hôtels les plus proches de la place Bellecour :
 - [Hôtel Alexandra](https://boutiqo.co/fr/hotels/hotel-alexandra-lyon?checkin=2027-01-20&checkout=2027-01-23&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
 
 Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/sirha-lyon
+
+## Motor Bike Expo 2027
+
+Logez entre la gare Porta Nuova et la Piazza Bra : les bus de la gare vont au salon en moins de dix minutes, et vous dînez dans la vieille ville à pied. La Motor Bike Expo a lieu du vendredi 22 au dimanche 24 janvier 2027.
+
+Les petits hôtels les plus proches de la gare Porta Nuova :
+
+- [Ark Hotel](https://boutiqo.co/fr/hotels/ark-hotel-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): environ 9 minutes à pied
+- [Hotel Giberti & Spa](https://boutiqo.co/fr/hotels/hotel-giberti-spa-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): environ 10 minutes à pied
+- [Hotel San Pietro](https://boutiqo.co/fr/hotels/hotel-san-pietro-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): environ 15 minutes à pied
+- [Boutique Hotel Trieste - Adults Only](https://boutiqo.co/fr/hotels/boutique-hotel-trieste-adults-only-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): environ 15 minutes à pied
+- [Casa Turandot Verona](https://boutiqo.co/fr/hotels/casa-turandot-verona-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): environ 20 minutes à pied
 
 ## BRAFA 2027
 
