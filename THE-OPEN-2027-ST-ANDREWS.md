@@ -4,6 +4,8 @@ The Championship runs from Thursday 15 to Sunday 18 July 2027, with practice day
 
 **On 25 December 2026 we looked in 22 towns for 14 to 19 July: 4 hotels still had a room, and so did 15 apartments, holiday homes and guest houses.** Most hotels: Dundee (2), St Andrews (1), Perth (1). 19 of the 22 towns had no hotel left.
 
+Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe, from its own checks. How we checked is at the end.
+
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay**
 
 | Town | To the Old Course | Without a car | Hotels with a room | Apartments, homes, guest houses |
