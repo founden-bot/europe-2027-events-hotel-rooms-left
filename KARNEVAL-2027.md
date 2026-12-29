@@ -19,7 +19,7 @@ Von den 10 kleinen Hotels, die am nächsten zum Alter Markt liegen, hatten 8 noc
 
 Kein Zimmer mehr: Hotel An der Philharmonie, Hotel Brandenburger Hof.
 
-Entfernungen und Links zu diesen Nächten: https://boutiqo.co/de/veranstaltungen/karneval-koeln
+Zimmer und Preise von heute für diese Nächte, mit den Entfernungen: https://boutiqo.co/de/veranstaltungen/karneval-koeln?checkin=2027-02-06&checkout=2027-02-09#prices
 
 ## Basler Fasnacht 2027: Nächte vom 14. bis 18. Februar 2027
 
@@ -32,7 +32,7 @@ Von den 11 kleinen Hotels, die am nächsten zum Marktplatz liegen, hatten 4 noch
 
 Kein Zimmer mehr: Hotel Märthof Basel, Krafft Basel, Consum Boutique Hotel, hotel brasserie au violon, Hotel Locanda, BLOOM Boutique Hotel & Lounge Basel, Hotel Metropol Basel.
 
-Entfernungen und Links zu diesen Nächten: https://boutiqo.co/de/veranstaltungen/basler-fasnacht
+Zimmer und Preise von heute für diese Nächte, mit den Entfernungen: https://boutiqo.co/de/veranstaltungen/basler-fasnacht?checkin=2027-02-14&checkout=2027-02-18#prices
 
 ## Karneval in Venedig 2027: Nächte vom 5. bis 9. Februar 2027
 
@@ -48,7 +48,7 @@ Von den 11 kleinen Hotels, die am nächsten zum Markusplatz liegen, hatten 7 noc
 
 Kein Zimmer mehr: San Marco Palace, Hotel Colombina, Monaco & Grand Canal, Residenza Ca' San Marco.
 
-Entfernungen und Links zu diesen Nächten: https://boutiqo.co/de/veranstaltungen/karneval-venedig
+Zimmer und Preise von heute für diese Nächte, mit den Entfernungen: https://boutiqo.co/de/veranstaltungen/karneval-venedig?checkin=2027-02-05&checkout=2027-02-09#prices
 
 ## Karneval in Nizza 2027: Nächte vom 12. bis 15. Februar 2027
 
@@ -68,7 +68,7 @@ Von den 12 kleinen Hotels, die am nächsten zur Place Masséna liegen, hatten 11
 
 Kein Zimmer mehr: Boutique Hotel Neptune Nice.
 
-Entfernungen und Links zu diesen Nächten: https://boutiqo.co/de/veranstaltungen/karneval-nizza
+Zimmer und Preise von heute für diese Nächte, mit den Entfernungen: https://boutiqo.co/de/veranstaltungen/karneval-nizza?checkin=2027-02-12&checkout=2027-02-15#prices
 
 ## So haben wir nachgesehen
 
