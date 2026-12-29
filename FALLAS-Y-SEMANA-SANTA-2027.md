@@ -17,7 +17,7 @@ De los 10 hoteles pequeños más cercanos a la Plaza del Ayuntamiento, 6 tenían
 
 Sin habitación: The Valentia Cabillers, The Valentia Corretgería, Palacio Vallier by MYR Hotels, Ad Hoc Carmen.
 
-Distancias y enlaces a esas noches (página en inglés): https://boutiqo.co/events/las-fallas-valencia
+Habitaciones y precios de hoy para esas noches, con las distancias (página en inglés): https://boutiqo.co/events/las-fallas-valencia?checkin=2027-03-17&checkout=2027-03-20#prices
 
 ## Semana Santa de Sevilla 2027: noches del 24 al 28 de marzo de 2027
 
@@ -34,7 +34,7 @@ De los 11 hoteles pequeños más cercanos a la Catedral, 8 tenían habitación, 
 
 Sin habitación: Hotel Doña María, La Puerta de Palacio - Adults Only, El Rey Moro Hotel Boutique.
 
-Distancias y enlaces a esas noches (página en inglés): https://boutiqo.co/events/semana-santa-seville
+Habitaciones y precios de hoy para esas noches, con las distancias (página en inglés): https://boutiqo.co/events/semana-santa-seville?checkin=2027-03-24&checkout=2027-03-28#prices
 
 ## Cómo lo hemos mirado
 
