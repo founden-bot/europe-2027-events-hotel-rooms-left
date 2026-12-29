@@ -2,6 +2,8 @@
 
 **El 23 de diciembre de 2026 abrimos una a una las páginas de Booking.com de los hoteles pequeños más cercanos. Aún tenían habitación: Las Fallas de Valencia (6 de 10), Semana Santa de Sevilla (8 de 11).**
 
+Lista elaborada por Boutiqo (https://boutiqo.co), un comparador de hoteles pequeños en Europa, a partir de sus propias comprobaciones. Al final explicamos cómo lo miramos.
+
 ## Las Fallas de Valencia 2027: noches del 17 al 20 de marzo de 2027
 
 De los 10 hoteles pequeños más cercanos a la Plaza del Ayuntamiento, 6 tenían habitación, primero el más cercano:
