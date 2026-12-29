@@ -2,6 +2,8 @@
 
 **Le 23 décembre 2026, nous avons ouvert une par une les pages Booking.com des petits hôtels les plus proches. Avaient encore une chambre : Carnaval de Nice (11 sur 12), Carnaval de Venise (7 sur 11), Carnaval de Bâle (4 sur 11), Carnaval de Cologne (8 sur 10).**
 
+Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
+
 ## Carnaval de Nice 2027 : nuits du 12 au 15 février 2027
 
 Des 12 petits hôtels les plus proches de la place Masséna, 11 avaient encore une chambre, le plus proche en premier :
