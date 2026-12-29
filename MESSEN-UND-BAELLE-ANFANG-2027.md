@@ -1,6 +1,6 @@
-# Handball-WM, Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Köln, Wien, Salzburg, Brüssel, Barcelona, Madrid, Mailand und Florenz?
+# Handball-WM, Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Köln, Wien, Salzburg, Brüssel, Barcelona, Madrid, Mailand, Verona und Florenz?
 
-**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 28 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
+**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 31 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
@@ -42,6 +42,18 @@ Kleine Hotels mit dem kürzesten Weg zum Sendlinger Tor:
 - [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß
 - [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 
+## Mailänder Männermodewoche Januar 2027
+
+Wohnen Sie zwischen Dom, Monte Napoleone und Brera: Die Schauen sind über die ganze Stadt verteilt, und von der Mitte aus ist keine weit weg. Die Männermodewoche läuft von Freitag, 15., bis Dienstag, 19. Januar 2027.
+
+Kleine Hotels mit dem kürzesten Weg zur Via Monte Napoleone:
+
+- [Portrait Milano - Lungarno Collection](https://boutiqo.co/de/hotels/portrait-milano-lungarno-collection-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): etwa 2 Minuten zu Fuß
+- [Hotel Manzoni](https://boutiqo.co/de/hotels/hotel-manzoni-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): etwa 3 Minuten zu Fuß
+- [Sospeso Boutique Hotel](https://boutiqo.co/de/hotels/sospeso-boutique-hotel-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): etwa 4 Minuten zu Fuß
+- [The Corner Duomo Hotel](https://boutiqo.co/de/hotels/the-corner-duomo-hotel-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): etwa 5 Minuten zu Fuß
+- [AH - Duomo Essence](https://boutiqo.co/de/hotels/ah-duomo-essence-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): etwa 6 Minuten zu Fuß
+
 ## Grüne Woche Berlin 2027
 
 Wohnen Sie in Charlottenburg, rund um den Zoologischen Garten oder den Savignyplatz: Von beiden fährt die S-Bahn nach Messe Süd, der Station am Eingang Süd. Die Grüne Woche läuft von Freitag, 15., bis Sonntag, 24. Januar 2027.
@@ -55,6 +67,18 @@ Kleine Hotels mit dem kürzesten Weg zum Bahnhof Zoologischer Garten:
 - [Hotel Chateau Berlin Kurfürstendamm](https://boutiqo.co/de/hotels/hotel-chateau-berlin-kurfurstendamm-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2): etwa 15 Minuten zu Fuß
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/gruene-woche-berlin
+
+## ICE Barcelona 2027
+
+Wohnen Sie an der Plaça d'Espanya, in Sant Antoni oder im linken Eixample: Von der Plaça d'Espanya fahren FGC-Züge bis Europa | Fira, der Station an der Messe. Die ICE läuft von Montag, 18., bis Mittwoch, 20. Januar 2027.
+
+Kleine Hotels mit dem kürzesten Weg zur Plaça d'Espanya:
+
+- [Hotel Villa Emilia](https://boutiqo.co/de/hotels/hotel-villa-emilia-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Abbot](https://boutiqo.co/de/hotels/hotel-abbot-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Concordia Barcelona](https://boutiqo.co/de/hotels/hotel-concordia-barcelona-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): etwa 15 Minuten zu Fuß
+- [Acevi Villarroel](https://boutiqo.co/de/hotels/acevi-villarroel-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): etwa 20 Minuten zu Fuß
+- [Casa Elliot Hotel](https://boutiqo.co/de/hotels/casa-elliot-hotel-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): etwa 25 Minuten zu Fuß
 
 ## FITUR 2027
 
@@ -119,6 +143,18 @@ Kleine Hotels mit dem kürzesten Weg zum Alexanderplatz:
 - [Monbijou Hotel](https://boutiqo.co/de/hotels/monbijou-hotel-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 15 Minuten zu Fuß
 - [Myer's Hotel Berlin](https://boutiqo.co/de/hotels/myer-s-hotel-berlin-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 20 Minuten zu Fuß
 - [Hotel Alex Berlin](https://boutiqo.co/de/hotels/hotel-alex-berlin-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 20 Minuten zu Fuß
+
+## Motor Bike Expo 2027
+
+Wohnen Sie zwischen dem Bahnhof Porta Nuova und der Piazza Bra: Busse vom Bahnhof sind in weniger als zehn Minuten an der Messe, und zum Abendessen gehen Sie zu Fuß in die Altstadt. Die Motor Bike Expo läuft von Freitag, 22., bis Sonntag, 24. Januar 2027.
+
+Kleine Hotels mit dem kürzesten Weg zum Bahnhof Porta Nuova:
+
+- [Ark Hotel](https://boutiqo.co/de/hotels/ark-hotel-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): etwa 9 Minuten zu Fuß
+- [Hotel Giberti & Spa](https://boutiqo.co/de/hotels/hotel-giberti-spa-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): etwa 10 Minuten zu Fuß
+- [Hotel San Pietro](https://boutiqo.co/de/hotels/hotel-san-pietro-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): etwa 15 Minuten zu Fuß
+- [Boutique Hotel Trieste - Adults Only](https://boutiqo.co/de/hotels/boutique-hotel-trieste-adults-only-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): etwa 15 Minuten zu Fuß
+- [Casa Turandot Verona](https://boutiqo.co/de/hotels/casa-turandot-verona-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): etwa 20 Minuten zu Fuß
 
 ## opti 2027
 
