@@ -19,7 +19,7 @@ Van de 10 kleine hotels die het dichtst bij de Alter Markt liggen, hadden er 8 n
 
 Geen kamer meer: Hotel An der Philharmonie, Hotel Brandenburger Hof.
 
-Afstanden en links naar deze nachten: https://boutiqo.co/nl/evenementen/carnaval-keulen
+Kamers en prijzen van vandaag voor deze nachten, met de afstanden: https://boutiqo.co/nl/evenementen/carnaval-keulen?checkin=2027-02-06&checkout=2027-02-09#prices
 
 ## Carnaval van Venetië 2027: nachten van 5 tot 9 februari 2027
 
@@ -35,7 +35,7 @@ Van de 11 kleine hotels die het dichtst bij het San Marcoplein liggen, hadden er
 
 Geen kamer meer: San Marco Palace, Hotel Colombina, Monaco & Grand Canal, Residenza Ca' San Marco.
 
-Afstanden en links naar deze nachten: https://boutiqo.co/nl/evenementen/carnaval-venetie
+Kamers en prijzen van vandaag voor deze nachten, met de afstanden: https://boutiqo.co/nl/evenementen/carnaval-venetie?checkin=2027-02-05&checkout=2027-02-09#prices
 
 ## Carnaval van Nice 2027: nachten van 12 tot 15 februari 2027
 
@@ -55,7 +55,7 @@ Van de 12 kleine hotels die het dichtst bij Place Masséna liggen, hadden er 11 
 
 Geen kamer meer: Boutique Hotel Neptune Nice.
 
-Afstanden en links naar deze nachten: https://boutiqo.co/nl/evenementen/carnaval-nice
+Kamers en prijzen van vandaag voor deze nachten, met de afstanden: https://boutiqo.co/nl/evenementen/carnaval-nice?checkin=2027-02-12&checkout=2027-02-15#prices
 
 ## Carnaval van Basel 2027: nachten van 14 tot 18 februari 2027
 
@@ -68,7 +68,7 @@ Van de 11 kleine hotels die het dichtst bij de Marktplatz liggen, hadden er 4 no
 
 Geen kamer meer: Hotel Märthof Basel, Krafft Basel, Consum Boutique Hotel, hotel brasserie au violon, Hotel Locanda, BLOOM Boutique Hotel & Lounge Basel, Hotel Metropol Basel.
 
-Afstanden en links naar deze nachten: https://boutiqo.co/nl/evenementen/carnaval-basel
+Kamers en prijzen van vandaag voor deze nachten, met de afstanden: https://boutiqo.co/nl/evenementen/carnaval-basel?checkin=2027-02-14&checkout=2027-02-18#prices
 
 ## Zo hebben we gekeken
 
