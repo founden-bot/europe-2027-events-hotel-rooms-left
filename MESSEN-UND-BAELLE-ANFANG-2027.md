@@ -1,6 +1,6 @@
 # Handball-WM, Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Köln, Wien, Salzburg, Brüssel, Barcelona, Madrid, Mailand und Florenz?
 
-**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 27 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
+**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 28 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
@@ -107,6 +107,18 @@ Kleine Hotels mit dem kürzesten Weg zur Staatsoper:
 - [Aviano Boutique Hotel](https://boutiqo.co/de/hotels/aviano-boutique-hotel-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 4 Minuten zu Fuß
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/wiener-baelle-januar
+
+## CTM und transmediale 2027
+
+Wohnen Sie rund um den Alexanderplatz in Mitte: Zur Volksbühne ist es ein kurzer Fußweg, Berghain und Radialsystem liegen nahe dem Ostbahnhof, zwei Stationen mit der S-Bahn. Das CTM Festival läuft von Freitag, 22., bis Sonntag, 31. Januar 2027, die transmediale von Donnerstag, 28., bis Sonntag, 31. Januar im silent green im Wedding.
+
+Kleine Hotels mit dem kürzesten Weg zum Alexanderplatz:
+
+- [Classik Hotel Alexander Plaza](https://boutiqo.co/de/hotels/classik-hotel-alexander-plaza-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 10 Minuten zu Fuß
+- [Casa Camper Berlin](https://boutiqo.co/de/hotels/casa-camper-berlin-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 10 Minuten zu Fuß
+- [Monbijou Hotel](https://boutiqo.co/de/hotels/monbijou-hotel-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 15 Minuten zu Fuß
+- [Myer's Hotel Berlin](https://boutiqo.co/de/hotels/myer-s-hotel-berlin-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 20 Minuten zu Fuß
+- [Hotel Alex Berlin](https://boutiqo.co/de/hotels/hotel-alex-berlin-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 20 Minuten zu Fuß
 
 ## opti 2027
 
