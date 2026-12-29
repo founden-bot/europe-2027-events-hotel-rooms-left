@@ -1,6 +1,6 @@
 # Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Salzburg, Wien und Köln?
 
-**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 9 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
+**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 10 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
@@ -59,6 +59,18 @@ Kleine Hotels mit kurzem Weg zur Staatsoper:
 - [Aviano Boutique Hotel](https://boutiqo.co/de/hotels/aviano-boutique-hotel-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 4 Minuten zu Fuß
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/wiener-baelle-januar
+
+## opti 2027
+
+Am besten wohnen Sie in der Altstadt an einer Haltestelle der U2, etwa Sendlinger Tor, Königsplatz oder Hauptbahnhof: Die U2 fährt direkt bis Messestadt West, von dort bringt Sie ein Shuttlebus zum Eingang Nord. Die opti läuft von Freitag, 29., bis Sonntag, 31. Januar 2027.
+
+Kleine Hotels mit kurzem Weg zum Sendlinger Tor:
+
+- [Hotel Kraft](https://boutiqo.co/de/hotels/hotel-kraft-munich?checkin=2027-01-28&checkout=2027-01-31&adults=1): etwa 8 Minuten zu Fuß
+- [Cocoon München Sendlinger Tor](https://boutiqo.co/de/hotels/cocoon-munchen-sendlinger-tor-munich?checkin=2027-01-28&checkout=2027-01-31&adults=1): etwa 8 Minuten zu Fuß
+- [Hotel Blauer Bock](https://boutiqo.co/de/hotels/hotel-blauer-bock-munich?checkin=2027-01-28&checkout=2027-01-31&adults=1): etwa 9 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-01-28&checkout=2027-01-31&adults=1): etwa 10 Minuten zu Fuß
+- [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-01-28&checkout=2027-01-31&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 
 ## Berlin Fashion Week, Januar 2027
 
