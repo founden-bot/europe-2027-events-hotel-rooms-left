@@ -2,6 +2,8 @@
 
 **Am 23. Dezember 2026 haben wir die kleinen Hotels in der Nähe einzeln auf Booking.com geöffnet. Ein freies Zimmer hatten noch: Kölner Karneval (8 von 10), Basler Fasnacht (4 von 11), Karneval in Venedig (7 von 11), Karneval in Nizza (11 von 12).**
 
+Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
+
 ## Kölner Karneval 2027: Nächte vom 6. bis 9. Februar 2027
 
 Von den 10 kleinen Hotels, die am nächsten zum Alter Markt liegen, hatten 8 noch ein Zimmer, das nächste zuerst:
