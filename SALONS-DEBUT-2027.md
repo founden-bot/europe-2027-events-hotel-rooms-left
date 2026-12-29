@@ -8,7 +8,7 @@ Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtel
 
 Dormez près d'un arrêt de la ligne 6 du métro, comme Louise ou Porte de Namur : elle va directement à Heysel, à environ 800 mètres de l'entrée de l'ING Arena. Le salon est ouvert à tous du samedi 9 au dimanche 17 janvier 2027.
 
-De petits hôtels proches de la station Louise :
+Les petits hôtels les plus proches de la station Louise :
 
 - [The Hotel Brussels](https://boutiqo.co/fr/hotels/the-hotel-brussels-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): environ 3 minutes à pied, réception ouverte toute la nuit
 - [Hotel Manos Stephanie](https://boutiqo.co/fr/hotels/hotel-manos-stephanie-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): environ 9 minutes à pied
@@ -20,7 +20,7 @@ De petits hôtels proches de la station Louise :
 
 Logez entre la Fortezza da Basso et la gare Santa Maria Novella : le salon, le train et la vieille ville sont alors accessibles à pied. Le Pitti Uomo a lieu du mardi 12 au vendredi 15 janvier 2027, de 9 h à 18 h, et il est réservé aux professionnels.
 
-De petits hôtels proches de la Fortezza da Basso qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+Les petits hôtels les plus proches de la Fortezza da Basso qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
 
 - [Hotel Embassy](https://boutiqo.co/fr/hotels/hotel-embassy-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): environ 7 minutes à pied, réception ouverte toute la nuit
 - [Hotel Glance In Florence](https://boutiqo.co/fr/hotels/hotel-glance-in-florence-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): environ 7 minutes à pied
@@ -32,7 +32,7 @@ De petits hôtels proches de la Fortezza da Basso qui avaient encore une chambre
 
 Dormez au centre de Paris près d'un arrêt du RER B, comme Châtelet-Les Halles ou Saint-Michel : le même train vous mène à Parc des Expositions, la gare du salon. L'édition de janvier a lieu du jeudi 14 au lundi 18 janvier 2027.
 
-De petits hôtels proches de la gare Châtelet-Les Halles :
+Les petits hôtels les plus proches de la gare Châtelet-Les Halles :
 
 - [Hotel Madame Reve](https://boutiqo.co/fr/hotels/hotel-madame-reve-paris?checkin=2027-01-13&checkout=2027-01-16&adults=2): environ 6 minutes à pied, réception ouverte toute la nuit
 - [L'Empire Paris - Louvre](https://boutiqo.co/fr/hotels/l-empire-paris-louvre-paris?checkin=2027-01-13&checkout=2027-01-16&adults=2): environ 6 minutes à pied, réception ouverte toute la nuit
@@ -46,7 +46,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Dormez près d'un arrêt de la ligne 12 du métro, comme Sèvres-Babylone, Rue du Bac ou Concorde : elle va directement à Porte de Versailles, la station du salon. Who's Next et le Salon International de la Lingerie ont lieu tous les deux du samedi 16 au lundi 18 janvier 2027.
 
-De petits hôtels proches de la station Sèvres-Babylone :
+Les petits hôtels les plus proches de la station Sèvres-Babylone :
 
 - [Hôtel Des Grands Voyageurs](https://boutiqo.co/fr/hotels/hotel-des-grands-voyageurs-paris?checkin=2027-01-15&checkout=2027-01-18&adults=1): environ 8 minutes à pied, réception ouverte toute la nuit
 - [Hotel & Spa La Belle Juliette](https://boutiqo.co/fr/hotels/hotel-spa-la-belle-juliette-paris?checkin=2027-01-15&checkout=2027-01-18&adults=1): environ 8 minutes à pied
@@ -60,7 +60,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Logez autour de Nuevos Ministerios, à Chamberí ou dans le nord de Salamanca : la ligne 8 du métro va de Nuevos Ministerios à Feria de Madrid, l'arrêt de l'entrée sud de l'IFEMA. La FITUR a lieu du 20 au 24 janvier 2027.
 
-De petits hôtels proches de la gare Nuevos Ministerios qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+Les petits hôtels les plus proches de la gare Nuevos Ministerios qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
 
 - [Suites Barrio de Salamanca](https://boutiqo.co/fr/hotels/suites-barrio-de-salamanca-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): environ 20 minutes à pied
 - [Relais & Châteaux Heritage Madrid](https://boutiqo.co/fr/hotels/relais-chateaux-heritage-madrid-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): environ 1,7 km
@@ -72,7 +72,7 @@ De petits hôtels proches de la gare Nuevos Ministerios qui avaient encore une c
 
 Dormez au centre près d'un arrêt du métro D, comme Bellecour, Vieux Lyon ou Saxe-Gambetta : il mène à Grange Blanche, d'où le tram T5 continue jusqu'à Eurexpo. Le Sirha Lyon a lieu du jeudi 21 au lundi 25 janvier 2027 et est réservé aux professionnels.
 
-De petits hôtels proches de la place Bellecour :
+Les petits hôtels les plus proches de la place Bellecour :
 
 - [MiHotel](https://boutiqo.co/fr/hotels/mihotel-lyon?checkin=2027-01-20&checkout=2027-01-23&adults=2): environ 2 minutes à pied
 - [Bayard Bellecour](https://boutiqo.co/fr/hotels/bayard-bellecour-lyon?checkin=2027-01-20&checkout=2027-01-23&adults=2): environ 2 minutes à pied, réception ouverte toute la nuit
@@ -86,7 +86,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Dormez près d'un arrêt de la ligne 6 du métro, comme Louise ou Porte de Namur : elle va directement à Heysel, presque en face de l'entrée du Hall 4. La BRAFA est ouverte du dimanche 24 au dimanche 31 janvier 2027, le lundi 25 étant réservé aux invités.
 
-De petits hôtels proches de la station Louise :
+Les petits hôtels les plus proches de la station Louise :
 
 - [The Hotel Brussels](https://boutiqo.co/fr/hotels/the-hotel-brussels-brussels?checkin=2027-01-23&checkout=2027-01-25&adults=2): environ 3 minutes à pied, réception ouverte toute la nuit
 - [Hotel Manos Stephanie](https://boutiqo.co/fr/hotels/hotel-manos-stephanie-brussels?checkin=2027-01-23&checkout=2027-01-25&adults=2): environ 9 minutes à pied
@@ -100,7 +100,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Dormez au centre de Paris près d'un arrêt du RER B, comme Châtelet-Les Halles ou Saint-Michel : le même train vous mène à Parc des Expositions, la gare du salon. Première Vision a lieu du mardi 26 au jeudi 28 janvier 2027.
 
-De petits hôtels proches de la gare Châtelet-Les Halles :
+Les petits hôtels les plus proches de la gare Châtelet-Les Halles :
 
 - [Hotel Madame Reve](https://boutiqo.co/fr/hotels/hotel-madame-reve-paris?checkin=2027-01-25&checkout=2027-01-28&adults=1): environ 6 minutes à pied, réception ouverte toute la nuit
 - [L'Empire Paris - Louvre](https://boutiqo.co/fr/hotels/l-empire-paris-louvre-paris?checkin=2027-01-25&checkout=2027-01-28&adults=1): environ 6 minutes à pied, réception ouverte toute la nuit
@@ -114,7 +114,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Logez près d'une station de la ligne 12 du métro, comme Sèvres-Babylone, Rue du Bac ou Concorde : elle va directement à Porte de Versailles, l'arrêt des halls. Pharmapack a lieu le mercredi 27 et le jeudi 28 janvier 2027, dans le hall 4.
 
-De petits hôtels proches de la station Sèvres-Babylone :
+Les petits hôtels les plus proches de la station Sèvres-Babylone :
 
 - [Hôtel Des Grands Voyageurs](https://boutiqo.co/fr/hotels/hotel-des-grands-voyageurs-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1): environ 8 minutes à pied, réception ouverte toute la nuit
 - [Hotel & Spa La Belle Juliette](https://boutiqo.co/fr/hotels/hotel-spa-la-belle-juliette-paris?checkin=2027-01-26&checkout=2027-01-28&adults=1): environ 8 minutes à pied
@@ -126,7 +126,7 @@ De petits hôtels proches de la station Sèvres-Babylone :
 
 Logez près de la gare Cornavin ou sur les quais de la rive droite : un train direct met environ sept minutes jusqu'à la gare de l'aéroport, et Palexpo est à dix minutes à pied. Art Genève se tient du jeudi 28 au dimanche 31 janvier 2027.
 
-De petits hôtels proches de la gare Cornavin :
+Les petits hôtels les plus proches de la gare Cornavin :
 
 - [Hotel Cornavin](https://boutiqo.co/fr/hotels/hotel-cornavin-geneva?checkin=2027-01-29&checkout=2027-01-31&adults=2): environ 1 minute à pied, réception ouverte toute la nuit
 - [Hotel D Geneva](https://boutiqo.co/fr/hotels/hotel-d-geneva-geneva?checkin=2027-01-29&checkout=2027-01-31&adults=2): environ 5 minutes à pied, réception ouverte toute la nuit
@@ -138,7 +138,7 @@ De petits hôtels proches de la gare Cornavin :
 
 Dormez entre la Porte Maillot et l'Arc de Triomphe et vous irez à pied au Palais des Congrès. Depuis un autre arrêt de la ligne 1 du métro, comme Concorde ou le Louvre, vous arrivez directement à Porte Maillot, la station du congrès. L'IMCAS a lieu du jeudi 28 au samedi 30 janvier 2027.
 
-De petits hôtels proches de la Porte Maillot :
+Les petits hôtels les plus proches de la Porte Maillot :
 
 - [ELSA, Hôtel Paris by Collection Vesper](https://boutiqo.co/fr/hotels/elsa-hotel-paris-by-collection-vesper-paris?checkin=2027-01-27&checkout=2027-01-30&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 - [Splendid Etoile](https://boutiqo.co/fr/hotels/splendid-etoile-paris?checkin=2027-01-27&checkout=2027-01-30&adults=1): environ 15 minutes à pied
@@ -152,7 +152,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Il y a peu d'hôtels à côté du campus : choisissez entre Ixelles, le quartier le plus proche, et le centre, près du bus 71. Le FOSDEM a lieu le samedi 30 et le dimanche 31 janvier 2027. Il est gratuit et sans inscription.
 
-De petits hôtels proches du campus de l'ULB qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+Les petits hôtels les plus proches du campus de l'ULB qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
 
 - [Maison Flagey Brussels](https://boutiqo.co/fr/hotels/maison-flagey-brussels-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): environ 25 minutes à pied
 - [L-Avenue](https://boutiqo.co/fr/hotels/l-avenue-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): environ 25 minutes à pied, réception ouverte toute la nuit
@@ -164,7 +164,7 @@ De petits hôtels proches du campus de l'ULB qui avaient encore une chambre sur 
 
 Logez autour de la Plaça d'Espanya, à Sant Antoni ou dans l'Eixample gauche : des trains FGC relient la Plaça d'Espanya à Europa | Fira, l'arrêt du salon. Integrated Systems Europe a lieu du mardi 2 au vendredi 5 février 2027.
 
-De petits hôtels proches de la Plaça d'Espanya qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+Les petits hôtels les plus proches de la Plaça d'Espanya qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
 
 - [Hotel Villa Emilia](https://boutiqo.co/fr/hotels/hotel-villa-emilia-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 - [Casa Elliot Hotel](https://boutiqo.co/fr/hotels/casa-elliot-hotel-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): environ 25 minutes à pied
@@ -176,7 +176,7 @@ De petits hôtels proches de la Plaça d'Espanya qui avaient encore une chambre 
 
 Dormez près d'un arrêt de la ligne 12 du métro, comme Sèvres-Babylone, Rue du Bac ou Concorde : elle va directement à Porte de Versailles, la station du salon. Rétromobile a lieu du mercredi 3 au dimanche 7 février 2027, avec une soirée d'avant-première le mardi 2 février.
 
-De petits hôtels proches de la station Sèvres-Babylone :
+Les petits hôtels les plus proches de la station Sèvres-Babylone :
 
 - [Hôtel Des Grands Voyageurs](https://boutiqo.co/fr/hotels/hotel-des-grands-voyageurs-paris?checkin=2027-02-05&checkout=2027-02-07&adults=2): environ 8 minutes à pied, réception ouverte toute la nuit
 - [Hotel & Spa La Belle Juliette](https://boutiqo.co/fr/hotels/hotel-spa-la-belle-juliette-paris?checkin=2027-02-05&checkout=2027-02-07&adults=2): environ 8 minutes à pied
@@ -190,7 +190,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Dormez près d'un arrêt de la ligne 12 du métro, comme Sèvres-Babylone, Rue du Bac ou Concorde : elle va directement à Porte de Versailles, la station du salon. Paris Packaging Week a lieu le mercredi 3 et le jeudi 4 février 2027, dans le hall 1.
 
-De petits hôtels proches de la station Sèvres-Babylone :
+Les petits hôtels les plus proches de la station Sèvres-Babylone :
 
 - [Hôtel Des Grands Voyageurs](https://boutiqo.co/fr/hotels/hotel-des-grands-voyageurs-paris?checkin=2027-02-02&checkout=2027-02-04&adults=1): environ 8 minutes à pied, réception ouverte toute la nuit
 - [Hotel & Spa La Belle Juliette](https://boutiqo.co/fr/hotels/hotel-spa-la-belle-juliette-paris?checkin=2027-02-02&checkout=2027-02-04&adults=1): environ 8 minutes à pied
@@ -204,7 +204,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Logez près de Cadorna ou à Brera : la ligne rouge M1 du métro va directement de Cadorna à Rho Fiera, l'arrêt des halls. Le salon de l'optique a lieu du samedi 6 au lundi 8 février 2027.
 
-De petits hôtels proches de la gare Cadorna qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+Les petits hôtels les plus proches de la gare Cadorna qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
 
 - [Cadorna Luxury Hotel](https://boutiqo.co/fr/hotels/cadorna-luxury-hotel-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): environ 2 minutes à pied
 - [The Unique Hotel Brera](https://boutiqo.co/fr/hotels/the-unique-hotel-brera-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): environ 10 minutes à pied
@@ -216,7 +216,7 @@ De petits hôtels proches de la gare Cadorna qui avaient encore une chambre sur 
 
 Dormez près d'un arrêt de la ligne 12 du métro, comme Sèvres-Babylone, Rue du Bac ou Concorde : elle va directement à Porte de Versailles, la station du salon. Wine Paris a lieu du lundi 15 au mercredi 17 février 2027.
 
-De petits hôtels proches de la station Sèvres-Babylone :
+Les petits hôtels les plus proches de la station Sèvres-Babylone :
 
 - [Hôtel Des Grands Voyageurs](https://boutiqo.co/fr/hotels/hotel-des-grands-voyageurs-paris?checkin=2027-02-14&checkout=2027-02-17&adults=1): environ 8 minutes à pied, réception ouverte toute la nuit
 - [Hotel & Spa La Belle Juliette](https://boutiqo.co/fr/hotels/hotel-spa-la-belle-juliette-paris?checkin=2027-02-14&checkout=2027-02-17&adults=1): environ 8 minutes à pied
@@ -230,7 +230,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Dormez près d'un arrêt de la ligne 12 du métro, comme Sèvres-Babylone, Rue du Bac ou Concorde : elle va directement à Porte de Versailles, la station du salon. Le Salon a lieu du samedi 27 février au dimanche 7 mars 2027, tous les jours de 9 h à 19 h.
 
-De petits hôtels proches de la station Sèvres-Babylone :
+Les petits hôtels les plus proches de la station Sèvres-Babylone :
 
 - [Hôtel Des Grands Voyageurs](https://boutiqo.co/fr/hotels/hotel-des-grands-voyageurs-paris?checkin=2027-02-26&checkout=2027-02-28&adults=2): environ 8 minutes à pied, réception ouverte toute la nuit
 - [Hotel & Spa La Belle Juliette](https://boutiqo.co/fr/hotels/hotel-spa-la-belle-juliette-paris?checkin=2027-02-26&checkout=2027-02-28&adults=2): environ 8 minutes à pied
@@ -244,7 +244,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Dormez dans le centre près d'un arrêt de la ligne D du métro, comme Bellecour, Vieux Lyon ou Saxe-Gambetta : elle vous mène à Grange Blanche, d'où le tram T5 continue vers Eurexpo. Global Industrie a lieu du lundi 15 au jeudi 18 mars 2027.
 
-De petits hôtels proches de la place Bellecour :
+Les petits hôtels les plus proches de la place Bellecour :
 
 - [MiHotel](https://boutiqo.co/fr/hotels/mihotel-lyon?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 2 minutes à pied
 - [Bayard Bellecour](https://boutiqo.co/fr/hotels/bayard-bellecour-lyon?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 2 minutes à pied, réception ouverte toute la nuit
@@ -258,7 +258,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Si Cannes est complet, dormez à Nice près de la gare de Nice-Ville : les trains régionaux longent la côte jusqu'à Cannes, où la gare est à quelques pas du Palais des Festivals. Le MIPIM a lieu du mardi 16 au vendredi 19 mars 2027.
 
-De petits hôtels proches de la gare de Nice-Ville :
+Les petits hôtels les plus proches de la gare de Nice-Ville :
 
 - [Maison Durante](https://boutiqo.co/fr/hotels/maison-durante-nice?checkin=2027-03-15&checkout=2027-03-18&adults=1): environ 3 minutes à pied
 - [Hotel 64 Nice](https://boutiqo.co/fr/hotels/hotel-64-nice-nice?checkin=2027-03-15&checkout=2027-03-18&adults=1): environ 4 minutes à pied, réception ouverte toute la nuit
@@ -272,7 +272,7 @@ Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr
 
 Logez autour de la Plaça d'Espanya, à Sant Antoni ou dans l'Eixample gauche : des trains FGC relient la Plaça d'Espanya à Europa | Fira, l'arrêt du site. La KubeCon + CloudNativeCon Europe a lieu du lundi 15 au jeudi 18 mars 2027.
 
-De petits hôtels proches de la Plaça d'Espanya qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
+Les petits hôtels les plus proches de la Plaça d'Espanya qui avaient encore une chambre sur Booking.com pour ces nuits le 23 décembre 2026 :
 
 - [Hotel Villa Emilia](https://boutiqo.co/fr/hotels/hotel-villa-emilia-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 - [Hotel Abbot](https://boutiqo.co/fr/hotels/hotel-abbot-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
