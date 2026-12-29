@@ -2,6 +2,8 @@
 
 **Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 12 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
 
+Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
+
 ## Maison&Objet janvier 2027
 
 Dormez au centre de Paris près d'un arrêt du RER B, comme Châtelet-Les Halles ou Saint-Michel : le même train vous mène à Parc des Expositions, la gare du salon. L'édition de janvier a lieu du jeudi 14 au lundi 18 janvier 2027.
