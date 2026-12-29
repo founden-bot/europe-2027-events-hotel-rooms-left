@@ -4,6 +4,8 @@ Semi-finals on Tuesday 11 and Thursday 13 May 2027, grand final on Saturday 15 M
 
 **On 25 December 2026 we looked in 13 towns for 13 to 16 May: 303 hotels still had a room, and so did 1,670 apartments, holiday homes and guest houses.** Most hotels: Sunny Beach (92), Varna (47), Sozopol (40), Nesebar (32).
 
+Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe, from its own checks. How we checked is at the end.
+
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay**
 
 [Deutsch](https://boutiqo.co/de/veranstaltungen/eurovision-2027-burgas) | [Français](https://boutiqo.co/fr/evenements/eurovision-2027-bourgas) | [Nederlands](https://boutiqo.co/nl/evenementen/songfestival-2027-burgas)
