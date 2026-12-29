@@ -16,7 +16,7 @@ De kleine hotels het dichtst bij metrostation Louiza:
 - [Harmon House - Hotel & Spa](https://boutiqo.co/nl/hotels/harmon-house-hotel-spa-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): ongeveer 10 minuten lopen
 - [Hotel Manos Premier](https://boutiqo.co/nl/hotels/hotel-manos-premier-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): ongeveer 15 minuten lopen
 
-Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/autosalon-brussel
+Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/autosalon-brussel?checkin=2027-01-08&checkout=2027-01-10&adults=2#prices
 
 ## Horecava 2027
 
@@ -30,7 +30,7 @@ De kleine hotels het dichtst bij metrostation De Pijp:
 - [Conscious Hotel Museum Square](https://boutiqo.co/nl/hotels/conscious-hotel-museum-square-amsterdam?checkin=2027-01-10&checkout=2027-01-13&adults=1): ongeveer 15 minuten lopen, receptie dag en nacht open
 - [De Ware Jacob Boutique Hotel](https://boutiqo.co/nl/hotels/de-ware-jacob-boutique-hotel-amsterdam?checkin=2027-01-10&checkout=2027-01-13&adults=1): ongeveer 15 minuten lopen
 
-Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/horecava-amsterdam
+Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/horecava-amsterdam?checkin=2027-01-10&checkout=2027-01-13&adults=1#prices
 
 ## Jumping Amsterdam 2027
 
@@ -44,7 +44,7 @@ De kleine hotels het dichtst bij metrostation De Pijp:
 - [Conscious Hotel Museum Square](https://boutiqo.co/nl/hotels/conscious-hotel-museum-square-amsterdam?checkin=2027-01-29&checkout=2027-01-31&adults=2): ongeveer 15 minuten lopen, receptie dag en nacht open
 - [De Ware Jacob Boutique Hotel](https://boutiqo.co/nl/hotels/de-ware-jacob-boutique-hotel-amsterdam?checkin=2027-01-29&checkout=2027-01-31&adults=2): ongeveer 15 minuten lopen
 
-Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/jumping-amsterdam
+Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/jumping-amsterdam?checkin=2027-01-29&checkout=2027-01-31&adults=2#prices
 
 ## FOSDEM 2027
 
@@ -58,7 +58,7 @@ De kleine hotels het dichtst bij de campus van de ULB die op 23 december 2026 bi
 - [Hotel Manos Premier](https://boutiqo.co/nl/hotels/hotel-manos-premier-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): ongeveer 2,5 km
 - [Harmon House - Hotel & Spa](https://boutiqo.co/nl/hotels/harmon-house-hotel-spa-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): ongeveer 2,6 km
 
-Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/fosdem-brussel
+Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/fosdem-brussel?checkin=2027-01-29&checkout=2027-02-01&adults=1#prices
 
 ## ISE Barcelona 2027
 
@@ -72,7 +72,7 @@ De kleine hotels het dichtst bij Plaça d'Espanya die op 23 december 2026 bij Bo
 - [U232 Hotel](https://boutiqo.co/nl/hotels/u232-hotel-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): ongeveer 25 minuten lopen, receptie dag en nacht open
 - [Antiga Casa Buenavista](https://boutiqo.co/nl/hotels/antiga-casa-buenavista-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): ongeveer 25 minuten lopen
 
-Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/ise-barcelona
+Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/ise-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1#prices
 
 ## Bright Brussels Festival 2027
 
@@ -86,7 +86,7 @@ De kleine hotels het dichtst bij het Koningsplein:
 - [Hotel Fleur de Ville](https://boutiqo.co/nl/hotels/hotel-fleur-de-ville-brussels?checkin=2027-02-12&checkout=2027-02-14&adults=2): ongeveer 15 minuten lopen
 - [The Mila Brussels](https://boutiqo.co/nl/hotels/the-mila-brussels-brussels?checkin=2027-02-12&checkout=2027-02-14&adults=2): ongeveer 15 minuten lopen
 
-Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/bright-brussels
+Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/bright-brussels?checkin=2027-02-12&checkout=2027-02-14&adults=2#prices
 
 ## MWC Barcelona 2027
 
@@ -100,7 +100,7 @@ De kleine hotels het dichtst bij Plaça d'Espanya die op 23 december 2026 bij Bo
 - [Ako Suite Hotel](https://boutiqo.co/nl/hotels/ako-suite-hotel-barcelona?checkin=2027-02-28&checkout=2027-03-04&adults=2): ongeveer 25 minuten lopen
 - [Antiga Casa Buenavista](https://boutiqo.co/nl/hotels/antiga-casa-buenavista-barcelona?checkin=2027-02-28&checkout=2027-03-04&adults=2): ongeveer 25 minuten lopen
 
-Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/mwc-barcelona
+Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/mwc-barcelona?checkin=2027-02-28&checkout=2027-03-04&adults=2#prices
 
 ## KubeCon Europe 2027
 
@@ -114,7 +114,7 @@ De kleine hotels het dichtst bij Plaça d'Espanya die op 23 december 2026 bij Bo
 - [Casa Elliot Hotel](https://boutiqo.co/nl/hotels/casa-elliot-hotel-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): ongeveer 25 minuten lopen
 - [Hotel Brummell](https://boutiqo.co/nl/hotels/hotel-brummell-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): ongeveer 25 minuten lopen
 
-Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/kubecon-europe-barcelona
+Alle hotels, met afstanden, vrije kamers en prijzen van vandaag: https://boutiqo.co/nl/evenementen/kubecon-europe-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1#prices
 
 ## Zo is de lijst gemaakt
 
