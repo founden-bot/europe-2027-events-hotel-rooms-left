@@ -1,8 +1,32 @@
-# Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Salzburg, Wien und Köln?
+# Handball-WM, Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Salzburg, Wien und Köln?
 
-**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 10 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
+**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 12 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
+
+## Handball-WM 2027 in München
+
+Am besten wohnen Sie in der Altstadt an einer Haltestelle der U1, etwa Sendlinger Tor oder Hauptbahnhof: Die U1 fährt bis Gern, der Haltestelle, die der SAP Garden für große Abende nennt. In München spielen zwei Gruppen von Mittwoch, 13., bis Montag, 18. Januar 2027, Deutschland am 13., 15. und 17. Januar.
+
+Kleine Hotels mit kurzem Weg zum Sendlinger Tor:
+
+- [Hotel Kraft](https://boutiqo.co/de/hotels/hotel-kraft-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 8 Minuten zu Fuß
+- [Cocoon München Sendlinger Tor](https://boutiqo.co/de/hotels/cocoon-munchen-sendlinger-tor-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 8 Minuten zu Fuß
+- [Hotel Blauer Bock](https://boutiqo.co/de/hotels/hotel-blauer-bock-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 9 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß
+- [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+
+## Handball-WM 2027 in Köln
+
+Am besten wohnen Sie auf der Domseite nahe dem Hauptbahnhof: Die S-Bahn fährt über den Rhein nach Köln Messe/Deutz, von dort sind es weniger als fünf Minuten zu Fuß zur LANXESS arena. In Köln laufen die Hauptrunde vom 20. bis 25. Januar 2027, die Viertelfinals am 26. und 27. Januar, die Halbfinals am Freitag, 29., und das Finale am Sonntag, 31. Januar.
+
+Kleine Hotels mit kurzem Weg zum Kölner Hauptbahnhof:
+
+- [Hotel Brandenburger Hof](https://boutiqo.co/de/hotels/hotel-brandenburger-hof-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 4 Minuten zu Fuß, Rezeption rund um die Uhr
+- [CityClass Hotel am Dom](https://boutiqo.co/de/hotels/cityclass-hotel-am-dom-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 6 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Savoy Hotel](https://boutiqo.co/de/hotels/savoy-hotel-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 6 Minuten zu Fuß
+- [URBAN LOFT Cologne](https://boutiqo.co/de/hotels/urban-loft-cologne-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 7 Minuten zu Fuß
 
 ## BAU 2027 München
 
