@@ -8,6 +8,8 @@ Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Euro
 
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay**
 
+**Prices** are not written here, because they change by the hour. Today's rooms and prices, town by town, hotels and holiday homes: **https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#prices**
+
 | Town | To the Old Course | Without a car | Hotels with a room | Apartments, homes, guest houses |
 |---|---:|---|---:|---:|
 | St Andrews | 1 km |  | 1 | 2 |
@@ -35,11 +37,11 @@ The hotels that had a room, by name, with links to their dates: **https://boutiq
 
 ## Hotels that had a room, by name
 
-Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The link opens them on these nights.
+Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The first link opens them on these nights, the second a map of what can be booked there today, with prices.
 
-- **[Dundee](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#dundee):** Malmaison Dundee; Woodlands Hotel
-- **[St Andrews](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#st-andrews):** The Inn at Lathones
-- **[Perth](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#perth):** St Johns Barossa Gardens
+- **[Dundee](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#dundee):** Malmaison Dundee; Woodlands Hotel. [Today's rooms and prices in Dundee](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#prices-dundee)
+- **[St Andrews](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#st-andrews):** The Inn at Lathones. [Today's rooms and prices in St Andrews](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#prices-st-andrews)
+- **[Perth](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#perth):** St Johns Barossa Gardens. [Today's rooms and prices in Perth](https://boutiqo.co/blog/the-open-2027-st-andrews-where-to-stay#prices-perth)
 
 ## Before you book
 
