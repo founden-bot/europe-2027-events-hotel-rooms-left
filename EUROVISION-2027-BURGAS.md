@@ -8,6 +8,8 @@ Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Euro
 
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay**
 
+**Prices** are not written here, because they change by the hour. Today's rooms and prices, town by town, hotels and holiday homes: **https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices**
+
 [Deutsch](https://boutiqo.co/de/veranstaltungen/eurovision-2027-burgas) | [Français](https://boutiqo.co/fr/evenements/eurovision-2027-bourgas) | [Nederlands](https://boutiqo.co/nl/evenementen/songfestival-2027-burgas)
 
 | Town | To the arena | Hotels with a room | Apartments, homes, guest houses |
@@ -28,20 +30,20 @@ The hotels that had a room, by name, with links to their dates: **https://boutiq
 
 ## Hotels that had a room, by name
 
-Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The link opens them on these nights.
+Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The first link opens them on these nights, the second a map of what can be booked there today, with prices.
 
-- **[Sunny Beach](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#sunny-beach):** Noma Boutique Hotel, adults only (free cancellation); Premium Inn; Central Sunny Beach; Avliga Beach; Izola
-- **[Varna](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#varna):** mOdus Hotel; Aslan Gold Hotel; Three Dolphins Hotel; Dallas Residence (free cancellation); Rosslyn Dimyat Hotel; Reverence Boutique Hotel
-- **[Sozopol](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#sozopol):** Sea Sense Boutique; Cristiani Hotel Sozopol (free cancellation); Solinaria Boutique Hotel (free cancellation); Family Hotel Casa del Mare (free cancellation); Kavaler Hotel
-- **[Nesebar](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#nesebar):** Aphrodite Beach Hotel (free cancellation); St. Panteleimon Beach Hotel; Prince Cyril Hotel; Bilyana Beach
-- **[Sveti Vlas](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#sveti-vlas):** Voya Beach Resort; Family Hotel Eden (free cancellation); Family Hotel Berlin Beach (free cancellation); Hotel Palace Marina Dinevi; Hotel Panorama (free cancellation)
-- **[Ravda](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#ravda):** Family Hotel Dejavu (free cancellation); Vanessa Family (free cancellation); Atlantis Beach Ravda (free cancellation)
-- **[Primorsko](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#primorsko):** Family Hotel Imperial (free cancellation); Eurohotel Primorsko; Allure Beach Resort (free cancellation); Sirena Primorsko (free cancellation)
-- **[Pomorie](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#pomorie):** Aparthotel Elly
-- **[Aheloy](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#aheloy):** Midia Family Resort; Aparthotel Costa Calma
-- **[Burgas](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#burgas):** Family Hotel Kedara, Sarafovo; Santa Maria, Sarafovo
-- **[Chernomorets](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#chernomorets):** Hotel Paradise Garden
-- **[Aytos](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#aytos):** Boulevard Hotel
+- **[Sunny Beach](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#sunny-beach):** Noma Boutique Hotel, adults only (free cancellation); Premium Inn; Central Sunny Beach; Avliga Beach; Izola. [Today's rooms and prices in Sunny Beach](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-sunny-beach)
+- **[Varna](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#varna):** mOdus Hotel; Aslan Gold Hotel; Three Dolphins Hotel; Dallas Residence (free cancellation); Rosslyn Dimyat Hotel; Reverence Boutique Hotel. [Today's rooms and prices in Varna](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-varna)
+- **[Sozopol](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#sozopol):** Sea Sense Boutique; Cristiani Hotel Sozopol (free cancellation); Solinaria Boutique Hotel (free cancellation); Family Hotel Casa del Mare (free cancellation); Kavaler Hotel. [Today's rooms and prices in Sozopol](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-sozopol)
+- **[Nesebar](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#nesebar):** Aphrodite Beach Hotel (free cancellation); St. Panteleimon Beach Hotel; Prince Cyril Hotel; Bilyana Beach. [Today's rooms and prices in Nesebar](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-nesebar)
+- **[Sveti Vlas](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#sveti-vlas):** Voya Beach Resort; Family Hotel Eden (free cancellation); Family Hotel Berlin Beach (free cancellation); Hotel Palace Marina Dinevi; Hotel Panorama (free cancellation). [Today's rooms and prices in Sveti Vlas](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-sveti-vlas)
+- **[Ravda](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#ravda):** Family Hotel Dejavu (free cancellation); Vanessa Family (free cancellation); Atlantis Beach Ravda (free cancellation). [Today's rooms and prices in Ravda](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-ravda)
+- **[Primorsko](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#primorsko):** Family Hotel Imperial (free cancellation); Eurohotel Primorsko; Allure Beach Resort (free cancellation); Sirena Primorsko (free cancellation). [Today's rooms and prices in Primorsko](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-primorsko)
+- **[Pomorie](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#pomorie):** Aparthotel Elly. [Today's rooms and prices in Pomorie](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-pomorie)
+- **[Aheloy](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#aheloy):** Midia Family Resort; Aparthotel Costa Calma. [Today's rooms and prices in Aheloy](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-aheloy)
+- **[Burgas](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#burgas):** Family Hotel Kedara, Sarafovo; Santa Maria, Sarafovo. [Today's rooms and prices in Burgas](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-burgas)
+- **[Chernomorets](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#chernomorets):** Hotel Paradise Garden. [Today's rooms and prices in Chernomorets](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-chernomorets)
+- **[Aytos](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#aytos):** Boulevard Hotel. [Today's rooms and prices in Aytos](https://boutiqo.co/blog/eurovision-2027-burgas-where-to-stay#prices-aytos)
 
 ## Before you book
 
