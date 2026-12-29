@@ -2,6 +2,8 @@
 
 **Op 23 december 2026 openden we de kleine hotels in de buurt één voor één op Booking.com. Nog een kamer hadden: Carnaval in Keulen (8 van 10), Carnaval van Venetië (7 van 11), Carnaval van Nice (11 van 12), Carnaval van Basel (4 van 11).**
 
+Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
+
 ## Carnaval in Keulen 2027: nachten van 6 tot 9 februari 2027
 
 Van de 10 kleine hotels die het dichtst bij de Alter Markt liggen, hadden er 8 nog een kamer, het dichtstbijzijnde eerst:
