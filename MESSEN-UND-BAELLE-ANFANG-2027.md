@@ -50,7 +50,7 @@ Wohnen Sie in der Nähe der Staatsoper: Musikverein und Hofburg sind von dort nu
 
 Kleine Hotels mit kurzem Weg zur Staatsoper:
 
-- [Hotel Sacher Wien](https://boutiqo.co/de/hotels/hotel-sacher-wien-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 1 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Sacher Wien](https://boutiqo.co/de/hotels/hotel-sacher-wien-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 1 Minute zu Fuß, Rezeption rund um die Uhr
 - [O11 Boutique Hotel Vienna](https://boutiqo.co/de/hotels/o11-boutique-hotel-vienna-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 3 Minuten zu Fuß, Rezeption rund um die Uhr
 - [The Amauris Vienna - Relais & Châteaux](https://boutiqo.co/de/hotels/the-amauris-vienna-relais-chateaux-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 4 Minuten zu Fuß
 - [Schlosshotel Römischer Kaiser](https://boutiqo.co/de/hotels/schlosshotel-romischer-kaiser-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 4 Minuten zu Fuß
@@ -78,7 +78,7 @@ Wohnen Sie nur wenige Gehminuten von der Staatsoper: Sie gehen im Winter in Aben
 
 Kleine Hotels mit kurzem Weg zur Staatsoper:
 
-- [Hotel Sacher Wien](https://boutiqo.co/de/hotels/hotel-sacher-wien-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 1 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Sacher Wien](https://boutiqo.co/de/hotels/hotel-sacher-wien-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 1 Minute zu Fuß, Rezeption rund um die Uhr
 - [O11 Boutique Hotel Vienna](https://boutiqo.co/de/hotels/o11-boutique-hotel-vienna-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 3 Minuten zu Fuß, Rezeption rund um die Uhr
 - [The Amauris Vienna - Relais & Châteaux](https://boutiqo.co/de/hotels/the-amauris-vienna-relais-chateaux-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 4 Minuten zu Fuß
 - [Schlosshotel Römischer Kaiser](https://boutiqo.co/de/hotels/schlosshotel-romischer-kaiser-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 4 Minuten zu Fuß
