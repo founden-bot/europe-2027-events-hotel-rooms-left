@@ -1,176 +1,699 @@
 date,artist,tour,city,country,venue,sleep_near,near_lat,near_lng,page,dates_read_on
+2027-01-06,Florent Pagny,,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
+2027-01-06,Unheilig,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-01-07,Florent Pagny,,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
+2027-01-07,Unheilig,,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-01-10,Muse,The Wow! Signal,Lisbon,Portugal,MEO Arena,Saldanha metro station,38.7349,-9.145,https://boutiqo.co/concerts/meo-arena-lisbon,2026-12-28
+2027-01-11,Die Fantastischen Vier,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-01-12,Die Fantastischen Vier,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-01-12,Muse,The Wow! Signal,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-01-13,Nothing But Thieves,The Stray Dogs World Tour,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-01-13,Die Fantastischen Vier,,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-01-13,Muse,The Wow! Signal,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-01-14,Die Fantastischen Vier,,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-01-14,Florent Pagny,,Geneva,Switzerland,Arena de Genève,Gare Cornavin,46.2102,6.1424,https://boutiqo.co/concerts/arena-geneve-geneva,2026-12-28
+2027-01-15,Anirudh,,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-01-15,Nothing But Thieves,The Stray Dogs World Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-01-15,André Rieu,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-01-16,aespa,,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-01-16,Nothing But Thieves,The Stray Dogs World Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-01-17,Die Fantastischen Vier,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-01-18,Die Fantastischen Vier,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-01-19,aespa,,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-01-19,Five Finger Death Punch,20th Anniversary World Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-01-19,Die Fantastischen Vier,,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-01-19,Muse,The Wow! Signal,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-01-19,TINI,Futttura Tour,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
+2027-01-20,Muse,The Wow! Signal,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-01-20,TINI,Futttura Tour,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
+2027-01-21,Electric Callboy,Tanzneid,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-01-21,Unheilig,,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-01-22,aespa,,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-01-22,Nothing But Thieves,The Stray Dogs World Tour,Prague,Czechia,O2 universum,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-01-22,Kyo,,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
+2027-01-23,Five Finger Death Punch,20th Anniversary World Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-01-23,Two Door Cinema Club,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-01-23,Christophe Maé,,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
+2027-01-23,Tedua,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-01-23,Muse,The Wow! Signal,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
+2027-01-23,Ninho,Quattro Tour,Geneva,Switzerland,Arena de Genève,Gare Cornavin,46.2102,6.1424,https://boutiqo.co/concerts/arena-geneve-geneva,2026-12-28
+2027-01-24,Muse,The Wow! Signal,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
+2027-01-26,aespa,,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-01-26,Bullet For My Valentine,,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-01-27,A Boogie Wit Da Hoodie,,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-01-27,Five Finger Death Punch,20th Anniversary World Tour,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-01-27,Manowar,,Krakow,Poland,TAURON Arena Kraków,Kraków Główny station,50.0657,19.945,https://boutiqo.co/concerts/tauron-arena-krakow,2026-12-28
+2027-01-28,Two Door Cinema Club,,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-01-28,André Rieu,,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-01-29,aespa,,Milan,Italy,Unipol Dome,Missori metro station,45.4606,9.1883,https://boutiqo.co/concerts/unipol-dome-milan,2026-12-28
+2027-01-29,Unheilig,,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-01-31,aespa,,Barcelona,Spain,Palau Sant Jordi,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-01-31,Five Finger Death Punch,20th Anniversary World Tour,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-01-31,El Kanka,,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
+2027-02-02,Five Finger Death Punch,20th Anniversary World Tour,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-02-02,Nothing But Thieves,The Stray Dogs World Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-02-05,Nothing But Thieves,The Stray Dogs World Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-02-05,Hollywood Undead,,Prague,Czechia,O2 universum,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-02-05,Max Pezzali,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-02-05,Kyo,,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-02-06,Die Fantastischen Vier,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-02-06,Max Pezzali,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-02-07,Die Fantastischen Vier,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-02-08,Max Pezzali,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-02-09,Max Pezzali,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-02-10,Christophe Maé,,Geneva,Switzerland,Arena de Genève,Gare Cornavin,46.2102,6.1424,https://boutiqo.co/concerts/arena-geneve-geneva,2026-12-28
+2027-02-10,Ninho,Quattro Tour,Marseille,France,Le Dôme de Marseille,Castellane metro station,43.2856,5.3837,https://boutiqo.co/concerts/le-dome-marseille,2026-12-28
+2027-02-11,Ninho,Quattro Tour,Marseille,France,Le Dôme de Marseille,Castellane metro station,43.2856,5.3837,https://boutiqo.co/concerts/le-dome-marseille,2026-12-28
+2027-02-13,Charli XCX,"Music, Fashion, Film",Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-02-13,Bullet For My Valentine,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-02-13,Sfera Ebbasta,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-02-14,Electric Callboy,Tanzneid,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-02-14,Five Finger Death Punch,20th Anniversary World Tour,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-02-15,Electric Callboy,Tanzneid,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
+2027-02-16,Bullet For My Valentine,,Prague,Czechia,O2 universum,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-02-19,Charli XCX,"Music, Fashion, Film",London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-02-19,Rush,Fifty Something,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
+2027-02-19,André Rieu,,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
+2027-02-19,Five Finger Death Punch,20th Anniversary World Tour,Oslo,Norway,Unity Arena,Jernbanetorget,59.9116,10.7506,https://boutiqo.co/concerts/unity-arena-oslo,2026-12-28
+2027-02-20,Charli XCX,"Music, Fashion, Film",London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-02-20,Five Finger Death Punch,20th Anniversary World Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-02-21,Rush,Fifty Something,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-02-21,Xavier Naidoo,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-02-21,Max Pezzali,,Florence,Italy,Nelson Mandela Forum,Viale Pasquale Paoli,43.77777,11.28443,https://boutiqo.co/concerts/mandela-forum-florence,2026-12-28
+2027-02-22,Charli XCX,"Music, Fashion, Film",Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-02-22,ROLE MODEL,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-02-23,Rush,Fifty Something,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-02-23,Xavier Naidoo,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-02-24,ENHYPEN,,Milan,Italy,Unipol Dome,Missori metro station,45.4606,9.1883,https://boutiqo.co/concerts/unipol-dome-milan,2026-12-28
+2027-02-24,Malcolm Todd,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-02-24,Electric Callboy,Tanzneid,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-02-25,Rush,Fifty Something,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-02-26,Bullet For My Valentine,,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-02-26,Kenshi Yonezu,,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
+2027-02-26,James Blunt,Airplane Mode,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-02-26,Unheilig,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-02-26,Chase & Status,,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
+2027-02-27,ENHYPEN,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
+2027-02-27,Dylan Gossett,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-02-27,Gabry Ponte,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-02-28,Rush,Fifty Something,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-03-01,Teddy Swims,The Ugly Tour,Oslo,Norway,Unity Arena,Jernbanetorget,59.9116,10.7506,https://boutiqo.co/concerts/unity-arena-oslo,2026-12-28
+2027-03-02,Rush,Fifty Something,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-03-02,Teddy Swims,The Ugly Tour,Oslo,Norway,Unity Arena,Jernbanetorget,59.9116,10.7506,https://boutiqo.co/concerts/unity-arena-oslo,2026-12-28
+2027-03-02,James Blunt,Airplane Mode,Geneva,Switzerland,Arena de Genève,Gare Cornavin,46.2102,6.1424,https://boutiqo.co/concerts/arena-geneve-geneva,2026-12-28
+2027-03-04,Teddy Swims,The Ugly Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-03-05,Teddy Swims,The Ugly Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-03-05,James Blunt,Airplane Mode,Prague,Czechia,O2 universum,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-03-07,James Blunt,Airplane Mode,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-03-07,Teddy Swims,The Ugly Tour,Copenhagen,Denmark,Royal Arena,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/royal-arena-copenhagen,2026-12-28
+2027-03-08,Manowar,,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-03-08,Teddy Swims,The Ugly Tour,Copenhagen,Denmark,Royal Arena,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/royal-arena-copenhagen,2026-12-28
+2027-03-09,Kool & The Gang,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-03-10,Xavier Naidoo,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-03-10,Teddy Swims,The Ugly Tour,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-03-11,Teddy Swims,The Ugly Tour,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-03-13,Teddy Swims,The Ugly Tour,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-03-13,Nena,,Porto,Portugal,Super Bock Arena,Rua de Dom Manuel II,41.1488,-8.625,https://boutiqo.co/concerts/super-bock-arena-porto,2026-12-28
+2027-03-13,Seka Aleksić,,Ljubljana,Slovenia,Arena Stožice,Bavarski dvor,46.0566,14.5056,https://boutiqo.co/concerts/arena-stozice-ljubljana,2026-12-28
+2027-03-14,Anthrax,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-03-14,Teddy Swims,The Ugly Tour,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-03-16,Rush,Fifty Something,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-03-16,Teddy Swims,The Ugly Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-03-17,Teddy Swims,The Ugly Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-03-18,Rush,Fifty Something,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-03-18,Teddy Swims,The Ugly Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-03-18,Ice Nine Kills,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
 2027-03-19,Olivia Rodrigo,The Unraveled Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-03-19,Gianna Nannini,,Florence,Italy,Nelson Mandela Forum,Viale Pasquale Paoli,43.77777,11.28443,https://boutiqo.co/concerts/mandela-forum-florence,2026-12-28
 2027-03-20,Olivia Rodrigo,The Unraveled Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-03-20,Teddy Swims,The Ugly Tour,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-03-20,Angèle,Instinct Tour,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
+2027-03-20,Fernando Daniel,,Porto,Portugal,Super Bock Arena,Rua de Dom Manuel II,41.1488,-8.625,https://boutiqo.co/concerts/super-bock-arena-porto,2026-12-28
+2027-03-21,Rush,Fifty Something,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-03-21,Teddy Swims,The Ugly Tour,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-03-21,Angèle,Instinct Tour,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
+2027-03-22,Tash Sultana,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
 2027-03-23,Olivia Rodrigo,The Unraveled Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-03-23,Tash Sultana,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-03-23,Megadeth,,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
 2027-03-24,Olivia Rodrigo,The Unraveled Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-03-24,Teddy Swims,The Ugly Tour,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-03-24,Ninho,Quattro Tour,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-03-25,Christophe Maé,,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
+2027-03-25,Ninho,Quattro Tour,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-03-26,Teddy Swims,The Ugly Tour,Antwerp,Belgium,AFAS Dome,Antwerpen-Centraal station,51.2172,4.4211,https://boutiqo.co/concerts/afas-dome-antwerp,2026-12-28
 2027-03-27,Olivia Rodrigo,The Unraveled Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-03-27,Teddy Swims,The Ugly Tour,Antwerp,Belgium,AFAS Dome,Antwerpen-Centraal station,51.2172,4.4211,https://boutiqo.co/concerts/afas-dome-antwerp,2026-12-28
+2027-03-27,Rush,Fifty Something,Krakow,Poland,TAURON Arena Kraków,Kraków Główny station,50.0657,19.945,https://boutiqo.co/concerts/tauron-arena-krakow,2026-12-28
+2027-03-28,Ice Nine Kills,,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-03-28,Olivia Rodrigo,The Unraveled Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-03-29,Trivium,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-03-30,Teddy Swims,The Ugly Tour,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
+2027-03-30,Rush,Fifty Something,Milan,Italy,Unipol Dome,Missori metro station,45.4606,9.1883,https://boutiqo.co/concerts/unipol-dome-milan,2026-12-28
+2027-03-30,James Blunt,Airplane Mode,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-03-31,ATEEZ,Zero to All,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-03-31,Teddy Swims,The Ugly Tour,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
+2027-03-31,Tash Sultana,,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-04-01,ATEEZ,Zero to All,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-04-01,Olivia Rodrigo,The Unraveled Tour,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-04-01,Rush,Fifty Something,Basel,Switzerland,St. Jakobshalle,Aeschenplatz,47.551,7.595,https://boutiqo.co/concerts/st-jakobshalle-basel,2026-12-28
 2027-04-02,Olivia Rodrigo,The Unraveled Tour,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
-2027-04-05,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
-2027-04-06,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
-2027-04-08,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-02,Kool & The Gang,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-04-02,Tayc,Joya Tour,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
+2027-04-03,Kool & The Gang,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-04-04,Brandi Carlile,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-04,Rush,Fifty Something,Copenhagen,Denmark,Royal Arena,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/royal-arena-copenhagen,2026-12-28
+2027-04-05,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-05,Simple Minds,V Tour,Porto,Portugal,Super Bock Arena,Rua de Dom Manuel II,41.1488,-8.625,https://boutiqo.co/concerts/super-bock-arena-porto,2026-12-28
+2027-04-06,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-06,Rush,Fifty Something,Oslo,Norway,Unity Arena,Jernbanetorget,59.9116,10.7506,https://boutiqo.co/concerts/unity-arena-oslo,2026-12-28
+2027-04-06,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Lisbon,Portugal,MEO Arena,Saldanha metro station,38.7349,-9.145,https://boutiqo.co/concerts/meo-arena-lisbon,2026-12-28
+2027-04-07,ATEEZ,Zero to All,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-04-07,Sabaton,The Legendary Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-07,Simple Minds,V Tour,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-04-07,Cesare Cremonini,Amatour,Florence,Italy,Nelson Mandela Forum,Viale Pasquale Paoli,43.77777,11.28443,https://boutiqo.co/concerts/mandela-forum-florence,2026-12-28
+2027-04-08,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-04-08,Gracie Abrams,The Look at My Life Tour,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
-2027-04-09,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-08,ATEEZ,Zero to All,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-04-08,Rush,Fifty Something,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-04-08,Teddy Swims,The Ugly Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-08,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-04-09,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-04-09,Gracie Abrams,The Look at My Life Tour,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
-2027-04-12,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-09,Teddy Swims,The Ugly Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-09,Gianna Nannini,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-04-09,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
+2027-04-10,Rush,Fifty Something,Helsinki,Finland,Veikkaus Arena,Helsinki Central Station,60.1719,24.9414,https://boutiqo.co/concerts/veikkaus-arena-helsinki,2026-12-28
+2027-04-12,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-04-12,Gracie Abrams,The Look at My Life Tour,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
-2027-04-14,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
-2027-04-15,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-12,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-04-12,Lizzy McAlpine,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-12,Megadeth,,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-04-14,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-14,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-04-14,Simple Minds,V Tour,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-04-15,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-15,Chase Atlantic,Don't Look Down Tour,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
 2027-04-15,Gracie Abrams,The Look at My Life Tour,Antwerp,Belgium,AFAS Dome,Antwerpen-Centraal station,51.2172,4.4211,https://boutiqo.co/concerts/afas-dome-antwerp,2026-12-28
+2027-04-15,ATEEZ,Zero to All,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-04-15,The World of Hans Zimmer,A New Dimension,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-04-15,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Krakow,Poland,TAURON Arena Kraków,Kraków Główny station,50.0657,19.945,https://boutiqo.co/concerts/tauron-arena-krakow,2026-12-28
+2027-04-15,Sabaton,The Legendary Tour,Lisbon,Portugal,MEO Arena,Saldanha metro station,38.7349,-9.145,https://boutiqo.co/concerts/meo-arena-lisbon,2026-12-28
 2027-04-16,Gracie Abrams,The Look at My Life Tour,Antwerp,Belgium,AFAS Dome,Antwerpen-Centraal station,51.2172,4.4211,https://boutiqo.co/concerts/afas-dome-antwerp,2026-12-28
-2027-04-19,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
-2027-04-19,Gracie Abrams,The Look at My Life Tour,Dublin,Ireland,3Arena,the 3Arena,53.3475,-6.2285,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
-2027-04-20,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
-2027-04-20,Gracie Abrams,The Look at My Life Tour,Dublin,Ireland,3Arena,the 3Arena,53.3475,-6.2285,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-16,Chase Atlantic,Don't Look Down Tour,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-04-16,The World of Hans Zimmer,A New Dimension,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-04-17,Simple Minds,V Tour,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-04-17,Crvena Jabuka,,Ljubljana,Slovenia,Arena Stožice,Bavarski dvor,46.0566,14.5056,https://boutiqo.co/concerts/arena-stozice-ljubljana,2026-12-28
+2027-04-18,Gazzelle,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-04-18,Tayc,Joya Tour,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-04-19,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-19,Gracie Abrams,The Look at My Life Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-19,Chase Atlantic,Don't Look Down Tour,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-04-20,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-20,Simple Minds,V Tour,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-04-20,Gracie Abrams,The Look at My Life Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-20,Chase Atlantic,Don't Look Down Tour,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-04-20,The World of Hans Zimmer,A New Dimension,Copenhagen,Denmark,Royal Arena,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/royal-arena-copenhagen,2026-12-28
+2027-04-21,Teddy Swims,The Ugly Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-21,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-04-21,In Flames,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-04-21,Trivium,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-04-22,Teddy Swims,The Ugly Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-22,Chase Atlantic,Don't Look Down Tour,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-04-22,The World of Hans Zimmer,A New Dimension,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
 2027-04-23,Olivia Rodrigo,The Unraveled Tour,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
+2027-04-23,Rod Stewart,The Final Encore,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-24,Teddy Swims,The Ugly Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-04-24,Olivia Rodrigo,The Unraveled Tour,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-04-24,Roxy Dekker,,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-04-24,Rod Stewart,The Final Encore,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-04-25,Teddy Swims,The Ugly Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-25,Simple Minds,V Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-04-26,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
+2027-04-26,die ärzte,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
 2027-04-26,U2,,Stockholm,Sweden,Strawberry Arena,Stockholm City station,59.3311,18.0594,https://boutiqo.co/concerts/strawberry-arena-stockholm,2026-12-28
 2027-04-27,Olivia Rodrigo,The Unraveled Tour,Milan,Italy,Unipol Dome,Missori metro station,45.4606,9.1883,https://boutiqo.co/concerts/unipol-dome-milan,2026-12-28
+2027-04-27,die ärzte,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-04-27,Cesare Cremonini,Amatour,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-04-28,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-04-28,Olivia Rodrigo,The Unraveled Tour,Milan,Italy,Unipol Dome,Missori metro station,45.4606,9.1883,https://boutiqo.co/concerts/unipol-dome-milan,2026-12-28
 2027-04-28,U2,,Stockholm,Sweden,Strawberry Arena,Stockholm City station,59.3311,18.0594,https://boutiqo.co/concerts/strawberry-arena-stockholm,2026-12-28
-2027-04-30,Gracie Abrams,The Look at My Life Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-28,Simple Minds,V Tour,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-04-28,Sabaton,The Legendary Tour,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-04-28,Chase Atlantic,Don't Look Down Tour,Oslo,Norway,Unity Arena,Jernbanetorget,59.9116,10.7506,https://boutiqo.co/concerts/unity-arena-oslo,2026-12-28
+2027-04-29,Scorpions,,Barcelona,Spain,Palau Sant Jordi,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-04-29,Chase Atlantic,Don't Look Down Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-04-29,die ärzte,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-04-29,Lazza,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-04-29,Gazzelle,,Florence,Italy,Nelson Mandela Forum,Viale Pasquale Paoli,43.77777,11.28443,https://boutiqo.co/concerts/mandela-forum-florence,2026-12-28
+2027-04-30,Gracie Abrams,The Look at My Life Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-04-30,U2,,Stockholm,Sweden,Strawberry Arena,Stockholm City station,59.3311,18.0594,https://boutiqo.co/concerts/strawberry-arena-stockholm,2026-12-28
-2027-05-01,Gracie Abrams,The Look at My Life Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
-2027-05-01,Olivia Rodrigo,The Unraveled Tour,Barcelona,Spain,Palau Sant Jordi,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
-2027-05-02,Olivia Rodrigo,The Unraveled Tour,Barcelona,Spain,Palau Sant Jordi,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
-2027-05-03,Gracie Abrams,The Look at My Life Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
-2027-05-04,Gracie Abrams,The Look at My Life Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-04-30,die ärzte,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-05-01,Gracie Abrams,The Look at My Life Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-05-01,Olivia Rodrigo,The Unraveled Tour,Barcelona,Spain,Palau Sant Jordi,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-01,In Flames,,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-05-01,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-05-01,die ärzte,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-05-02,Olivia Rodrigo,The Unraveled Tour,Barcelona,Spain,Palau Sant Jordi,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-02,The Jacksons,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-05-02,Chase Atlantic,Don't Look Down Tour,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-05-02,Sabaton,The Legendary Tour,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-05-03,Gracie Abrams,The Look at My Life Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-05-03,Erasure,Radio!! Radio!!,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-05-04,Gracie Abrams,The Look at My Life Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-05-04,The World of Hans Zimmer,A New Dimension,Basel,Switzerland,St. Jakobshalle,Aeschenplatz,47.551,7.595,https://boutiqo.co/concerts/st-jakobshalle-basel,2026-12-28
 2027-05-05,U2,,Paris,France,Stade de France,Châtelet-Les Halles station,48.8615,2.3465,https://boutiqo.co/concerts/stade-de-france-paris,2026-12-28
-2027-05-05,Olivia Rodrigo,The Unraveled Tour,Barcelona,Spain,Palau Sant Jordi,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
-2027-05-06,Olivia Rodrigo,The Unraveled Tour,Barcelona,Spain,Palau Sant Jordi,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-05,Olivia Rodrigo,The Unraveled Tour,Barcelona,Spain,Palau Sant Jordi,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-05,Bryan Adams,Roll with the Punches,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-05-06,Olivia Rodrigo,The Unraveled Tour,Barcelona,Spain,Palau Sant Jordi,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-06,Chase Atlantic,Don't Look Down Tour,Antwerp,Belgium,AFAS Dome,Antwerpen-Centraal station,51.2172,4.4211,https://boutiqo.co/concerts/afas-dome-antwerp,2026-12-28
 2027-05-07,Gracie Abrams,The Look at My Life Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-05-07,André Rieu,,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-05-07,Bryan Adams,Roll with the Punches,Helsinki,Finland,Veikkaus Arena,Helsinki Central Station,60.1719,24.9414,https://boutiqo.co/concerts/veikkaus-arena-helsinki,2026-12-28
+2027-05-07,Hilary Duff,The Lucky Me Tour,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
 2027-05-08,U2,,Paris,France,Stade de France,Châtelet-Les Halles station,48.8615,2.3465,https://boutiqo.co/concerts/stade-de-france-paris,2026-12-28
 2027-05-08,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-05-08,Gracie Abrams,The Look at My Life Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
-2027-05-09,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-05-08,Chase Atlantic,Don't Look Down Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-05-08,André Rieu,,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-05-08,sombr,You Are The Reason,Oslo,Norway,Unity Arena,Jernbanetorget,59.9116,10.7506,https://boutiqo.co/concerts/unity-arena-oslo,2026-12-28
+2027-05-08,Sabaton,The Legendary Tour,Helsinki,Finland,Veikkaus Arena,Helsinki Central Station,60.1719,24.9414,https://boutiqo.co/concerts/veikkaus-arena-helsinki,2026-12-28
+2027-05-08,Scorpions,,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-05-08,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-05-09,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-05-09,U2,,Paris,France,Stade de France,Châtelet-Les Halles station,48.8615,2.3465,https://boutiqo.co/concerts/stade-de-france-paris,2026-12-28
-2027-05-10,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge station,51.5044,-0.0857,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-05-09,sombr,You Are The Reason,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-05-10,Olivia Rodrigo,The Unraveled Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-05-10,Gracie Abrams,The Look at My Life Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-05-10,Hilary Duff,The Lucky Me Tour,Milan,Italy,Unipol Dome,Missori metro station,45.4606,9.1883,https://boutiqo.co/concerts/unipol-dome-milan,2026-12-28
+2027-05-10,The World of Hans Zimmer,A New Dimension,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
+2027-05-11,Rod Stewart,The Final Encore,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-05-11,sombr,You Are The Reason,Helsinki,Finland,Veikkaus Arena,Helsinki Central Station,60.1719,24.9414,https://boutiqo.co/concerts/veikkaus-arena-helsinki,2026-12-28
 2027-05-12,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-05-12,Gracie Abrams,The Look at My Life Tour,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
-2027-05-13,U2,,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-12,Weezer,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-05-12,die ärzte,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-05-13,U2,,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
 2027-05-13,Gracie Abrams,The Look at My Life Tour,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-05-13,die ärzte,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-05-13,sombr,You Are The Reason,Copenhagen,Denmark,Royal Arena,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/royal-arena-copenhagen,2026-12-28
+2027-05-13,MEUTE,,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-05-14,Rod Stewart,The Final Encore,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-05-14,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
+2027-05-14,sombr,You Are The Reason,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-05-14,The World of Hans Zimmer,A New Dimension,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-05-15,Rod Stewart,The Final Encore,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-05-15,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
-2027-05-15,U2,,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
-2027-05-17,U2,,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-15,U2,,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-15,Greta Van Fleet,Into the Beginning,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-05-15,Andrea Bocelli,,Berlin,Germany,Waldbühne Berlin,Savignyplatz,52.5053,13.3189,https://boutiqo.co/concerts/waldbuehne-berlin,2026-12-28
+2027-05-16,sombr,You Are The Reason,Antwerp,Belgium,AFAS Dome,Antwerpen-Centraal station,51.2172,4.4211,https://boutiqo.co/concerts/afas-dome-antwerp,2026-12-28
+2027-05-17,U2,,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-17,Simple Minds,V Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-05-17,Fall Out Boy,,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-05-17,The World of Hans Zimmer,A New Dimension,Lisbon,Portugal,MEO Arena,Saldanha metro station,38.7349,-9.145,https://boutiqo.co/concerts/meo-arena-lisbon,2026-12-28
+2027-05-18,sombr,You Are The Reason,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-05-18,Andrea Bocelli,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
 2027-05-18,Gracie Abrams,The Look at My Life Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-05-18,Hilary Duff,The Lucky Me Tour,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-05-18,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
 2027-05-19,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-05-19,Gracie Abrams,The Look at My Life Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-05-19,Morad,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-05-19,sombr,You Are The Reason,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-05-20,Andrea Bocelli,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-05-20,Hilary Duff,The Lucky Me Tour,Copenhagen,Denmark,Royal Arena,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/royal-arena-copenhagen,2026-12-28
 2027-05-21,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
+2027-05-21,Vianney,,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
 2027-05-22,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
-2027-05-22,U2,,Seville,Spain,Estadio La Cartuja,Alameda de Hércules,37.399,-5.9942,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
+2027-05-22,sombr,You Are The Reason,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
+2027-05-22,U2,,Seville,Spain,Estadio La Cartuja,Acceso Estadio Olímpico,37.41489,-6.00394,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
+2027-05-22,Scorpions,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-05-22,Hilary Duff,The Lucky Me Tour,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-05-22,Greta Van Fleet,Into the Beginning,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-05-22,Elodie,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-05-22,Guè,,Florence,Italy,Nelson Mandela Forum,Viale Pasquale Paoli,43.77777,11.28443,https://boutiqo.co/concerts/mandela-forum-florence,2026-12-28
+2027-05-22,Vianney,,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-05-22,Željko Joksimović,,Ljubljana,Slovenia,Arena Stožice,Bavarski dvor,46.0566,14.5056,https://boutiqo.co/concerts/arena-stozice-ljubljana,2026-12-28
 2027-05-23,Gracie Abrams,The Look at My Life Tour,Milan,Italy,Unipol Dome,Missori metro station,45.4606,9.1883,https://boutiqo.co/concerts/unipol-dome-milan,2026-12-28
-2027-05-24,U2,,Seville,Spain,Estadio La Cartuja,Alameda de Hércules,37.399,-5.9942,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
+2027-05-23,sombr,You Are The Reason,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-05-23,Fall Out Boy,,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-05-24,Nickelback,Everything Under The Sun,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-05-24,U2,,Seville,Spain,Estadio La Cartuja,Acceso Estadio Olímpico,37.41489,-6.00394,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
 2027-05-24,Gracie Abrams,The Look at My Life Tour,Milan,Italy,Unipol Dome,Missori metro station,45.4606,9.1883,https://boutiqo.co/concerts/unipol-dome-milan,2026-12-28
+2027-05-24,sombr,You Are The Reason,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-05-24,Thirty Seconds to Mars,A Beautiful Lie vs This Is War,Helsinki,Finland,Veikkaus Arena,Helsinki Central Station,60.1719,24.9414,https://boutiqo.co/concerts/veikkaus-arena-helsinki,2026-12-28
+2027-05-25,Nickelback,Everything Under The Sun,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-05-25,Scorpions,,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-05-25,Greta Van Fleet,Into the Beginning,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
 2027-05-26,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
-2027-05-27,Gracie Abrams,The Look at My Life Tour,Barcelona,Spain,Palau Sant Jordi,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-27,Gracie Abrams,The Look at My Life Tour,Barcelona,Spain,Palau Sant Jordi,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
 2027-05-27,U2,,Lisbon,Portugal,Estádio da Luz,Restauradores,38.7169,-9.1416,https://boutiqo.co/concerts/estadio-da-luz-lisbon,2026-12-28
+2027-05-27,sombr,You Are The Reason,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-05-27,Andrea Bocelli,,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-05-27,Fall Out Boy,,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
 2027-05-28,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-05-28,De Toppers,,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
-2027-05-28,Gracie Abrams,The Look at My Life Tour,Barcelona,Spain,Palau Sant Jordi,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-28,Rod Stewart,The Final Encore,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-05-28,Gracie Abrams,The Look at My Life Tour,Barcelona,Spain,Palau Sant Jordi,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
 2027-05-28,U2,,Lisbon,Portugal,Estádio da Luz,Restauradores,38.7169,-9.1416,https://boutiqo.co/concerts/estadio-da-luz-lisbon,2026-12-28
+2027-05-28,sombr,You Are The Reason,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-05-28,Erasure,Radio!! Radio!!,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
 2027-05-29,Céline Dion,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-05-29,De Toppers,,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
-2027-06-03,KAROL G,Tropitour,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
-2027-06-04,KAROL G,Tropitour,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-05-29,Herbert Grönemeyer,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-05-29,Rod Stewart,The Final Encore,Antwerp,Belgium,AFAS Dome,Antwerpen-Centraal station,51.2172,4.4211,https://boutiqo.co/concerts/afas-dome-antwerp,2026-12-28
+2027-05-29,sombr,You Are The Reason,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-05-29,Jorja Smith,,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
+2027-05-30,Herbert Grönemeyer,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-05-30,Nickelback,Everything Under The Sun,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-05-30,Jennifer Lopez,Space Angel Summer Tour,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-05-31,sombr,You Are The Reason,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-06-01,sombr,You Are The Reason,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-06-01,Rod Stewart,The Final Encore,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-06-01,Fall Out Boy,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-06-01,Jennifer Lopez,Space Angel Summer Tour,Berlin,Germany,Waldbühne Berlin,Savignyplatz,52.5053,13.3189,https://boutiqo.co/concerts/waldbuehne-berlin,2026-12-28
+2027-06-03,KAROL G,Tropitour,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-06-03,Scorpions,,Krakow,Poland,TAURON Arena Kraków,Kraków Główny station,50.0657,19.945,https://boutiqo.co/concerts/tauron-arena-krakow,2026-12-28
+2027-06-03,Dani Martín,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-06-04,KAROL G,Tropitour,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-06-04,Greta Van Fleet,Into the Beginning,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-06-04,Jennifer Lopez,Space Angel Summer Tour,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
 2027-06-05,U2,,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-06-05,Ludovico Einaudi,,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-06-05,Paul Heaton,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-06-05,Herbert Grönemeyer,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-06-05,El Barrio,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-06-05,Nickelback,Everything Under The Sun,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
 2027-06-06,U2,,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-06-06,Jennifer Lopez,Space Angel Summer Tour,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-06-06,Rod Stewart,The Final Encore,Copenhagen,Denmark,Royal Arena,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/royal-arena-copenhagen,2026-12-28
+2027-06-06,Vetusta Morla,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-06-07,Nickelback,Everything Under The Sun,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-06-08,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-08,The Smashing Pumpkins,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-06-08,blink-182,,Berlin,Germany,Waldbühne Berlin,Savignyplatz,52.5053,13.3189,https://boutiqo.co/concerts/waldbuehne-berlin,2026-12-28
+2027-06-08,Jennifer Lopez,Space Angel Summer Tour,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-06-09,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-06-09,U2,,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-06-09,Nickelback,Everything Under The Sun,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-06-09,Scorpions,,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-06-09,Rod Stewart,The Final Encore,Helsinki,Finland,Veikkaus Arena,Helsinki Central Station,60.1719,24.9414,https://boutiqo.co/concerts/veikkaus-arena-helsinki,2026-12-28
+2027-06-10,Herbert Grönemeyer,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-06-11,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-06-11,U2,,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
-2027-06-11,KAROL G,Tropitour,Seville,Spain,Estadio La Cartuja,Alameda de Hércules,37.399,-5.9942,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
-2027-06-12,KAROL G,Tropitour,Seville,Spain,Estadio La Cartuja,Alameda de Hércules,37.399,-5.9942,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
-2027-06-12,Foo Fighters,Take Cover,Helsinki,Finland,Helsinki Olympic Stadium,the Olympic Stadium,60.1869,24.9272,https://boutiqo.co/concerts/olympic-stadium-helsinki,2026-12-28
-2027-06-13,KAROL G,Tropitour,Seville,Spain,Estadio La Cartuja,Alameda de Hércules,37.399,-5.9942,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
-2027-06-18,Sam Fender,,London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-06-11,KAROL G,Tropitour,Seville,Spain,Estadio La Cartuja,Acceso Estadio Olímpico,37.41489,-6.00394,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
+2027-06-11,Bon Jovi,Forever Tour,Vienna,Austria,Ernst-Happel-Stadion,Schottenring,48.2171,16.3713,https://boutiqo.co/concerts/ernst-happel-stadion-vienna,2026-12-28
+2027-06-11,Jennifer Lopez,Space Angel Summer Tour,Antwerp,Belgium,AFAS Dome,Antwerpen-Centraal station,51.2172,4.4211,https://boutiqo.co/concerts/afas-dome-antwerp,2026-12-28
+2027-06-11,Hakuna Group Music,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-06-12,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-12,KAROL G,Tropitour,Seville,Spain,Estadio La Cartuja,Acceso Estadio Olímpico,37.41489,-6.00394,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
+2027-06-12,Foo Fighters,Take Cover,Helsinki,Finland,Helsinki Olympic Stadium,Paavo Nurmen tie,60.186,24.9258,https://boutiqo.co/concerts/olympic-stadium-helsinki,2026-12-28
+2027-06-12,Take That,Dreamers Tour,Berlin,Germany,Waldbühne Berlin,Savignyplatz,52.5053,13.3189,https://boutiqo.co/concerts/waldbuehne-berlin,2026-12-28
+2027-06-13,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-13,KAROL G,Tropitour,Seville,Spain,Estadio La Cartuja,Acceso Estadio Olímpico,37.41489,-6.00394,https://boutiqo.co/concerts/estadio-la-cartuja-seville,2026-12-28
+2027-06-13,Bon Jovi,Forever Tour,Vienna,Austria,Ernst-Happel-Stadion,Schottenring,48.2171,16.3713,https://boutiqo.co/concerts/ernst-happel-stadion-vienna,2026-12-28
+2027-06-14,Evanescence,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-06-15,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-15,blink-182,,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
+2027-06-15,Mötley Crüe,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-06-15,Scorpions,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-06-15,Foo Fighters,Take Cover,Copenhagen,Denmark,Valbyparken,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/valbyparken-copenhagen,2026-12-28
+2027-06-15,Queens of the Stone Age,,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-06-16,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-16,Bon Jovi,Forever Tour,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-06-16,Toto,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-06-16,Vanesa Martín,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-06-16,Simply Red,Summer Funk '27,Lisbon,Portugal,MEO Arena,Saldanha metro station,38.7349,-9.145,https://boutiqo.co/concerts/meo-arena-lisbon,2026-12-28
+2027-06-16,The Smashing Pumpkins,,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
+2027-06-17,Tame Impala,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-06-17,Scorpions,,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-06-18,Sam Fender,,London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
 2027-06-18,U2,,London,United Kingdom,Tottenham Hotspur Stadium,Liverpool Street station,51.5186,-0.0813,https://boutiqo.co/concerts/tottenham-hotspur-stadium-london,2026-12-28
+2027-06-18,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-06-18,KAROL G,Tropitour,Lisbon,Portugal,Estádio da Luz,Restauradores,38.7169,-9.1416,https://boutiqo.co/concerts/estadio-da-luz-lisbon,2026-12-28
+2027-06-18,Bon Jovi,Forever Tour,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-06-18,Tame Impala,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-06-18,Antoñito Molina,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
 2027-06-19,U2,,London,United Kingdom,Tottenham Hotspur Stadium,Liverpool Street station,51.5186,-0.0813,https://boutiqo.co/concerts/tottenham-hotspur-stadium-london,2026-12-28
-2027-06-20,Sam Fender,,London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-06-19,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-19,Nickelback,Everything Under The Sun,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-06-19,Tame Impala,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-06-19,Alejandro Sanz,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-06-19,GIMS,,Marseille,France,Orange Vélodrome,Castellane metro station,43.2856,5.3837,https://boutiqo.co/concerts/orange-velodrome-marseille,2026-12-28
+2027-06-20,Sam Fender,,London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-06-20,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-20,Rod Stewart,The Final Encore,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-06-20,Nickelback,Everything Under The Sun,Zurich,Switzerland,Hallenstadion Zurich,Zurich main station,47.3779,8.5403,https://boutiqo.co/concerts/hallenstadion-zurich,2026-12-28
+2027-06-20,Queens of the Stone Age,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-06-21,sombr,You Are The Reason,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-21,Herbert Grönemeyer,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-06-21,Queens of the Stone Age,,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
 2027-06-22,U2,,London,United Kingdom,Tottenham Hotspur Stadium,Liverpool Street station,51.5186,-0.0813,https://boutiqo.co/concerts/tottenham-hotspur-stadium-london,2026-12-28
-2027-06-23,Bruno Mars,The Romantic Tour,Dublin,Ireland,Aviva Stadium,the Aviva Stadium,53.3353,-6.2283,https://boutiqo.co/concerts/aviva-stadium-dublin,2026-12-28
+2027-06-22,sombr,You Are The Reason,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-22,Kings of Leon,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-06-22,Herbert Grönemeyer,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-06-23,Bruno Mars,The Romantic Tour,Dublin,Ireland,Aviva Stadium,Lansdowne Road,53.33403,-6.2296,https://boutiqo.co/concerts/aviva-stadium-dublin,2026-12-28
+2027-06-23,Kings of Leon,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-06-24,sombr,You Are The Reason,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-24,Jennifer Lopez,Space Angel Summer Tour,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-06-24,KAROL G,Tropitour,Madrid,Spain,Riyadh Air Metropolitano,Gregorio Marañón metro station,40.4383,-3.6915,https://boutiqo.co/concerts/metropolitano-madrid,2026-12-28
+2027-06-24,Backstreet Boys,Into the Millennium,Vienna,Austria,Ernst-Happel-Stadion,Schottenring,48.2171,16.3713,https://boutiqo.co/concerts/ernst-happel-stadion-vienna,2026-12-28
+2027-06-24,Bon Jovi,Forever Tour,London,United Kingdom,BST Hyde Park,Marble Arch,51.513,-0.1585,https://boutiqo.co/concerts/hyde-park-london,2026-12-28
+2027-06-24,Rod Stewart,The Final Encore,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-06-24,Los Planetas,,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
 2027-06-25,U2,,London,United Kingdom,Tottenham Hotspur Stadium,Liverpool Street station,51.5186,-0.0813,https://boutiqo.co/concerts/tottenham-hotspur-stadium-london,2026-12-28
 2027-06-25,KAROL G,Tropitour,Madrid,Spain,Riyadh Air Metropolitano,Gregorio Marañón metro station,40.4383,-3.6915,https://boutiqo.co/concerts/metropolitano-madrid,2026-12-28
-2027-06-25,Bruno Mars,The Romantic Tour,Dublin,Ireland,Aviva Stadium,the Aviva Stadium,53.3353,-6.2283,https://boutiqo.co/concerts/aviva-stadium-dublin,2026-12-28
+2027-06-25,Backstreet Boys,Into the Millennium,Vienna,Austria,Ernst-Happel-Stadion,Schottenring,48.2171,16.3713,https://boutiqo.co/concerts/ernst-happel-stadion-vienna,2026-12-28
+2027-06-25,Bruno Mars,The Romantic Tour,Dublin,Ireland,Aviva Stadium,Lansdowne Road,53.33403,-6.2296,https://boutiqo.co/concerts/aviva-stadium-dublin,2026-12-28
+2027-06-25,Nickelback,Everything Under The Sun,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-06-25,Alejandro Astola,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
 2027-06-26,KAROL G,Tropitour,Madrid,Spain,Riyadh Air Metropolitano,Gregorio Marañón metro station,40.4383,-3.6915,https://boutiqo.co/concerts/metropolitano-madrid,2026-12-28
+2027-06-26,Backstreet Boys,Into the Millennium,Vienna,Austria,Ernst-Happel-Stadion,Schottenring,48.2171,16.3713,https://boutiqo.co/concerts/ernst-happel-stadion-vienna,2026-12-28
+2027-06-26,Muse,The Wow! Signal,London,United Kingdom,BST Hyde Park,Marble Arch,51.513,-0.1585,https://boutiqo.co/concerts/hyde-park-london,2026-12-28
+2027-06-26,Nickelback,Everything Under The Sun,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-06-26,SFDK,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
 2027-06-27,KAROL G,Tropitour,Madrid,Spain,Riyadh Air Metropolitano,Gregorio Marañón metro station,40.4383,-3.6915,https://boutiqo.co/concerts/metropolitano-madrid,2026-12-28
-2027-06-29,Bruno Mars,The Romantic Tour,Edinburgh,United Kingdom,Murrayfield Stadium,Murrayfield Stadium,55.9422,-3.2409,https://boutiqo.co/concerts/murrayfield-edinburgh,2026-12-28
+2027-06-27,Santana,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-06-28,Don Omar,,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-06-29,sombr,You Are The Reason,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-06-29,Bruno Mars,The Romantic Tour,Edinburgh,United Kingdom,Murrayfield Stadium,Roseburn Street,55.94056,-3.23843,https://boutiqo.co/concerts/murrayfield-edinburgh,2026-12-28
+2027-06-29,Evanescence,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
 2027-06-30,U2,,Berlin,Germany,Olympiastadion Berlin,Savignyplatz,52.5053,13.3189,https://boutiqo.co/concerts/olympiastadion-berlin,2026-12-28
+2027-06-30,Pet Shop Boys,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-06-30,Scorpions,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-06-30,Jennifer Lopez,Space Angel Summer Tour,Lisbon,Portugal,Estádio José Alvalade,Rossio,38.7138,-9.1385,https://boutiqo.co/concerts/estadio-jose-alvalade-lisbon,2026-12-28
 2027-07-01,KAROL G,Tropitour,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-07-01,U2,,Berlin,Germany,Olympiastadion Berlin,Savignyplatz,52.5053,13.3189,https://boutiqo.co/concerts/olympiastadion-berlin,2026-12-28
+2027-07-01,Pitbull,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-01,John Fogerty,,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
 2027-07-02,Backstreet Boys,Into the Millennium,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
 2027-07-02,Harry Styles,"Together, Together",Berlin,Germany,Tempelhof Airfield,Mehringdamm,52.4944,13.3886,https://boutiqo.co/concerts/tempelhof-berlin,2026-12-28
 2027-07-02,Oasis,,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
-2027-07-03,Slipknot,,London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-07-02,The Strokes,,London,United Kingdom,BST Hyde Park,Marble Arch,51.513,-0.1585,https://boutiqo.co/concerts/hyde-park-london,2026-12-28
+2027-07-02,Jennifer Lopez,Space Angel Summer Tour,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-03,Slipknot,,London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
 2027-07-03,Backstreet Boys,Into the Millennium,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
 2027-07-03,Harry Styles,"Together, Together",Berlin,Germany,Tempelhof Airfield,Mehringdamm,52.4944,13.3886,https://boutiqo.co/concerts/tempelhof-berlin,2026-12-28
 2027-07-03,Oasis,,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-07-03,Billie Eilish,,London,United Kingdom,BST Hyde Park,Marble Arch,51.513,-0.1585,https://boutiqo.co/concerts/hyde-park-london,2026-12-28
+2027-07-03,Wisin,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
 2027-07-04,Backstreet Boys,Into the Millennium,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-07-04,Céline Dion,,London,United Kingdom,BST Hyde Park,Marble Arch,51.513,-0.1585,https://boutiqo.co/concerts/hyde-park-london,2026-12-28
+2027-07-04,Santana,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-04,Motionless in White,,Lisbon,Portugal,MEO Arena,Saldanha metro station,38.7349,-9.145,https://boutiqo.co/concerts/meo-arena-lisbon,2026-12-28
+2027-07-04,Luis Fonsi,Mar Infinito World Tour,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
 2027-07-05,U2,,Milan,Italy,San Siro,Porta Garibaldi station,45.4847,9.1875,https://boutiqo.co/concerts/san-siro-milan,2026-12-28
+2027-07-05,Louis Tomlinson,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
 2027-07-06,KAROL G,Tropitour,London,United Kingdom,Tottenham Hotspur Stadium,Liverpool Street station,51.5186,-0.0813,https://boutiqo.co/concerts/tottenham-hotspur-stadium-london,2026-12-28
+2027-07-06,Scorpions,,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-07-06,U2,,Milan,Italy,San Siro,Porta Garibaldi station,45.4847,9.1875,https://boutiqo.co/concerts/san-siro-milan,2026-12-28
 2027-07-06,Oasis,,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-07-06,Rod Stewart,The Final Encore,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-07,Nickelback,Everything Under The Sun,Helsinki,Finland,Veikkaus Arena,Helsinki Central Station,60.1719,24.9414,https://boutiqo.co/concerts/veikkaus-arena-helsinki,2026-12-28
+2027-07-07,Noah Kahan,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-07,Camilo,,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-07-08,Céline Dion,,London,United Kingdom,BST Hyde Park,Marble Arch,51.513,-0.1585,https://boutiqo.co/concerts/hyde-park-london,2026-12-28
+2027-07-08,Pixies,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-08,Camilo,,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
 2027-07-09,Stray Kids,RUN IT,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-07-09,U2,,Milan,Italy,San Siro,Porta Garibaldi station,45.4847,9.1875,https://boutiqo.co/concerts/san-siro-milan,2026-12-28
 2027-07-09,Backstreet Boys,Into the Millennium,Berlin,Germany,Olympiastadion Berlin,Savignyplatz,52.5053,13.3189,https://boutiqo.co/concerts/olympiastadion-berlin,2026-12-28
 2027-07-09,Harry Styles,"Together, Together",Berlin,Germany,Tempelhof Airfield,Mehringdamm,52.4944,13.3886,https://boutiqo.co/concerts/tempelhof-berlin,2026-12-28
+2027-07-09,Céline Dion,,London,United Kingdom,BST Hyde Park,Marble Arch,51.513,-0.1585,https://boutiqo.co/concerts/hyde-park-london,2026-12-28
+2027-07-09,Nickelback,Everything Under The Sun,Oslo,Norway,Unity Arena,Jernbanetorget,59.9116,10.7506,https://boutiqo.co/concerts/unity-arena-oslo,2026-12-28
+2027-07-09,Melendi,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-09,Jennifer Lopez,Space Angel Summer Tour,Athens,Greece,Panathenaic Stadium,Vasileos Konstantinou,37.9695,23.7404,https://boutiqo.co/concerts/panathenaic-stadium-athens,2026-12-28
+2027-07-10,Stray Kids,RUN IT,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-07-10,KAROL G,Tropitour,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
-2027-07-10,Oasis,,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-07-10,Oasis,,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
 2027-07-10,Harry Styles,"Together, Together",Berlin,Germany,Tempelhof Airfield,Mehringdamm,52.4944,13.3886,https://boutiqo.co/concerts/tempelhof-berlin,2026-12-28
-2027-07-11,Oasis,,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-07-10,RAYE,,London,United Kingdom,BST Hyde Park,Marble Arch,51.513,-0.1585,https://boutiqo.co/concerts/hyde-park-london,2026-12-28
+2027-07-10,Placebo,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-11,Oasis,,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
 2027-07-11,Backstreet Boys,Into the Millennium,Berlin,Germany,Olympiastadion Berlin,Savignyplatz,52.5053,13.3189,https://boutiqo.co/concerts/olympiastadion-berlin,2026-12-28
 2027-07-11,Bruno Mars,The Romantic Tour,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-07-11,RAYE,,London,United Kingdom,BST Hyde Park,Marble Arch,51.513,-0.1585,https://boutiqo.co/concerts/hyde-park-london,2026-12-28
+2027-07-11,Camilo,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-12,Scorpions,,Paris,France,Accor Arena,Place de la Bastille,48.8531,2.3692,https://boutiqo.co/concerts/accor-arena-paris,2026-12-28
 2027-07-13,Stray Kids,RUN IT,London,United Kingdom,Tottenham Hotspur Stadium,Liverpool Street station,51.5186,-0.0813,https://boutiqo.co/concerts/tottenham-hotspur-stadium-london,2026-12-28
 2027-07-13,Bruno Mars,The Romantic Tour,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-07-13,Nickelback,Everything Under The Sun,Copenhagen,Denmark,Royal Arena,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/royal-arena-copenhagen,2026-12-28
 2027-07-14,Stray Kids,RUN IT,London,United Kingdom,Tottenham Hotspur Stadium,Liverpool Street station,51.5186,-0.0813,https://boutiqo.co/concerts/tottenham-hotspur-stadium-london,2026-12-28
 2027-07-14,Bruno Mars,The Romantic Tour,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-07-14,Marc Anthony,The Last Dance World Tour,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
+2027-07-15,Jennifer Lopez,Space Angel Summer Tour,Budapest,Hungary,Puskás Aréna,Astoria,47.4945,19.06,https://boutiqo.co/concerts/puskas-arena-budapest,2026-12-28
+2027-07-15,John Legend,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
 2027-07-16,Harry Styles,"Together, Together",Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-07-16,Oasis,,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-07-16,Backstreet Boys,Into the Millennium,Zurich,Switzerland,Letzigrund Zurich,Paradeplatz,47.3697,8.539,https://boutiqo.co/concerts/letzigrund-zurich,2026-12-28
+2027-07-16,Eladio Carrión,,Seville,Spain,Plaza de España Seville,Avenida Isabel la Católica,37.3785,-5.98872,https://boutiqo.co/concerts/plaza-de-espana-seville,2026-12-28
 2027-07-17,Harry Styles,"Together, Together",Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
 2027-07-17,Oasis,,Amsterdam,Netherlands,Johan Cruijff ArenA,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
 2027-07-17,Stray Kids,RUN IT,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-07-17,Backstreet Boys,Into the Millennium,Zurich,Switzerland,Letzigrund Zurich,Paradeplatz,47.3697,8.539,https://boutiqo.co/concerts/letzigrund-zurich,2026-12-28
 2027-07-17,Bruno Mars,The Romantic Tour,Stockholm,Sweden,Strawberry Arena,Stockholm City station,59.3311,18.0594,https://boutiqo.co/concerts/strawberry-arena-stockholm,2026-12-28
-2027-07-17,Noah Kahan,,Dublin,Ireland,Aviva Stadium,the Aviva Stadium,53.3353,-6.2283,https://boutiqo.co/concerts/aviva-stadium-dublin,2026-12-28
+2027-07-17,Noah Kahan,,Dublin,Ireland,Aviva Stadium,Lansdowne Road,53.33403,-6.2296,https://boutiqo.co/concerts/aviva-stadium-dublin,2026-12-28
 2027-07-18,Stray Kids,RUN IT,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
 2027-07-18,Bruno Mars,The Romantic Tour,Stockholm,Sweden,Strawberry Arena,Stockholm City station,59.3311,18.0594,https://boutiqo.co/concerts/strawberry-arena-stockholm,2026-12-28
 2027-07-20,Oasis,,Paris,France,Stade de France,Châtelet-Les Halles station,48.8615,2.3465,https://boutiqo.co/concerts/stade-de-france-paris,2026-12-28
+2027-07-20,Jennifer Lopez,Space Angel Summer Tour,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
 2027-07-21,Stray Kids,RUN IT,Vienna,Austria,Ernst-Happel-Stadion,Schottenring,48.2171,16.3713,https://boutiqo.co/concerts/ernst-happel-stadion-vienna,2026-12-28
-2027-07-23,Noah Kahan,,London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-07-21,KAROL G,Tropitour,Lyon,France,Groupama Stadium,Part-Dieu station,45.7606,4.8594,https://boutiqo.co/concerts/groupama-stadium-lyon,2026-12-28
+2027-07-22,Don Omar,,Lisbon,Portugal,MEO Arena,Saldanha metro station,38.7349,-9.145,https://boutiqo.co/concerts/meo-arena-lisbon,2026-12-28
+2027-07-22,Marc Anthony,The Last Dance World Tour,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-07-23,Noah Kahan,,London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
 2027-07-23,Oasis,,Paris,France,Stade de France,Châtelet-Les Halles station,48.8615,2.3465,https://boutiqo.co/concerts/stade-de-france-paris,2026-12-28
 2027-07-23,Harry Styles,"Together, Together",Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
-2027-07-24,Noah Kahan,,London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-07-23,Backstreet Boys,Into the Millennium,Hamburg,Germany,Volksparkstadion,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-07-24,Noah Kahan,,London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
 2027-07-24,Harry Styles,"Together, Together",Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
-2027-07-24,Stray Kids,RUN IT,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-07-24,Stray Kids,RUN IT,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
 2027-07-24,KAROL G,Tropitour,Milan,Italy,San Siro,Porta Garibaldi station,45.4847,9.1875,https://boutiqo.co/concerts/san-siro-milan,2026-12-28
-2027-07-25,Noah Kahan,,London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-07-24,Backstreet Boys,Into the Millennium,Hamburg,Germany,Volksparkstadion,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-07-25,Noah Kahan,,London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-07-25,Backstreet Boys,Into the Millennium,Hamburg,Germany,Volksparkstadion,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-07-25,Rod Stewart,The Final Encore,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
 2027-07-26,Oasis,,Rome,Italy,Stadio Olimpico,Piazza del Popolo,41.9107,12.4763,https://boutiqo.co/concerts/stadio-olimpico-rome,2026-12-28
 2027-07-27,Bruno Mars,The Romantic Tour,Vienna,Austria,Ernst-Happel-Stadion,Schottenring,48.2171,16.3713,https://boutiqo.co/concerts/ernst-happel-stadion-vienna,2026-12-28
 2027-07-28,Bruno Mars,The Romantic Tour,Vienna,Austria,Ernst-Happel-Stadion,Schottenring,48.2171,16.3713,https://boutiqo.co/concerts/ernst-happel-stadion-vienna,2026-12-28
 2027-07-29,Oasis,,Rome,Italy,Stadio Olimpico,Piazza del Popolo,41.9107,12.4763,https://boutiqo.co/concerts/stadio-olimpico-rome,2026-12-28
 2027-07-30,Harry Styles,"Together, Together",Madrid,Spain,Riyadh Air Metropolitano,Gregorio Marañón metro station,40.4383,-3.6915,https://boutiqo.co/concerts/metropolitano-madrid,2026-12-28
 2027-07-30,Oasis,,Rome,Italy,Stadio Olimpico,Piazza del Popolo,41.9107,12.4763,https://boutiqo.co/concerts/stadio-olimpico-rome,2026-12-28
+2027-07-30,Backstreet Boys,Into the Millennium,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-07-31,Jennifer Lopez,Space Angel Summer Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-07-31,Harry Styles,"Together, Together",Madrid,Spain,Riyadh Air Metropolitano,Gregorio Marañón metro station,40.4383,-3.6915,https://boutiqo.co/concerts/metropolitano-madrid,2026-12-28
+2027-07-31,Backstreet Boys,Into the Millennium,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
+2027-08-01,Backstreet Boys,Into the Millennium,Munich,Germany,Allianz Arena,Marienplatz,48.1372,11.5753,https://boutiqo.co/concerts/allianz-arena-munich,2026-12-28
 2027-08-02,Harry Styles,"Together, Together",Madrid,Spain,Riyadh Air Metropolitano,Gregorio Marañón metro station,40.4383,-3.6915,https://boutiqo.co/concerts/metropolitano-madrid,2026-12-28
+2027-08-04,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-08-04,Bruno Mars,The Romantic Tour,Zurich,Switzerland,Letzigrund Zurich,Paradeplatz,47.3697,8.539,https://boutiqo.co/concerts/letzigrund-zurich,2026-12-28
 2027-08-05,Bruno Mars,The Romantic Tour,Zurich,Switzerland,Letzigrund Zurich,Paradeplatz,47.3697,8.539,https://boutiqo.co/concerts/letzigrund-zurich,2026-12-28
-2027-08-07,Harry Styles,"Together, Together",Rome,Italy,Circo Massimo,the Circo Massimo,41.8859,12.4857,https://boutiqo.co/concerts/circo-massimo-rome,2026-12-28
-2027-08-08,Bruno Mars,The Romantic Tour,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
-2027-08-08,Harry Styles,"Together, Together",Rome,Italy,Circo Massimo,the Circo Massimo,41.8859,12.4857,https://boutiqo.co/concerts/circo-massimo-rome,2026-12-28
-2027-08-10,Bruno Mars,The Romantic Tour,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
-2027-08-11,Bruno Mars,The Romantic Tour,Barcelona,Spain,Estadi Olímpic,Plaça d'Espanya,41.375,2.149,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-08-06,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-08-07,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-08-07,Harry Styles,"Together, Together",Rome,Italy,Circo Massimo,Via del Circo Massimo at Via della Greca,41.88636,12.48244,https://boutiqo.co/concerts/circo-massimo-rome,2026-12-28
+2027-08-08,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-08-08,Bruno Mars,The Romantic Tour,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-08-08,Harry Styles,"Together, Together",Rome,Italy,Circo Massimo,Via del Circo Massimo at Via della Greca,41.88636,12.48244,https://boutiqo.co/concerts/circo-massimo-rome,2026-12-28
+2027-08-10,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-08-10,Bruno Mars,The Romantic Tour,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-08-11,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-08-11,Bruno Mars,The Romantic Tour,Barcelona,Spain,Estadi Olímpic,Avinguda de l’Estadi,41.3658,2.1537,https://boutiqo.co/concerts/estadi-olimpic-palau-sant-jordi-barcelona,2026-12-28
+2027-08-13,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-08-14,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-08-14,Bruno Mars,The Romantic Tour,Lisbon,Portugal,Estádio do Restelo,Cais do Sodré,38.706,-9.1443,https://boutiqo.co/concerts/estadio-do-restelo-lisbon,2026-12-28
+2027-08-15,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
 2027-08-15,Bruno Mars,The Romantic Tour,Lisbon,Portugal,Estádio do Restelo,Cais do Sodré,38.706,-9.1443,https://boutiqo.co/concerts/estadio-do-restelo-lisbon,2026-12-28
-2027-08-18,Harry Styles,"Together, Together",Dublin,Ireland,Croke Park,Croke Park,53.3608,-6.2511,https://boutiqo.co/concerts/croke-park-dublin,2026-12-28
-2027-08-20,Harry Styles,"Together, Together",Dublin,Ireland,Croke Park,Croke Park,53.3608,-6.2511,https://boutiqo.co/concerts/croke-park-dublin,2026-12-28
-2027-08-21,Harry Styles,"Together, Together",Dublin,Ireland,Croke Park,Croke Park,53.3608,-6.2511,https://boutiqo.co/concerts/croke-park-dublin,2026-12-28
-2027-08-25,Harry Styles,"Together, Together",London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
-2027-08-27,Harry Styles,"Together, Together",London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
-2027-08-28,Harry Styles,"Together, Together",London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
-2027-09-02,Sam Fender,,London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
-2027-09-09,Foo Fighters,Take Cover,London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
-2027-09-11,Foo Fighters,Take Cover,London,United Kingdom,Wembley Stadium,Marylebone station,51.5223,-0.1634,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
-2027-09-16,Foo Fighters,Take Cover,Edinburgh,United Kingdom,Murrayfield Stadium,Murrayfield Stadium,55.9422,-3.2409,https://boutiqo.co/concerts/murrayfield-edinburgh,2026-12-28
-2027-09-18,Foo Fighters,Take Cover,Dublin,Ireland,Croke Park,Croke Park,53.3608,-6.2511,https://boutiqo.co/concerts/croke-park-dublin,2026-12-28
+2027-08-17,Backstreet Boys,Into the Millennium,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-08-17,Fontaines D.C.,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-08-18,Harry Styles,"Together, Together",Dublin,Ireland,Croke Park,Jones’s Road,53.36028,-6.25358,https://boutiqo.co/concerts/croke-park-dublin,2026-12-28
+2027-08-19,Ella Langley,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-08-20,Harry Styles,"Together, Together",Dublin,Ireland,Croke Park,Jones’s Road,53.36028,-6.25358,https://boutiqo.co/concerts/croke-park-dublin,2026-12-28
+2027-08-20,Ella Langley,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-08-21,Harry Styles,"Together, Together",Dublin,Ireland,Croke Park,Jones’s Road,53.36028,-6.25358,https://boutiqo.co/concerts/croke-park-dublin,2026-12-28
+2027-08-25,Harry Styles,"Together, Together",London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-08-27,Harry Styles,"Together, Together",London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-08-28,Harry Styles,"Together, Together",London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-09-02,Sam Fender,,London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-09-04,KPop Demon Hunters,Golden World Tour,Milan,Italy,Unipol Dome,Missori metro station,45.4606,9.1883,https://boutiqo.co/concerts/unipol-dome-milan,2026-12-28
+2027-09-04,All Time Low,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-09-08,KPop Demon Hunters,Golden World Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-09-09,Foo Fighters,Take Cover,London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-09-09,KPop Demon Hunters,Golden World Tour,Amsterdam,Netherlands,Ziggo Dome,Waterlooplein,52.3672,4.9017,https://boutiqo.co/concerts/johan-cruijff-arena-ziggo-dome-amsterdam,2026-12-28
+2027-09-10,André Rieu,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-09-11,Foo Fighters,Take Cover,London,United Kingdom,Wembley Stadium,Baker Street,51.52258,-0.15713,https://boutiqo.co/concerts/wembley-stadium-london,2026-12-28
+2027-09-11,KPop Demon Hunters,Golden World Tour,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-09-12,KPop Demon Hunters,Golden World Tour,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-09-15,KPop Demon Hunters,Golden World Tour,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-09-16,KPop Demon Hunters,Golden World Tour,Berlin,Germany,Uber Arena,Alexanderplatz,52.5214,13.4119,https://boutiqo.co/concerts/uber-arena-berlin,2026-12-28
+2027-09-16,Foo Fighters,Take Cover,Edinburgh,United Kingdom,Murrayfield Stadium,Roseburn Street,55.94056,-3.23843,https://boutiqo.co/concerts/murrayfield-edinburgh,2026-12-28
+2027-09-17,Ronan Keating,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-09-18,Foo Fighters,Take Cover,Dublin,Ireland,Croke Park,Jones’s Road,53.36028,-6.25358,https://boutiqo.co/concerts/croke-park-dublin,2026-12-28
+2027-09-18,KPop Demon Hunters,Golden World Tour,Hamburg,Germany,Barclays Arena,Hamburg Central Station,53.5528,10.0067,https://boutiqo.co/concerts/barclays-arena-volksparkstadion-hamburg,2026-12-28
+2027-09-22,KPop Demon Hunters,Golden World Tour,Copenhagen,Denmark,Royal Arena,Kongens Nytorv,55.6795,12.5852,https://boutiqo.co/concerts/royal-arena-copenhagen,2026-12-28
+2027-09-25,KPop Demon Hunters,Golden World Tour,Oslo,Norway,Unity Arena,Jernbanetorget,59.9116,10.7506,https://boutiqo.co/concerts/unity-arena-oslo,2026-12-28
+2027-09-29,KPop Demon Hunters,Golden World Tour,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-10-01,Morad,,Lisbon,Portugal,MEO Arena,Saldanha metro station,38.7349,-9.145,https://boutiqo.co/concerts/meo-arena-lisbon,2026-12-28
+2027-10-01,Marracash,,Florence,Italy,Nelson Mandela Forum,Viale Pasquale Paoli,43.77777,11.28443,https://boutiqo.co/concerts/mandela-forum-florence,2026-12-28
+2027-10-02,The Teskey Brothers,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-10-02,Morad,,Porto,Portugal,Super Bock Arena,Rua de Dom Manuel II,41.1488,-8.625,https://boutiqo.co/concerts/super-bock-arena-porto,2026-12-28
+2027-10-03,Jean-Michel Jarre,Oxygène & Beyond,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-10-05,KPop Demon Hunters,Golden World Tour,Paris,France,Plenitude Arena,Charles de Gaulle-Étoile station,48.8739,2.295,https://boutiqo.co/concerts/plenitude-arena-paris,2026-12-28
+2027-10-06,Dream Theater,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-10-07,Deacon Blue,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-10-08,Il Volo,,Ljubljana,Slovenia,Arena Stožice,Bavarski dvor,46.0566,14.5056,https://boutiqo.co/concerts/arena-stozice-ljubljana,2026-12-28
+2027-10-09,KPop Demon Hunters,Golden World Tour,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-10-10,Tananai,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-10-11,Jean-Michel Jarre,Oxygène & Beyond,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
+2027-10-14,Tananai,,Florence,Italy,Nelson Mandela Forum,Viale Pasquale Paoli,43.77777,11.28443,https://boutiqo.co/concerts/mandela-forum-florence,2026-12-28
+2027-10-18,Il Volo,,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-10-19,Texas,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-10-20,Foreigner,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-10-20,Dream Theater,,Helsinki,Finland,Veikkaus Arena,Helsinki Central Station,60.1719,24.9414,https://boutiqo.co/concerts/veikkaus-arena-helsinki,2026-12-28
+2027-10-21,Marracash,,Bologna,Italy,Unipol Arena Bologna,Bologna Centrale station,44.5058,11.3417,https://boutiqo.co/concerts/unipol-arena-bologna,2026-12-28
+2027-10-22,KPop Demon Hunters,Golden World Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-10-22,Gianna Nannini,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-10-22,Dream Theater,,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-10-22,MIKA,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-10-22,Loïc Nottet,,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
+2027-10-22,Raphael,,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
+2027-10-23,KPop Demon Hunters,Golden World Tour,London,United Kingdom,The O2,London Bridge,51.5054,-0.08814,https://boutiqo.co/concerts/the-o2-london,2026-12-28
+2027-10-23,Loïc Nottet,,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
+2027-10-23,Angèle,Instinct Tour,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-10-26,Il Volo,,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-10-27,Meshuggah,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-10-27,Dream Theater,,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-10-27,Jean-Michel Jarre,Oxygène & Beyond,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-10-28,Il Volo,,Porto,Portugal,Super Bock Arena,Rua de Dom Manuel II,41.1488,-8.625,https://boutiqo.co/concerts/super-bock-arena-porto,2026-12-28
+2027-10-31,Il Volo,,Valencia,Spain,Roig Arena,Carrer del Bomber Ramon Duart,39.45168,-0.36478,https://boutiqo.co/concerts/roig-arena-valencia,2026-12-28
+2027-11-02,Il Volo,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-11-02,MIKA,,Bordeaux,France,Arkéa Arena,Stalingrad,44.84091,-0.55975,https://boutiqo.co/concerts/arkea-arena-bordeaux,2026-12-28
+2027-11-03,Il Volo,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-11-05,Steps,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-11-05,Texas,,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
+2027-11-06,Tiago Bettencourt,,Porto,Portugal,Super Bock Arena,Rua de Dom Manuel II,41.1488,-8.625,https://boutiqo.co/concerts/super-bock-arena-porto,2026-12-28
+2027-11-07,Il Volo,,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-11-07,Nena,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-11-09,Dream Theater,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-11-10,Dream Theater,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-11-11,André Rieu,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-11-12,André Rieu,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-11-12,Powerwolf,Moral & Madness World Tour,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
+2027-11-13,Scooter,Rave From Outer Space,Stockholm,Sweden,Avicii Arena,Medborgarplatsen,59.3147,18.0719,https://boutiqo.co/concerts/avicii-arena-stockholm,2026-12-28
+2027-11-13,Powerwolf,Moral & Madness World Tour,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-11-15,Till Lindemann,,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-11-16,Within Temptation,Through Fire & Ashes,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-11-17,Till Lindemann,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-11-20,Powerwolf,Moral & Madness World Tour,Munich,Germany,Olympiahalle Munich,Odeonsplatz,48.1425,11.5775,https://boutiqo.co/concerts/olympiahalle-munich,2026-12-28
+2027-11-20,The Human League,,Dublin,Ireland,3Arena,North Wall Avenue,53.3478,-6.22959,https://boutiqo.co/concerts/3arena-dublin,2026-12-28
+2027-11-20,André Rieu,,Cologne,Germany,LANXESS arena,Willy-Brandt-Platz,50.93837,6.98145,https://boutiqo.co/concerts/lanxess-arena-cologne,2026-12-28
+2027-11-21,Dream Theater,,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-11-21,Gigi D'Alessio,,Brussels,Belgium,Forest National,Brussels-Midi station,50.8357,4.3365,https://boutiqo.co/concerts/forest-national-brussels,2026-12-28
+2027-11-26,Heilung,,Vienna,Austria,Wiener Stadthalle,Sorbaitgasse at Moeringgasse,48.20253,16.33406,https://boutiqo.co/concerts/stadthalle-vienna,2026-12-28
+2027-11-26,Within Temptation,Through Fire & Ashes,Lisbon,Portugal,MEO Arena,Saldanha metro station,38.7349,-9.145,https://boutiqo.co/concerts/meo-arena-lisbon,2026-12-28
+2027-11-27,Charlotte Cardin,,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
+2027-11-29,GIMS,,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
+2027-11-30,GIMS,,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
+2027-12-01,Vianney,,Brussels,Belgium,ING Arena Brussels,Louise metro station,50.8362,4.3555,https://boutiqo.co/concerts/ing-arena-brussels,2026-12-28
+2027-12-02,Heilung,,Madrid,Spain,Movistar Arena Madrid,Avenida de Felipe II,40.424,-3.673,https://boutiqo.co/concerts/movistar-arena-madrid,2026-12-28
+2027-12-12,Till Lindemann,,Prague,Czechia,O2 arena Prague,Náměstí Republiky,50.0885,14.431,https://boutiqo.co/concerts/o2-arena-prague,2026-12-28
