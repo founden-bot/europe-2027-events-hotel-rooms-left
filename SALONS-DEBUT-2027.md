@@ -1,6 +1,6 @@
 # Salons de janvier à mars 2027 : où dormir à Paris, Lyon, Bruxelles, Genève et Nice ?
 
-**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 14 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
+**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 15 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
 
@@ -45,6 +45,18 @@ De petits hôtels proches de la place Bellecour :
 - [Hôtel Alexandra](https://boutiqo.co/fr/hotels/hotel-alexandra-lyon?checkin=2027-01-20&checkout=2027-01-23&adults=2): environ 10 minutes à pied, réception ouverte toute la nuit
 
 Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/sirha-lyon
+
+## Brussels Motor Show 2027
+
+Dormez près d'un arrêt de la ligne 6 du métro, comme Louise ou Porte de Namur : elle va directement à Heysel, à environ 800 mètres de l'entrée de l'ING Arena. Le salon est ouvert à tous du samedi 9 au dimanche 17 janvier 2027.
+
+De petits hôtels proches de la station Louise :
+
+- [The Hotel Brussels](https://boutiqo.co/fr/hotels/the-hotel-brussels-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): environ 3 minutes à pied, réception ouverte toute la nuit
+- [Hotel Manos Stephanie](https://boutiqo.co/fr/hotels/hotel-manos-stephanie-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): environ 9 minutes à pied
+- [Zoom Hotel](https://boutiqo.co/fr/hotels/zoom-hotel-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): environ 9 minutes à pied, réception ouverte toute la nuit
+- [Harmon House - Hotel & Spa](https://boutiqo.co/fr/hotels/harmon-house-hotel-spa-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): environ 10 minutes à pied
+- [Hotel Manos Premier](https://boutiqo.co/fr/hotels/hotel-manos-premier-brussels?checkin=2027-01-08&checkout=2027-01-10&adults=2): environ 15 minutes à pied
 
 ## BRAFA 2027
 
