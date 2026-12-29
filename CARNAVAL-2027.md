@@ -22,7 +22,7 @@ Des 12 petits hôtels les plus proches de la place Masséna, 11 avaient encore u
 
 Plus de chambre : Boutique Hotel Neptune Nice.
 
-Distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/carnaval-de-nice
+Chambres et prix du jour pour ces nuits, avec les distances : https://boutiqo.co/fr/evenements/carnaval-de-nice?checkin=2027-02-12&checkout=2027-02-15#prices
 
 ## Carnaval de Venise 2027 : nuits du 5 au 9 février 2027
 
@@ -38,7 +38,7 @@ Des 11 petits hôtels les plus proches de la place Saint-Marc, 7 avaient encore 
 
 Plus de chambre : San Marco Palace, Hotel Colombina, Monaco & Grand Canal, Residenza Ca' San Marco.
 
-Distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/carnaval-de-venise
+Chambres et prix du jour pour ces nuits, avec les distances : https://boutiqo.co/fr/evenements/carnaval-de-venise?checkin=2027-02-05&checkout=2027-02-09#prices
 
 ## Carnaval de Bâle 2027 : nuits du 14 au 18 février 2027
 
@@ -51,7 +51,7 @@ Des 11 petits hôtels les plus proches de la Marktplatz, 4 avaient encore une ch
 
 Plus de chambre : Hotel Märthof Basel, Krafft Basel, Consum Boutique Hotel, hotel brasserie au violon, Hotel Locanda, BLOOM Boutique Hotel & Lounge Basel, Hotel Metropol Basel.
 
-Distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/carnaval-de-bale
+Chambres et prix du jour pour ces nuits, avec les distances : https://boutiqo.co/fr/evenements/carnaval-de-bale?checkin=2027-02-14&checkout=2027-02-18#prices
 
 ## Carnaval de Cologne 2027 : nuits du 6 au 9 février 2027
 
@@ -68,7 +68,7 @@ Des 10 petits hôtels les plus proches de l'Alter Markt, 8 avaient encore une ch
 
 Plus de chambre : Hotel An der Philharmonie, Hotel Brandenburger Hof.
 
-Distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/carnaval-de-cologne
+Chambres et prix du jour pour ces nuits, avec les distances : https://boutiqo.co/fr/evenements/carnaval-de-cologne?checkin=2027-02-06&checkout=2027-02-09#prices
 
 ## Comment nous avons regardé
 
