@@ -1,32 +1,8 @@
-# Handball-WM, Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Salzburg, Wien und Köln?
+# Handball-WM, Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Köln, Wien, Salzburg, Brüssel, Barcelona, Madrid, Mailand und Florenz?
 
-**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 12 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
+**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 22 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
-
-## Handball-WM 2027 in München
-
-Am besten wohnen Sie in der Altstadt an einer Haltestelle der U1, etwa Sendlinger Tor oder Hauptbahnhof: Die U1 fährt bis Gern, der Haltestelle, die der SAP Garden für große Abende nennt. In München spielen zwei Gruppen von Mittwoch, 13., bis Montag, 18. Januar 2027, Deutschland am 13., 15. und 17. Januar.
-
-Kleine Hotels mit kurzem Weg zum Sendlinger Tor:
-
-- [Hotel Kraft](https://boutiqo.co/de/hotels/hotel-kraft-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 8 Minuten zu Fuß
-- [Cocoon München Sendlinger Tor](https://boutiqo.co/de/hotels/cocoon-munchen-sendlinger-tor-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 8 Minuten zu Fuß
-- [Hotel Blauer Bock](https://boutiqo.co/de/hotels/hotel-blauer-bock-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 9 Minuten zu Fuß, Rezeption rund um die Uhr
-- [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß
-- [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
-
-## Handball-WM 2027 in Köln
-
-Am besten wohnen Sie auf der Domseite nahe dem Hauptbahnhof: Die S-Bahn fährt über den Rhein nach Köln Messe/Deutz, von dort sind es weniger als fünf Minuten zu Fuß zur LANXESS arena. In Köln laufen die Hauptrunde vom 20. bis 25. Januar 2027, die Viertelfinals am 26. und 27. Januar, die Halbfinals am Freitag, 29., und das Finale am Sonntag, 31. Januar.
-
-Kleine Hotels mit kurzem Weg zum Kölner Hauptbahnhof:
-
-- [Hotel Brandenburger Hof](https://boutiqo.co/de/hotels/hotel-brandenburger-hof-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 4 Minuten zu Fuß, Rezeption rund um die Uhr
-- [CityClass Hotel am Dom](https://boutiqo.co/de/hotels/cityclass-hotel-am-dom-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 6 Minuten zu Fuß, Rezeption rund um die Uhr
-- [Savoy Hotel](https://boutiqo.co/de/hotels/savoy-hotel-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 6 Minuten zu Fuß
-- [URBAN LOFT Cologne](https://boutiqo.co/de/hotels/urban-loft-cologne-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
-- [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 7 Minuten zu Fuß
 
 ## BAU 2027 München
 
@@ -42,6 +18,30 @@ Kleine Hotels mit kurzem Weg zum Sendlinger Tor, die am 23. Dezember 2026 bei Bo
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/bau-muenchen
 
+## Pitti Uomo, Januar 2027
+
+Wohnen Sie zwischen der Fortezza da Basso und dem Bahnhof Santa Maria Novella: Dann erreichen Sie Messe, Zug und Altstadt zu Fuß. Die Pitti Uomo läuft von Dienstag, 12., bis Freitag, 15. Januar 2027, von 9 bis 18 Uhr, und ist nur für Fachbesucher.
+
+Kleine Hotels mit kurzem Weg zur Fortezza da Basso, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [Hotel Embassy](https://boutiqo.co/de/hotels/hotel-embassy-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Glance In Florence](https://boutiqo.co/de/hotels/hotel-glance-in-florence-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 7 Minuten zu Fuß
+- [The Market Urban Hotel](https://boutiqo.co/de/hotels/the-market-urban-hotel-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 7 Minuten zu Fuß
+- [Palazzo Castri 1874 Spa & Garden](https://boutiqo.co/de/hotels/palazzo-castri-1874-spa-garden-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 7 Minuten zu Fuß
+- [Corte Guelfa](https://boutiqo.co/de/hotels/corte-guelfa-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 9 Minuten zu Fuß
+
+## Handball-WM 2027 in München
+
+Am besten wohnen Sie in der Altstadt an einer Haltestelle der U1, etwa Sendlinger Tor oder Hauptbahnhof: Die U1 fährt bis Gern, der Haltestelle, die der SAP Garden für große Abende nennt. In München spielen zwei Gruppen von Mittwoch, 13., bis Montag, 18. Januar 2027, Deutschland am 13., 15. und 17. Januar.
+
+Kleine Hotels mit kurzem Weg zum Sendlinger Tor:
+
+- [Hotel Kraft](https://boutiqo.co/de/hotels/hotel-kraft-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 8 Minuten zu Fuß
+- [Cocoon München Sendlinger Tor](https://boutiqo.co/de/hotels/cocoon-munchen-sendlinger-tor-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 8 Minuten zu Fuß
+- [Hotel Blauer Bock](https://boutiqo.co/de/hotels/hotel-blauer-bock-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 9 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß
+- [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+
 ## Grüne Woche Berlin 2027
 
 Wohnen Sie in Charlottenburg, rund um den Zoologischen Garten oder den Savignyplatz: Von beiden fährt die S-Bahn nach Messe Süd, der Station am Eingang Süd. Die Grüne Woche läuft von Freitag, 15., bis Sonntag, 24. Januar 2027.
@@ -55,6 +55,30 @@ Kleine Hotels mit kurzem Weg zum Bahnhof Zoologischer Garten:
 - [Hotel Chateau Berlin Kurfürstendamm](https://boutiqo.co/de/hotels/hotel-chateau-berlin-kurfurstendamm-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2): etwa 15 Minuten zu Fuß
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/gruene-woche-berlin
+
+## FITUR 2027
+
+Wohnen Sie rund um Nuevos Ministerios, in Chamberí oder im Norden von Salamanca: Die Metrolinie 8 fährt von Nuevos Ministerios bis Feria de Madrid, der Station am Südeingang der IFEMA. Die FITUR läuft vom 20. bis 24. Januar 2027.
+
+Kleine Hotels mit kurzem Weg zum Bahnhof Nuevos Ministerios, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [Suites Barrio de Salamanca](https://boutiqo.co/de/hotels/suites-barrio-de-salamanca-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): etwa 20 Minuten zu Fuß
+- [Relais & Châteaux Heritage Madrid](https://boutiqo.co/de/hotels/relais-chateaux-heritage-madrid-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): etwa 1,7 km
+- [Gran Versalles](https://boutiqo.co/de/hotels/gran-versalles-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): etwa 2,0 km, Rezeption rund um die Uhr
+- [Relais & Châteaux Hotel Orfila](https://boutiqo.co/de/hotels/relais-chateaux-hotel-orfila-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): etwa 2,1 km
+- [Casa Almagro by The Pavilions Hotels & Resorts](https://boutiqo.co/de/hotels/casa-almagro-by-the-pavilions-hotels-resorts-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): etwa 2,1 km
+
+## Handball-WM 2027 in Köln
+
+Am besten wohnen Sie auf der Domseite nahe dem Hauptbahnhof: Die S-Bahn fährt über den Rhein nach Köln Messe/Deutz, von dort sind es weniger als fünf Minuten zu Fuß zur LANXESS arena. In Köln laufen die Hauptrunde vom 20. bis 25. Januar 2027, die Viertelfinals am 26. und 27. Januar, die Halbfinals am Freitag, 29., und das Finale am Sonntag, 31. Januar.
+
+Kleine Hotels mit kurzem Weg zum Kölner Hauptbahnhof:
+
+- [Hotel Brandenburger Hof](https://boutiqo.co/de/hotels/hotel-brandenburger-hof-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 4 Minuten zu Fuß, Rezeption rund um die Uhr
+- [CityClass Hotel am Dom](https://boutiqo.co/de/hotels/cityclass-hotel-am-dom-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 6 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Savoy Hotel](https://boutiqo.co/de/hotels/savoy-hotel-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 6 Minuten zu Fuß
+- [URBAN LOFT Cologne](https://boutiqo.co/de/hotels/urban-loft-cologne-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 7 Minuten zu Fuß
 
 ## Mozartwoche 2027
 
@@ -110,6 +134,54 @@ Kleine Hotels mit kurzem Weg zum Hackeschen Markt:
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/berlin-fashion-week-januar
 
+## FOSDEM 2027
+
+Direkt am Campus gibt es wenige Hotels. Wählen Sie also zwischen Ixelles, das am nächsten liegt, und dem Zentrum an der Buslinie 71. Die FOSDEM ist am Samstag, 30., und Sonntag, 31. Januar 2027. Sie kostet nichts, und Sie müssen sich nicht anmelden.
+
+Kleine Hotels mit kurzem Weg zum Campus der ULB, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [Maison Flagey Brussels](https://boutiqo.co/de/hotels/maison-flagey-brussels-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): etwa 25 Minuten zu Fuß
+- [L-Avenue](https://boutiqo.co/de/hotels/l-avenue-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): etwa 25 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Odette en Ville](https://boutiqo.co/de/hotels/hotel-odette-en-ville-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): etwa 1,9 km
+- [Hotel Manos Premier](https://boutiqo.co/de/hotels/hotel-manos-premier-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): etwa 2,5 km
+- [Harmon House - Hotel & Spa](https://boutiqo.co/de/hotels/harmon-house-hotel-spa-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): etwa 2,6 km
+
+## ISM Köln 2027
+
+Wohnen Sie auf der Domseite nahe dem Hauptbahnhof: Die S-Bahnen S6, S11, S12 und S19 fahren über den Rhein nach Köln Messe/Deutz, dem Bahnhof neben den Hallen. Die ISM läuft von Sonntag, 31. Januar, bis Mittwoch, 3. Februar 2027.
+
+Kleine Hotels mit kurzem Weg zum Kölner Hauptbahnhof:
+
+- [Hotel Brandenburger Hof](https://boutiqo.co/de/hotels/hotel-brandenburger-hof-cologne?checkin=2027-01-30&checkout=2027-02-02&adults=1): etwa 4 Minuten zu Fuß, Rezeption rund um die Uhr
+- [CityClass Hotel am Dom](https://boutiqo.co/de/hotels/cityclass-hotel-am-dom-cologne?checkin=2027-01-30&checkout=2027-02-02&adults=1): etwa 6 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Savoy Hotel](https://boutiqo.co/de/hotels/savoy-hotel-cologne?checkin=2027-01-30&checkout=2027-02-02&adults=1): etwa 6 Minuten zu Fuß
+- [URBAN LOFT Cologne](https://boutiqo.co/de/hotels/urban-loft-cologne-cologne?checkin=2027-01-30&checkout=2027-02-02&adults=1): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne?checkin=2027-01-30&checkout=2027-02-02&adults=1): etwa 7 Minuten zu Fuß
+
+## ISE Barcelona 2027
+
+Wohnen Sie an der Plaça d'Espanya, in Sant Antoni oder im linken Eixample: Von der Plaça d'Espanya fahren FGC-Züge bis Europa | Fira, der Station an der Messe. Die Integrated Systems Europe läuft von Dienstag, 2., bis Freitag, 5. Februar 2027.
+
+Kleine Hotels mit kurzem Weg zur Plaça d'Espanya, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [Hotel Villa Emilia](https://boutiqo.co/de/hotels/hotel-villa-emilia-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Casa Elliot Hotel](https://boutiqo.co/de/hotels/casa-elliot-hotel-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): etwa 25 Minuten zu Fuß
+- [Ako Suite Hotel](https://boutiqo.co/de/hotels/ako-suite-hotel-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): etwa 25 Minuten zu Fuß
+- [U232 Hotel](https://boutiqo.co/de/hotels/u232-hotel-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): etwa 25 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Antiga Casa Buenavista](https://boutiqo.co/de/hotels/antiga-casa-buenavista-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): etwa 25 Minuten zu Fuß
+
+## FRUIT LOGISTICA 2027
+
+Wohnen Sie in Charlottenburg, rund um den Zoologischen Garten oder den Savignyplatz: Von beiden fährt die S-Bahn nach Messe Süd, nur ein kurzes Stück vom Eingang. Die FRUIT LOGISTICA läuft von Mittwoch, 3., bis Freitag, 5. Februar 2027.
+
+Kleine Hotels mit kurzem Weg zum Bahnhof Zoologischer Garten:
+
+- [Hotel Zoo Berlin](https://boutiqo.co/de/hotels/hotel-zoo-berlin-berlin?checkin=2027-02-02&checkout=2027-02-05&adults=1): etwa 8 Minuten zu Fuß
+- [Hotel Palace Berlin](https://boutiqo.co/de/hotels/hotel-palace-berlin-berlin?checkin=2027-02-02&checkout=2027-02-05&adults=1): etwa 8 Minuten zu Fuß
+- [HENRI Hotel Berlin](https://boutiqo.co/de/hotels/henri-hotel-berlin-berlin?checkin=2027-02-02&checkout=2027-02-05&adults=1): etwa 10 Minuten zu Fuß
+- [Hollywood Media Hotel am Kurfürstendamm](https://boutiqo.co/de/hotels/hollywood-media-hotel-am-kurfurstendamm-berlin?checkin=2027-02-02&checkout=2027-02-05&adults=1): etwa 15 Minuten zu Fuß
+- [Hotel Chateau Berlin Kurfürstendamm](https://boutiqo.co/de/hotels/hotel-chateau-berlin-kurfurstendamm-berlin?checkin=2027-02-02&checkout=2027-02-05&adults=1): etwa 15 Minuten zu Fuß
+
 ## Wiener Opernball 2027
 
 Wohnen Sie nur wenige Gehminuten von der Staatsoper: Sie gehen im Winter in Abendkleidung hin und kommen in den frühen Morgenstunden zurück. Der Ball ist am Donnerstag, 4. Februar 2027, und endet offiziell um 5 Uhr früh.
@@ -123,6 +195,18 @@ Kleine Hotels mit kurzem Weg zur Staatsoper:
 - [Aviano Boutique Hotel](https://boutiqo.co/de/hotels/aviano-boutique-hotel-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 4 Minuten zu Fuß
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/wiener-opernball
+
+## MIDO 2027
+
+Wohnen Sie nahe Cadorna oder in Brera: Die rote Metrolinie M1 fährt von Cadorna direkt bis Rho Fiera, der Station an den Hallen. Die Brillenmesse läuft von Samstag, 6., bis Montag, 8. Februar 2027.
+
+Kleine Hotels mit kurzem Weg zum Bahnhof Cadorna, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [Cadorna Luxury Hotel](https://boutiqo.co/de/hotels/cadorna-luxury-hotel-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): etwa 2 Minuten zu Fuß
+- [The Unique Hotel Brera](https://boutiqo.co/de/hotels/the-unique-hotel-brera-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): etwa 10 Minuten zu Fuß
+- [Antica Locanda Dei Mercanti](https://boutiqo.co/de/hotels/antica-locanda-dei-mercanti-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): etwa 10 Minuten zu Fuß
+- [Hotel Mentana, by R Collection Hotels](https://boutiqo.co/de/hotels/hotel-mentana-by-r-collection-hotels-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): etwa 15 Minuten zu Fuß
+- [Hotel Santa Marta Suites](https://boutiqo.co/de/hotels/hotel-santa-marta-suites-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): etwa 15 Minuten zu Fuß
 
 ## Berlinale 2027
 
@@ -152,6 +236,30 @@ Kleine Hotels mit kurzem Weg zum Sendlinger Tor:
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/inhorgenta-muenchen
 
+## ECR 2027 (Europäischer Radiologiekongress)
+
+Wohnen Sie in der Altstadt nahe dem Stephansplatz oder an einer anderen Station der roten U-Bahn-Linie U1: Sie fährt direkt bis Kaisermühlen VIC, der Station am Austria Center. Der Europäische Radiologiekongress läuft von Mittwoch, 3., bis Sonntag, 7. März 2027.
+
+Kleine Hotels mit kurzem Weg zum Stephansplatz, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [DO&CO Hotel Vienna](https://boutiqo.co/de/hotels/do-co-hotel-vienna-vienna?checkin=2027-03-02&checkout=2027-03-06&adults=1): etwa 2 Minuten zu Fuß
+- [Gästehaus Deutscher Orden Wien](https://boutiqo.co/de/hotels/gastehaus-deutscher-orden-wien-vienna?checkin=2027-03-02&checkout=2027-03-06&adults=1): etwa 2 Minuten zu Fuß
+- [Hotel König von Ungarn](https://boutiqo.co/de/hotels/hotel-konig-von-ungarn-vienna?checkin=2027-03-02&checkout=2027-03-06&adults=1): etwa 3 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Kaiserin Elisabeth](https://boutiqo.co/de/hotels/hotel-kaiserin-elisabeth-vienna?checkin=2027-03-02&checkout=2027-03-06&adults=1): etwa 3 Minuten zu Fuß, Rezeption rund um die Uhr
+- [The Leo Grand](https://boutiqo.co/de/hotels/the-leo-grand-vienna?checkin=2027-03-02&checkout=2027-03-06&adults=1): etwa 3 Minuten zu Fuß
+
+## KubeCon Europe 2027
+
+Wohnen Sie an der Plaça d'Espanya, in Sant Antoni oder im linken Eixample: Von der Plaça d'Espanya fahren FGC-Züge bis Europa | Fira, der Station an der Messe. Die KubeCon + CloudNativeCon Europe läuft von Montag, 15., bis Donnerstag, 18. März 2027.
+
+Kleine Hotels mit kurzem Weg zur Plaça d'Espanya, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [Hotel Villa Emilia](https://boutiqo.co/de/hotels/hotel-villa-emilia-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Abbot](https://boutiqo.co/de/hotels/hotel-abbot-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Concordia Barcelona](https://boutiqo.co/de/hotels/hotel-concordia-barcelona-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): etwa 15 Minuten zu Fuß
+- [Casa Elliot Hotel](https://boutiqo.co/de/hotels/casa-elliot-hotel-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): etwa 25 Minuten zu Fuß
+- [Hotel Brummell](https://boutiqo.co/de/hotels/hotel-brummell-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): etwa 25 Minuten zu Fuß
+
 ## IDS Köln 2027
 
 Wohnen Sie auf der Domseite in der Nähe des Hauptbahnhofs: Die S-Bahn-Linien S6, S11, S12 und S19 fahren über den Rhein nach Köln Messe/Deutz, zum Bahnhof neben den Hallen. Die Internationale Dental-Schau läuft von Dienstag, 16., bis Samstag, 20. März 2027.
@@ -165,6 +273,18 @@ Kleine Hotels mit kurzem Weg zum Kölner Hauptbahnhof:
 - [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 7 Minuten zu Fuß
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/ids-koeln
+
+## ITB Berlin 2027
+
+Wohnen Sie in Charlottenburg, rund um den Zoologischen Garten oder den Savignyplatz: Von beiden fährt die S-Bahn nach Messe Süd, nur ein kurzes Stück vom Eingang. Die ITB Berlin läuft von Dienstag, 16., bis Donnerstag, 18. März 2027.
+
+Kleine Hotels mit kurzem Weg zum Bahnhof Zoologischer Garten, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [Hotel Zoo Berlin](https://boutiqo.co/de/hotels/hotel-zoo-berlin-berlin?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 8 Minuten zu Fuß
+- [Hotel Palace Berlin](https://boutiqo.co/de/hotels/hotel-palace-berlin-berlin?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 8 Minuten zu Fuß
+- [HENRI Hotel Berlin](https://boutiqo.co/de/hotels/henri-hotel-berlin-berlin?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 10 Minuten zu Fuß
+- [Hollywood Media Hotel am Kurfürstendamm](https://boutiqo.co/de/hotels/hollywood-media-hotel-am-kurfurstendamm-berlin?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 15 Minuten zu Fuß
+- [Hotel Elba am Kurfürstendamm - Design Chambers](https://boutiqo.co/de/hotels/hotel-elba-am-kurfurstendamm-design-chambers-berlin?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 20 Minuten zu Fuß
 
 ## So ist die Liste entstanden
 
