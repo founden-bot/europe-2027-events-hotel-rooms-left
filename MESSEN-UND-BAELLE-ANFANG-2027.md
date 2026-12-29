@@ -2,6 +2,8 @@
 
 **Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 9 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
 
+Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
+
 ## BAU 2027 München
 
 Wohnen Sie in der Altstadt an einer Station der U2, etwa am Sendlinger Tor, am Königsplatz oder am Hauptbahnhof: Die U2 fährt ohne Umsteigen bis Messestadt, direkt an die Hallen. Die BAU läuft von Montag, 11., bis Freitag, 15. Januar 2027.
