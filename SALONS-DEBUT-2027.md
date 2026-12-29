@@ -1,6 +1,6 @@
 # Salons de janvier à mars 2027 : où dormir à Paris, Lyon, Bruxelles, Genève, Barcelone, Madrid, Milan, Florence et Nice ?
 
-**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 25 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
+**Pour presque tous les salons, mieux vaut dormir en ville près du métro ou du RER direct qu'à côté des halls. Voici 26 salons de janvier à mars 2027, la station près de laquelle dormir et de petits hôtels à proximité. Chaque lien ouvre l'hôtel aux nuits du salon.**
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
 
@@ -55,6 +55,18 @@ Les petits hôtels les plus proches de la station Sèvres-Babylone :
 - [Hôtel Madison](https://boutiqo.co/fr/hotels/hotel-madison-paris?checkin=2027-01-15&checkout=2027-01-18&adults=1): environ 10 minutes à pied, réception ouverte toute la nuit
 
 Tous les hôtels, avec distances et liens vers ces nuits : https://boutiqo.co/fr/evenements/whos-next-salon-lingerie-paris
+
+## Semaines de la mode masculine et de la haute couture, janvier 2027
+
+Logez autour des Tuileries, du Palais-Royal ou dans le Marais : les défilés ont lieu dans toute la ville, et la ligne 1 du métro relie ces quartiers aux Champs-Élysées. La mode masculine a lieu du mardi 19 au dimanche 24 janvier 2027, la haute couture du lundi 25 au jeudi 28 janvier.
+
+Les petits hôtels les plus proches des Tuileries :
+
+- [Hôtel Regina Louvre](https://boutiqo.co/fr/hotels/hotel-regina-louvre-paris?checkin=2027-01-18&checkout=2027-01-24&adults=2): environ 2 minutes à pied, réception ouverte toute la nuit
+- [Hôtel Le Pradey](https://boutiqo.co/fr/hotels/hotel-le-pradey-paris?checkin=2027-01-18&checkout=2027-01-24&adults=2): environ 2 minutes à pied, réception ouverte toute la nuit
+- [Hotel Louvre Montana](https://boutiqo.co/fr/hotels/hotel-louvre-montana-paris?checkin=2027-01-18&checkout=2027-01-24&adults=2): environ 2 minutes à pied, réception ouverte toute la nuit
+- [Hotel Lumen Paris Louvre](https://boutiqo.co/fr/hotels/hotel-lumen-paris-louvre-paris?checkin=2027-01-18&checkout=2027-01-24&adults=2): environ 4 minutes à pied, réception ouverte toute la nuit
+- [Hotel Duminy-Vendome](https://boutiqo.co/fr/hotels/hotel-duminy-vendome-paris?checkin=2027-01-18&checkout=2027-01-24&adults=2): environ 4 minutes à pied, réception ouverte toute la nuit
 
 ## FITUR 2027
 
