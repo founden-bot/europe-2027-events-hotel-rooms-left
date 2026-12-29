@@ -1,0 +1,135 @@
+# Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Salzburg, Wien und Köln?
+
+**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 9 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
+
+## BAU 2027 München
+
+Wohnen Sie in der Altstadt an einer Station der U2, etwa am Sendlinger Tor, am Königsplatz oder am Hauptbahnhof: Die U2 fährt ohne Umsteigen bis Messestadt, direkt an die Hallen. Die BAU läuft von Montag, 11., bis Freitag, 15. Januar 2027.
+
+Kleine Hotels mit kurzem Weg zum Sendlinger Tor, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [Cocoon München Sendlinger Tor](https://boutiqo.co/de/hotels/cocoon-munchen-sendlinger-tor-munich?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 8 Minuten zu Fuß
+- [Hotel Blauer Bock](https://boutiqo.co/de/hotels/hotel-blauer-bock-munich?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 9 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 10 Minuten zu Fuß
+- [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Schiller5 Hotel](https://boutiqo.co/de/hotels/schiller5-hotel-munich?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+
+Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/bau-muenchen
+
+## Grüne Woche Berlin 2027
+
+Wohnen Sie in Charlottenburg, rund um den Zoologischen Garten oder den Savignyplatz: Von beiden fährt die S-Bahn nach Messe Süd, der Station am Eingang Süd. Die Grüne Woche läuft von Freitag, 15., bis Sonntag, 24. Januar 2027.
+
+Kleine Hotels mit kurzem Weg zum Bahnhof Zoologischer Garten:
+
+- [Hotel Zoo Berlin](https://boutiqo.co/de/hotels/hotel-zoo-berlin-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2): etwa 8 Minuten zu Fuß
+- [Hotel Palace Berlin](https://boutiqo.co/de/hotels/hotel-palace-berlin-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2): etwa 8 Minuten zu Fuß
+- [HENRI Hotel Berlin](https://boutiqo.co/de/hotels/henri-hotel-berlin-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2): etwa 10 Minuten zu Fuß
+- [Hollywood Media Hotel am Kurfürstendamm](https://boutiqo.co/de/hotels/hollywood-media-hotel-am-kurfurstendamm-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2): etwa 15 Minuten zu Fuß
+- [Hotel Chateau Berlin Kurfürstendamm](https://boutiqo.co/de/hotels/hotel-chateau-berlin-kurfurstendamm-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2): etwa 15 Minuten zu Fuß
+
+Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/gruene-woche-berlin
+
+## Mozartwoche 2027
+
+Sie können auf beiden Seiten der Salzach wohnen: Das Mozarteum liegt am rechten Ufer, das Haus für Mozart und das Große Festspielhaus stehen links in der Altstadt, und dazwischen gehen Sie zu Fuß. Die Mozartwoche läuft von Donnerstag, 21., bis Sonntag, 31. Januar 2027.
+
+Kleine Hotels mit kurzem Weg zum Mozarteum:
+
+- [Hotel Bristol Salzburg](https://boutiqo.co/de/hotels/hotel-bristol-salzburg-salzburg?checkin=2027-01-21&checkout=2027-01-24&adults=2): etwa 2 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Sacher Salzburg](https://boutiqo.co/de/hotels/hotel-sacher-salzburg-salzburg?checkin=2027-01-21&checkout=2027-01-24&adults=2): etwa 3 Minuten zu Fuß, Rezeption rund um die Uhr
+- [IMLAUER Palais Mirabell](https://boutiqo.co/de/hotels/imlauer-palais-mirabell-salzburg?checkin=2027-01-21&checkout=2027-01-24&adults=2): etwa 4 Minuten zu Fuß
+- [Altstadt Hotel Stadtkrug](https://boutiqo.co/de/hotels/altstadt-hotel-stadtkrug-salzburg?checkin=2027-01-21&checkout=2027-01-24&adults=2): etwa 5 Minuten zu Fuß
+- [Hotel Stein - Adults Only](https://boutiqo.co/de/hotels/hotel-stein-adults-only-salzburg?checkin=2027-01-21&checkout=2027-01-24&adults=2): etwa 6 Minuten zu Fuß, Rezeption rund um die Uhr
+
+Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/mozartwoche-salzburg
+
+## Wiener Bälle im Januar 2027
+
+Wohnen Sie in der Nähe der Staatsoper: Musikverein und Hofburg sind von dort nur wenige Gehminuten entfernt, und Sie kommen nachts zu Fuß nach Hause. Der Ball der Wiener Philharmoniker ist am Donnerstag, 21. Januar 2027, der Kaffeesiederball am Freitag, 22., und der Wiener Ball der Wissenschaften am Samstag, 23. Januar.
+
+Kleine Hotels mit kurzem Weg zur Staatsoper:
+
+- [Hotel Sacher Wien](https://boutiqo.co/de/hotels/hotel-sacher-wien-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 1 Minuten zu Fuß, Rezeption rund um die Uhr
+- [O11 Boutique Hotel Vienna](https://boutiqo.co/de/hotels/o11-boutique-hotel-vienna-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 3 Minuten zu Fuß, Rezeption rund um die Uhr
+- [The Amauris Vienna - Relais & Châteaux](https://boutiqo.co/de/hotels/the-amauris-vienna-relais-chateaux-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 4 Minuten zu Fuß
+- [Schlosshotel Römischer Kaiser](https://boutiqo.co/de/hotels/schlosshotel-romischer-kaiser-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 4 Minuten zu Fuß
+- [Aviano Boutique Hotel](https://boutiqo.co/de/hotels/aviano-boutique-hotel-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 4 Minuten zu Fuß
+
+Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/wiener-baelle-januar
+
+## Berlin Fashion Week, Januar 2027
+
+Wohnen Sie in Mitte, rund um den Hackeschen Markt: Die Schauen sind über die ganze Stadt verteilt, und dort halten mehrere S-Bahn-Linien. Die Winterausgabe läuft von Freitag, 29. Januar, bis Montag, 1. Februar 2027.
+
+Kleine Hotels mit kurzem Weg zum Hackeschen Markt:
+
+- [Classik Hotel Alexander Plaza](https://boutiqo.co/de/hotels/classik-hotel-alexander-plaza-berlin?checkin=2027-01-28&checkout=2027-01-31&adults=2): etwa 3 Minuten zu Fuß
+- [Monbijou Hotel](https://boutiqo.co/de/hotels/monbijou-hotel-berlin?checkin=2027-01-28&checkout=2027-01-31&adults=2): etwa 3 Minuten zu Fuß
+- [Casa Camper Berlin](https://boutiqo.co/de/hotels/casa-camper-berlin-berlin?checkin=2027-01-28&checkout=2027-01-31&adults=2): etwa 6 Minuten zu Fuß
+- [Telegraphenamt](https://boutiqo.co/de/hotels/telegraphenamt-berlin?checkin=2027-01-28&checkout=2027-01-31&adults=2): etwa 9 Minuten zu Fuß
+- [martas Hotel Berlin-Mitte](https://boutiqo.co/de/hotels/martas-hotel-berlin-mitte-berlin?checkin=2027-01-28&checkout=2027-01-31&adults=2): etwa 15 Minuten zu Fuß
+
+Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/berlin-fashion-week-januar
+
+## Wiener Opernball 2027
+
+Wohnen Sie nur wenige Gehminuten von der Staatsoper: Sie gehen im Winter in Abendkleidung hin und kommen in den frühen Morgenstunden zurück. Der Ball ist am Donnerstag, 4. Februar 2027, und endet offiziell um 5 Uhr früh.
+
+Kleine Hotels mit kurzem Weg zur Staatsoper:
+
+- [Hotel Sacher Wien](https://boutiqo.co/de/hotels/hotel-sacher-wien-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 1 Minuten zu Fuß, Rezeption rund um die Uhr
+- [O11 Boutique Hotel Vienna](https://boutiqo.co/de/hotels/o11-boutique-hotel-vienna-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 3 Minuten zu Fuß, Rezeption rund um die Uhr
+- [The Amauris Vienna - Relais & Châteaux](https://boutiqo.co/de/hotels/the-amauris-vienna-relais-chateaux-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 4 Minuten zu Fuß
+- [Schlosshotel Römischer Kaiser](https://boutiqo.co/de/hotels/schlosshotel-romischer-kaiser-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 4 Minuten zu Fuß
+- [Aviano Boutique Hotel](https://boutiqo.co/de/hotels/aviano-boutique-hotel-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 4 Minuten zu Fuß
+
+Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/wiener-opernball
+
+## Berlinale 2027
+
+Am Potsdamer Platz oder in Mitte wohnen Sie nah am Kino mit dem roten Teppich, in Charlottenburg nah an den Kinos im Westen. Die 77. Berlinale läuft vom 10. bis 21. Februar 2027, die Preise werden am Freitag, 19. Februar, verliehen.
+
+Kleine Hotels mit kurzem Weg zum Potsdamer Platz, die am 23. Dezember 2026 bei Booking.com noch ein Zimmer für diese Nächte hatten:
+
+- [The Mandala Berlin, a Member of Design Hotels](https://boutiqo.co/de/hotels/the-mandala-berlin-a-member-of-design-hotels-berlin?checkin=2027-02-12&checkout=2027-02-15&adults=2): etwa 4 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Lulu Guldsmeden](https://boutiqo.co/de/hotels/lulu-guldsmeden-berlin?checkin=2027-02-12&checkout=2027-02-15&adults=2): etwa 9 Minuten zu Fuß
+- [Hotel Residenz Begaswinkel](https://boutiqo.co/de/hotels/hotel-residenz-begaswinkel-berlin?checkin=2027-02-12&checkout=2027-02-15&adults=2): etwa 15 Minuten zu Fuß
+- [The Mandala Suites](https://boutiqo.co/de/hotels/the-mandala-suites-berlin?checkin=2027-02-12&checkout=2027-02-15&adults=2): etwa 20 Minuten zu Fuß
+- [Wil7 Boutique Hotel](https://boutiqo.co/de/hotels/wil7-boutique-hotel-berlin?checkin=2027-02-12&checkout=2027-02-15&adults=2): etwa 20 Minuten zu Fuß
+
+Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/berlinale-berlin
+
+## INHORGENTA 2027
+
+Wohnen Sie in der Altstadt an einer Station der U2, etwa am Sendlinger Tor, am Königsplatz oder am Hauptbahnhof: Die U2 fährt ohne Umsteigen bis Messestadt, direkt an die Hallen. Die INHORGENTA, die Messe für Schmuck und Uhren, läuft von Freitag, 19., bis Montag, 22. Februar 2027.
+
+Kleine Hotels mit kurzem Weg zum Sendlinger Tor:
+
+- [Hotel Kraft](https://boutiqo.co/de/hotels/hotel-kraft-munich?checkin=2027-02-18&checkout=2027-02-21&adults=1): etwa 8 Minuten zu Fuß
+- [Cocoon München Sendlinger Tor](https://boutiqo.co/de/hotels/cocoon-munchen-sendlinger-tor-munich?checkin=2027-02-18&checkout=2027-02-21&adults=1): etwa 8 Minuten zu Fuß
+- [Hotel Blauer Bock](https://boutiqo.co/de/hotels/hotel-blauer-bock-munich?checkin=2027-02-18&checkout=2027-02-21&adults=1): etwa 9 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-02-18&checkout=2027-02-21&adults=1): etwa 10 Minuten zu Fuß
+- [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-02-18&checkout=2027-02-21&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
+
+Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/inhorgenta-muenchen
+
+## IDS Köln 2027
+
+Wohnen Sie auf der Domseite in der Nähe des Hauptbahnhofs: Die S-Bahn-Linien S6, S11, S12 und S19 fahren über den Rhein nach Köln Messe/Deutz, zum Bahnhof neben den Hallen. Die Internationale Dental-Schau läuft von Dienstag, 16., bis Samstag, 20. März 2027.
+
+Kleine Hotels mit kurzem Weg zum Kölner Hauptbahnhof:
+
+- [Hotel Brandenburger Hof](https://boutiqo.co/de/hotels/hotel-brandenburger-hof-cologne?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 4 Minuten zu Fuß, Rezeption rund um die Uhr
+- [CityClass Hotel am Dom](https://boutiqo.co/de/hotels/cityclass-hotel-am-dom-cologne?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 6 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Savoy Hotel](https://boutiqo.co/de/hotels/savoy-hotel-cologne?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 6 Minuten zu Fuß
+- [URBAN LOFT Cologne](https://boutiqo.co/de/hotels/urban-loft-cologne-cologne?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 7 Minuten zu Fuß
+
+Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/ids-koeln
+
+## So ist die Liste entstanden
+
+Die Hotels sind die unserer Liste mit einer Gästebewertung ab 8 von mindestens 25 Gästen. Die Minuten sind unsere Schätzung nach der Karte: Luftlinie mal 1,3 bei 4,8 km/h. Termine und Zeiten stammen von den Veranstaltern und Tourismusbüros. Ob nachts jemand da ist, steht auf der Website des Hotels. Freie Zimmer haben wir nur dort nachgesehen, wo ein Datum dabeisteht, und sie ändern sich jeden Tag.
+
+Frei nutzbar mit Boutiqo (https://boutiqo.co) als Quelle ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)).
