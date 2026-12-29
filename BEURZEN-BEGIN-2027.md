@@ -8,7 +8,7 @@ Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hot
 
 Verblijf bij een halte van metrolijn 52, zoals De Pijp, Vijzelgracht of Rokin: die rijdt rechtstreeks naar Europaplein, de halte voor de RAI. Horecava duurt van maandag 11 tot en met donderdag 14 januari 2027.
 
-Kleine hotels dicht bij metrostation De Pijp:
+De kleine hotels het dichtst bij metrostation De Pijp:
 
 - [Old / New Pijp](https://boutiqo.co/nl/hotels/old-new-pijp-amsterdam?checkin=2027-01-10&checkout=2027-01-13&adults=1): ongeveer 6 minuten lopen
 - [Hotel Asterisk](https://boutiqo.co/nl/hotels/hotel-asterisk-amsterdam?checkin=2027-01-10&checkout=2027-01-13&adults=1): ongeveer 10 minuten lopen
@@ -20,7 +20,7 @@ Kleine hotels dicht bij metrostation De Pijp:
 
 Bij de campus staan weinig hotels. Kies dus tussen Elsene, dat het dichtst bij ligt, en het centrum bij bus 71. FOSDEM is op zaterdag 30 en zondag 31 januari 2027. De toegang is gratis en u hoeft zich niet aan te melden.
 
-Kleine hotels dicht bij de campus van de ULB die op 23 december 2026 bij Booking.com nog een kamer hadden voor deze nachten:
+De kleine hotels het dichtst bij de campus van de ULB die op 23 december 2026 bij Booking.com nog een kamer hadden voor deze nachten:
 
 - [Maison Flagey Brussels](https://boutiqo.co/nl/hotels/maison-flagey-brussels-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): ongeveer 25 minuten lopen
 - [L-Avenue](https://boutiqo.co/nl/hotels/l-avenue-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): ongeveer 25 minuten lopen, receptie dag en nacht open
@@ -32,7 +32,7 @@ Kleine hotels dicht bij de campus van de ULB die op 23 december 2026 bij Booking
 
 Verblijf rond Plaça d'Espanya, in Sant Antoni of in het linkerdeel van de Eixample: vanaf Plaça d'Espanya rijden FGC-treinen naar Europa | Fira, de halte bij de beurs. Integrated Systems Europe duurt van dinsdag 2 tot en met vrijdag 5 februari 2027.
 
-Kleine hotels dicht bij Plaça d'Espanya die op 23 december 2026 bij Booking.com nog een kamer hadden voor deze nachten:
+De kleine hotels het dichtst bij Plaça d'Espanya die op 23 december 2026 bij Booking.com nog een kamer hadden voor deze nachten:
 
 - [Hotel Villa Emilia](https://boutiqo.co/nl/hotels/hotel-villa-emilia-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): ongeveer 10 minuten lopen, receptie dag en nacht open
 - [Casa Elliot Hotel](https://boutiqo.co/nl/hotels/casa-elliot-hotel-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): ongeveer 25 minuten lopen
@@ -44,7 +44,7 @@ Kleine hotels dicht bij Plaça d'Espanya die op 23 december 2026 bij Booking.com
 
 Verblijf rond Plaça d'Espanya, in Sant Antoni of in het linkerdeel van de Eixample: vanaf Plaça d'Espanya rijden treinen naar Europa | Fira, de halte bij de beurs. MWC duurt van maandag 1 tot en met donderdag 4 maart 2027.
 
-Kleine hotels dicht bij Plaça d'Espanya die op 23 december 2026 bij Booking.com nog een kamer hadden voor deze nachten:
+De kleine hotels het dichtst bij Plaça d'Espanya die op 23 december 2026 bij Booking.com nog een kamer hadden voor deze nachten:
 
 - [Hotel Concordia Barcelona](https://boutiqo.co/nl/hotels/hotel-concordia-barcelona-barcelona?checkin=2027-02-28&checkout=2027-03-04&adults=2): ongeveer 15 minuten lopen
 - [Casa Elliot Hotel](https://boutiqo.co/nl/hotels/casa-elliot-hotel-barcelona?checkin=2027-02-28&checkout=2027-03-04&adults=2): ongeveer 25 minuten lopen
@@ -58,7 +58,7 @@ Alle hotels, met afstanden en links naar deze nachten: https://boutiqo.co/nl/eve
 
 Verblijf rond Plaça d'Espanya, in Sant Antoni of in het linkerdeel van de Eixample: vanaf Plaça d'Espanya rijden FGC-treinen naar Europa | Fira, de halte bij de beurs. KubeCon + CloudNativeCon Europe duurt van maandag 15 tot en met donderdag 18 maart 2027.
 
-Kleine hotels dicht bij Plaça d'Espanya die op 23 december 2026 bij Booking.com nog een kamer hadden voor deze nachten:
+De kleine hotels het dichtst bij Plaça d'Espanya die op 23 december 2026 bij Booking.com nog een kamer hadden voor deze nachten:
 
 - [Hotel Villa Emilia](https://boutiqo.co/nl/hotels/hotel-villa-emilia-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): ongeveer 10 minuten lopen, receptie dag en nacht open
 - [Hotel Abbot](https://boutiqo.co/nl/hotels/hotel-abbot-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): ongeveer 10 minuten lopen, receptie dag en nacht open
