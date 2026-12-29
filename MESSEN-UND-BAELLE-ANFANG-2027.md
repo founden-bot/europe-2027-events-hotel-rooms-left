@@ -1,6 +1,6 @@
 # Handball-WM, Messen, Bälle und Festspiele Anfang 2027: Wo übernachten in München, Berlin, Köln, Wien, Salzburg, Brüssel, Barcelona, Madrid, Mailand, Verona und Florenz?
 
-**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 31 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
+**Für fast jede Messe wohnen Sie besser in der Stadt an der direkten Bahn als neben den Hallen. Hier stehen 32 Termine von Januar bis März 2027, die Haltestelle, an der Sie am besten wohnen, und kleine Hotels in der Nähe. Jeder Link öffnet das Hotel mit den Nächten des Termins.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
 
@@ -181,6 +181,18 @@ Kleine Hotels mit dem kürzesten Weg zum Hackeschen Markt:
 - [martas Hotel Berlin-Mitte](https://boutiqo.co/de/hotels/martas-hotel-berlin-mitte-berlin?checkin=2027-01-28&checkout=2027-01-31&adults=2): etwa 15 Minuten zu Fuß
 
 Alle Hotels mit Entfernung und Links zu den Nächten: https://boutiqo.co/de/veranstaltungen/berlin-fashion-week-januar
+
+## Copenhagen Light Festival 2027
+
+Wohnen Sie am Kongens Nytorv, mitten in der Altstadt und nah am Hafen: Sie gehen aus der Tür und stehen in den Lichtern, und alle vier Metrolinien halten dort. Das Copenhagen Light Festival läuft von Freitag, 29. Januar, bis Sonntag, 21. Februar 2027, mit rund 50 Lichtkunstwerken in der ganzen Stadt.
+
+Kleine Hotels mit dem kürzesten Weg zum Kongens Nytorv:
+
+- [Boutique Hotel Herman K](https://boutiqo.co/de/hotels/boutique-hotel-herman-k-copenhagen?checkin=2027-01-29&checkout=2027-01-31&adults=2): etwa 3 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Sanders](https://boutiqo.co/de/hotels/hotel-sanders-copenhagen?checkin=2027-01-29&checkout=2027-01-31&adults=2): etwa 3 Minuten zu Fuß
+- [Hotel Skt. Annæ](https://boutiqo.co/de/hotels/hotel-skt-ann-copenhagen?checkin=2027-01-29&checkout=2027-01-31&adults=2): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
+- [Hotel Petra](https://boutiqo.co/de/hotels/hotel-petra-copenhagen?checkin=2027-01-29&checkout=2027-01-31&adults=2): etwa 9 Minuten zu Fuß
+- [Admiral Hotel Copenhagen](https://boutiqo.co/de/hotels/admiral-hotel-copenhagen-copenhagen?checkin=2027-01-29&checkout=2027-01-31&adults=2): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 
 ## FOSDEM 2027
 
