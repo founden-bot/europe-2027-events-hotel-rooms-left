@@ -16,7 +16,7 @@ Kleine Hotels mit dem kürzesten Weg zum Sendlinger Tor, die am 23. Dezember 202
 - [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 - [Schiller5 Hotel](https://boutiqo.co/de/hotels/schiller5-hotel-munich?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/bau-muenchen
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/bau-muenchen?checkin=2027-01-11&checkout=2027-01-14&adults=1#prices
 
 ## Pitti Uomo, Januar 2027
 
@@ -30,7 +30,7 @@ Kleine Hotels mit dem kürzesten Weg zur Fortezza da Basso, die am 23. Dezember 
 - [Palazzo Castri 1874 Spa & Garden](https://boutiqo.co/de/hotels/palazzo-castri-1874-spa-garden-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 7 Minuten zu Fuß
 - [Corte Guelfa](https://boutiqo.co/de/hotels/corte-guelfa-florence?checkin=2027-01-11&checkout=2027-01-14&adults=1): etwa 9 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/pitti-uomo-florenz
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/pitti-uomo-florenz?checkin=2027-01-11&checkout=2027-01-14&adults=1#prices
 
 ## Handball-WM 2027 in München
 
@@ -44,7 +44,7 @@ Kleine Hotels mit dem kürzesten Weg zum Sendlinger Tor:
 - [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß
 - [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/handball-wm-muenchen
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/handball-wm-muenchen?checkin=2027-01-15&checkout=2027-01-18&adults=2#prices
 
 ## Mailänder Männermodewoche Januar 2027
 
@@ -58,7 +58,7 @@ Kleine Hotels mit dem kürzesten Weg zur Via Monte Napoleone:
 - [The Corner Duomo Hotel](https://boutiqo.co/de/hotels/the-corner-duomo-hotel-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): etwa 5 Minuten zu Fuß
 - [AH - Duomo Essence](https://boutiqo.co/de/hotels/ah-duomo-essence-milan?checkin=2027-01-14&checkout=2027-01-17&adults=2): etwa 6 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/maennermodewoche-mailand
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/maennermodewoche-mailand?checkin=2027-01-14&checkout=2027-01-17&adults=2#prices
 
 ## Grüne Woche Berlin 2027
 
@@ -72,7 +72,7 @@ Kleine Hotels mit dem kürzesten Weg zum Bahnhof Zoologischer Garten:
 - [Hollywood Media Hotel am Kurfürstendamm](https://boutiqo.co/de/hotels/hollywood-media-hotel-am-kurfurstendamm-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2): etwa 15 Minuten zu Fuß
 - [Hotel Chateau Berlin Kurfürstendamm](https://boutiqo.co/de/hotels/hotel-chateau-berlin-kurfurstendamm-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2): etwa 15 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/gruene-woche-berlin
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/gruene-woche-berlin?checkin=2027-01-15&checkout=2027-01-17&adults=2#prices
 
 ## ICE Barcelona 2027
 
@@ -86,7 +86,7 @@ Kleine Hotels mit dem kürzesten Weg zur Plaça d'Espanya:
 - [Acevi Villarroel](https://boutiqo.co/de/hotels/acevi-villarroel-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): etwa 20 Minuten zu Fuß
 - [Casa Elliot Hotel](https://boutiqo.co/de/hotels/casa-elliot-hotel-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1): etwa 25 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ice-barcelona
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ice-barcelona?checkin=2027-01-17&checkout=2027-01-20&adults=1#prices
 
 ## FITUR 2027
 
@@ -100,7 +100,7 @@ Kleine Hotels mit dem kürzesten Weg zum Bahnhof Nuevos Ministerios, die am 23. 
 - [Relais & Châteaux Hotel Orfila](https://boutiqo.co/de/hotels/relais-chateaux-hotel-orfila-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): etwa 2,1 km
 - [Casa Almagro by The Pavilions Hotels & Resorts](https://boutiqo.co/de/hotels/casa-almagro-by-the-pavilions-hotels-resorts-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1): etwa 2,1 km
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/fitur-madrid
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/fitur-madrid?checkin=2027-01-19&checkout=2027-01-22&adults=1#prices
 
 ## Handball-WM 2027 in Köln
 
@@ -114,7 +114,7 @@ Kleine Hotels mit dem kürzesten Weg zum Kölner Hauptbahnhof:
 - [URBAN LOFT Cologne](https://boutiqo.co/de/hotels/urban-loft-cologne-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
 - [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne?checkin=2027-01-29&checkout=2027-02-01&adults=2): etwa 7 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/handball-wm-koeln
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/handball-wm-koeln?checkin=2027-01-29&checkout=2027-02-01&adults=2#prices
 
 ## Mozartwoche 2027
 
@@ -128,7 +128,7 @@ Kleine Hotels mit dem kürzesten Weg zum Mozarteum:
 - [Altstadt Hotel Stadtkrug](https://boutiqo.co/de/hotels/altstadt-hotel-stadtkrug-salzburg?checkin=2027-01-21&checkout=2027-01-24&adults=2): etwa 5 Minuten zu Fuß
 - [Hotel Stein - Adults Only](https://boutiqo.co/de/hotels/hotel-stein-adults-only-salzburg?checkin=2027-01-21&checkout=2027-01-24&adults=2): etwa 6 Minuten zu Fuß, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/mozartwoche-salzburg
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/mozartwoche-salzburg?checkin=2027-01-21&checkout=2027-01-24&adults=2#prices
 
 ## Wiener Bälle im Januar 2027
 
@@ -142,7 +142,7 @@ Kleine Hotels mit dem kürzesten Weg zur Staatsoper:
 - [Schlosshotel Römischer Kaiser](https://boutiqo.co/de/hotels/schlosshotel-romischer-kaiser-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 4 Minuten zu Fuß
 - [Aviano Boutique Hotel](https://boutiqo.co/de/hotels/aviano-boutique-hotel-vienna?checkin=2027-01-21&checkout=2027-01-23&adults=2): etwa 4 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/wiener-baelle-januar
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/wiener-baelle-januar?checkin=2027-01-21&checkout=2027-01-23&adults=2#prices
 
 ## CTM und transmediale 2027
 
@@ -156,7 +156,7 @@ Kleine Hotels mit dem kürzesten Weg zum Alexanderplatz:
 - [Myer's Hotel Berlin](https://boutiqo.co/de/hotels/myer-s-hotel-berlin-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 20 Minuten zu Fuß
 - [Hotel Alex Berlin](https://boutiqo.co/de/hotels/hotel-alex-berlin-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2): etwa 20 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ctm-transmediale-berlin
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ctm-transmediale-berlin?checkin=2027-01-28&checkout=2027-02-01&adults=2#prices
 
 ## Motor Bike Expo 2027
 
@@ -170,7 +170,7 @@ Kleine Hotels mit dem kürzesten Weg zum Bahnhof Porta Nuova:
 - [Boutique Hotel Trieste - Adults Only](https://boutiqo.co/de/hotels/boutique-hotel-trieste-adults-only-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): etwa 15 Minuten zu Fuß
 - [Casa Turandot Verona](https://boutiqo.co/de/hotels/casa-turandot-verona-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2): etwa 20 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/motor-bike-expo-verona
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/motor-bike-expo-verona?checkin=2027-01-22&checkout=2027-01-24&adults=2#prices
 
 ## opti 2027
 
@@ -184,7 +184,7 @@ Kleine Hotels mit dem kürzesten Weg zum Sendlinger Tor:
 - [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-01-28&checkout=2027-01-31&adults=1): etwa 10 Minuten zu Fuß
 - [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-01-28&checkout=2027-01-31&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/opti-muenchen
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/opti-muenchen?checkin=2027-01-28&checkout=2027-01-31&adults=1#prices
 
 ## Berlin Fashion Week, Januar 2027
 
@@ -198,7 +198,7 @@ Kleine Hotels mit dem kürzesten Weg zum Hackeschen Markt:
 - [Telegraphenamt](https://boutiqo.co/de/hotels/telegraphenamt-berlin?checkin=2027-01-28&checkout=2027-01-31&adults=2): etwa 9 Minuten zu Fuß
 - [martas Hotel Berlin-Mitte](https://boutiqo.co/de/hotels/martas-hotel-berlin-mitte-berlin?checkin=2027-01-28&checkout=2027-01-31&adults=2): etwa 15 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/berlin-fashion-week-januar
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/berlin-fashion-week-januar?checkin=2027-01-28&checkout=2027-01-31&adults=2#prices
 
 ## Copenhagen Light Festival 2027
 
@@ -212,7 +212,7 @@ Kleine Hotels mit dem kürzesten Weg zum Kongens Nytorv:
 - [Hotel Petra](https://boutiqo.co/de/hotels/hotel-petra-copenhagen?checkin=2027-01-29&checkout=2027-01-31&adults=2): etwa 9 Minuten zu Fuß
 - [Admiral Hotel Copenhagen](https://boutiqo.co/de/hotels/admiral-hotel-copenhagen-copenhagen?checkin=2027-01-29&checkout=2027-01-31&adults=2): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/copenhagen-light-festival
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/copenhagen-light-festival?checkin=2027-01-29&checkout=2027-01-31&adults=2#prices
 
 ## FOSDEM 2027
 
@@ -226,7 +226,7 @@ Kleine Hotels mit dem kürzesten Weg zum Campus der ULB, die am 23. Dezember 202
 - [Hotel Manos Premier](https://boutiqo.co/de/hotels/hotel-manos-premier-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): etwa 2,5 km
 - [Harmon House - Hotel & Spa](https://boutiqo.co/de/hotels/harmon-house-hotel-spa-brussels?checkin=2027-01-29&checkout=2027-02-01&adults=1): etwa 2,6 km
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/fosdem-bruessel
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/fosdem-bruessel?checkin=2027-01-29&checkout=2027-02-01&adults=1#prices
 
 ## ISM Köln 2027
 
@@ -240,7 +240,7 @@ Kleine Hotels mit dem kürzesten Weg zum Kölner Hauptbahnhof:
 - [URBAN LOFT Cologne](https://boutiqo.co/de/hotels/urban-loft-cologne-cologne?checkin=2027-01-30&checkout=2027-02-02&adults=1): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
 - [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne?checkin=2027-01-30&checkout=2027-02-02&adults=1): etwa 7 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ism-koeln
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ism-koeln?checkin=2027-01-30&checkout=2027-02-02&adults=1#prices
 
 ## ISE Barcelona 2027
 
@@ -254,7 +254,7 @@ Kleine Hotels mit dem kürzesten Weg zur Plaça d'Espanya, die am 23. Dezember 2
 - [U232 Hotel](https://boutiqo.co/de/hotels/u232-hotel-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): etwa 25 Minuten zu Fuß, Rezeption rund um die Uhr
 - [Antiga Casa Buenavista](https://boutiqo.co/de/hotels/antiga-casa-buenavista-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1): etwa 25 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ise-barcelona
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ise-barcelona?checkin=2027-02-01&checkout=2027-02-04&adults=1#prices
 
 ## Copenhagen Fashion Week, Februar 2027
 
@@ -268,7 +268,7 @@ Kleine Hotels mit dem kürzesten Weg zum Kongens Nytorv, die am 23. Dezember 202
 - [Hotel Petra](https://boutiqo.co/de/hotels/hotel-petra-copenhagen?checkin=2027-02-01&checkout=2027-02-04&adults=2): etwa 9 Minuten zu Fuß
 - [Admiral Hotel Copenhagen](https://boutiqo.co/de/hotels/admiral-hotel-copenhagen-copenhagen?checkin=2027-02-01&checkout=2027-02-04&adults=2): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/copenhagen-fashion-week
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/copenhagen-fashion-week?checkin=2027-02-01&checkout=2027-02-04&adults=2#prices
 
 ## FRUIT LOGISTICA 2027
 
@@ -282,7 +282,7 @@ Kleine Hotels mit dem kürzesten Weg zum Bahnhof Zoologischer Garten:
 - [Hollywood Media Hotel am Kurfürstendamm](https://boutiqo.co/de/hotels/hollywood-media-hotel-am-kurfurstendamm-berlin?checkin=2027-02-02&checkout=2027-02-05&adults=1): etwa 15 Minuten zu Fuß
 - [Hotel Chateau Berlin Kurfürstendamm](https://boutiqo.co/de/hotels/hotel-chateau-berlin-kurfurstendamm-berlin?checkin=2027-02-02&checkout=2027-02-05&adults=1): etwa 15 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/fruit-logistica-berlin
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/fruit-logistica-berlin?checkin=2027-02-02&checkout=2027-02-05&adults=1#prices
 
 ## Wiener Opernball 2027
 
@@ -296,7 +296,7 @@ Kleine Hotels mit dem kürzesten Weg zur Staatsoper:
 - [Schlosshotel Römischer Kaiser](https://boutiqo.co/de/hotels/schlosshotel-romischer-kaiser-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 4 Minuten zu Fuß
 - [Aviano Boutique Hotel](https://boutiqo.co/de/hotels/aviano-boutique-hotel-vienna?checkin=2027-02-04&checkout=2027-02-06&adults=2): etwa 4 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/wiener-opernball
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/wiener-opernball?checkin=2027-02-04&checkout=2027-02-06&adults=2#prices
 
 ## MIDO 2027
 
@@ -310,7 +310,7 @@ Kleine Hotels mit dem kürzesten Weg zum Bahnhof Cadorna, die am 23. Dezember 20
 - [Hotel Mentana, by R Collection Hotels](https://boutiqo.co/de/hotels/hotel-mentana-by-r-collection-hotels-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): etwa 15 Minuten zu Fuß
 - [Hotel Santa Marta Suites](https://boutiqo.co/de/hotels/hotel-santa-marta-suites-milan?checkin=2027-02-05&checkout=2027-02-08&adults=1): etwa 15 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/mido-mailand
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/mido-mailand?checkin=2027-02-05&checkout=2027-02-08&adults=1#prices
 
 ## Stockholm Furniture Fair 2027
 
@@ -324,7 +324,7 @@ Kleine Hotels mit dem kürzesten Weg zum Stockholmer Hauptbahnhof, die am 23. De
 - [Hotel With Urban Deli](https://boutiqo.co/de/hotels/hotel-with-urban-deli-stockholm?checkin=2027-02-08&checkout=2027-02-12&adults=2): etwa 15 Minuten zu Fuß
 - [Lady Hamilton Hotel](https://boutiqo.co/de/hotels/lady-hamilton-hotel-stockholm?checkin=2027-02-08&checkout=2027-02-12&adults=2): etwa 15 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/stockholm-furniture-fair
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/stockholm-furniture-fair?checkin=2027-02-08&checkout=2027-02-12&adults=2#prices
 
 ## Berlinale 2027
 
@@ -338,7 +338,7 @@ Kleine Hotels mit dem kürzesten Weg zum Potsdamer Platz, die am 23. Dezember 20
 - [The Mandala Suites](https://boutiqo.co/de/hotels/the-mandala-suites-berlin?checkin=2027-02-12&checkout=2027-02-15&adults=2): etwa 20 Minuten zu Fuß
 - [Wil7 Boutique Hotel](https://boutiqo.co/de/hotels/wil7-boutique-hotel-berlin?checkin=2027-02-12&checkout=2027-02-15&adults=2): etwa 20 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/berlinale-berlin
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/berlinale-berlin?checkin=2027-02-12&checkout=2027-02-15&adults=2#prices
 
 ## INHORGENTA 2027
 
@@ -352,7 +352,7 @@ Kleine Hotels mit dem kürzesten Weg zum Sendlinger Tor:
 - [Alpen Hotel München](https://boutiqo.co/de/hotels/alpen-hotel-munchen-munich?checkin=2027-02-18&checkout=2027-02-21&adults=1): etwa 10 Minuten zu Fuß
 - [Boutique Hotel Germania](https://boutiqo.co/de/hotels/boutique-hotel-germania-munich?checkin=2027-02-18&checkout=2027-02-21&adults=1): etwa 10 Minuten zu Fuß, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/inhorgenta-muenchen
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/inhorgenta-muenchen?checkin=2027-02-18&checkout=2027-02-21&adults=1#prices
 
 ## Mailänder Modewoche 2027
 
@@ -366,7 +366,7 @@ Kleine Hotels mit dem kürzesten Weg zur Via Monte Napoleone, die am 23. Dezembe
 - [Milhouse Suites Duomo](https://boutiqo.co/de/hotels/milhouse-suites-duomo-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2): etwa 7 Minuten zu Fuß
 - [The Street Milano Duomo, a Design Boutique Hotel](https://boutiqo.co/de/hotels/the-street-milano-duomo-a-design-boutique-hotel-milan?checkin=2027-02-23&checkout=2027-02-27&adults=2): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/mailaender-modewoche
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/mailaender-modewoche?checkin=2027-02-23&checkout=2027-02-27&adults=2#prices
 
 ## Pariser Modewoche, März 2027
 
@@ -380,7 +380,7 @@ Kleine Hotels mit dem kürzesten Weg zu den Tuilerien, die am 23. Dezember 2026 
 - [Hotel Lumen Paris Louvre](https://boutiqo.co/de/hotels/hotel-lumen-paris-louvre-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2): etwa 4 Minuten zu Fuß, Rezeption rund um die Uhr
 - [Hotel Duminy-Vendome](https://boutiqo.co/de/hotels/hotel-duminy-vendome-paris?checkin=2027-03-01&checkout=2027-03-05&adults=2): etwa 4 Minuten zu Fuß, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/pariser-modewoche
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/pariser-modewoche?checkin=2027-03-01&checkout=2027-03-05&adults=2#prices
 
 ## ECR 2027 (Europäischer Radiologiekongress)
 
@@ -394,7 +394,7 @@ Kleine Hotels mit dem kürzesten Weg zum Stephansplatz, die am 23. Dezember 2026
 - [Hotel Kaiserin Elisabeth](https://boutiqo.co/de/hotels/hotel-kaiserin-elisabeth-vienna?checkin=2027-03-02&checkout=2027-03-06&adults=1): etwa 3 Minuten zu Fuß, Rezeption rund um die Uhr
 - [The Leo Grand](https://boutiqo.co/de/hotels/the-leo-grand-vienna?checkin=2027-03-02&checkout=2027-03-06&adults=1): etwa 3 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ecr-radiologiekongress-wien
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ecr-radiologiekongress-wien?checkin=2027-03-02&checkout=2027-03-06&adults=1#prices
 
 ## KubeCon Europe 2027
 
@@ -408,7 +408,7 @@ Kleine Hotels mit dem kürzesten Weg zur Plaça d'Espanya, die am 23. Dezember 2
 - [Casa Elliot Hotel](https://boutiqo.co/de/hotels/casa-elliot-hotel-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): etwa 25 Minuten zu Fuß
 - [Hotel Brummell](https://boutiqo.co/de/hotels/hotel-brummell-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1): etwa 25 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/kubecon-europe-barcelona
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/kubecon-europe-barcelona?checkin=2027-03-14&checkout=2027-03-18&adults=1#prices
 
 ## IDS Köln 2027
 
@@ -422,7 +422,7 @@ Kleine Hotels mit dem kürzesten Weg zum Kölner Hauptbahnhof:
 - [URBAN LOFT Cologne](https://boutiqo.co/de/hotels/urban-loft-cologne-cologne?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 7 Minuten zu Fuß, Rezeption rund um die Uhr
 - [Prevôt Restaurant & Hotel](https://boutiqo.co/de/hotels/prevot-restaurant-hotel-cologne?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 7 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ids-koeln
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/ids-koeln?checkin=2027-03-15&checkout=2027-03-18&adults=1#prices
 
 ## ITB Berlin 2027
 
@@ -436,7 +436,7 @@ Kleine Hotels mit dem kürzesten Weg zum Bahnhof Zoologischer Garten, die am 23.
 - [Hollywood Media Hotel am Kurfürstendamm](https://boutiqo.co/de/hotels/hollywood-media-hotel-am-kurfurstendamm-berlin?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 15 Minuten zu Fuß
 - [Hotel Elba am Kurfürstendamm - Design Chambers](https://boutiqo.co/de/hotels/hotel-elba-am-kurfurstendamm-design-chambers-berlin?checkin=2027-03-15&checkout=2027-03-18&adults=1): etwa 20 Minuten zu Fuß
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/itb-berlin
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/itb-berlin?checkin=2027-03-15&checkout=2027-03-18&adults=1#prices
 
 ## Cosmoprof Bologna 2027
 
@@ -448,7 +448,7 @@ Kleine Hotels mit dem kürzesten Weg zum Bahnhof Bologna Centrale, die am 23. De
 - [Grand Hotel Majestic gia' Baglioni](https://boutiqo.co/de/hotels/grand-hotel-majestic-gia-baglioni-bologna?checkin=2027-03-17&checkout=2027-03-20&adults=1): etwa 20 Minuten zu Fuß
 - [Suite Hotel Elite](https://boutiqo.co/de/hotels/suite-hotel-elite-bologna?checkin=2027-03-17&checkout=2027-03-20&adults=1): etwa 1,9 km, Rezeption rund um die Uhr
 
-Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/cosmoprof-bologna
+Alle Hotels mit Entfernung, freien Zimmern und Preisen von heute: https://boutiqo.co/de/veranstaltungen/cosmoprof-bologna?checkin=2027-03-17&checkout=2027-03-20&adults=1#prices
 
 ## So ist die Liste entstanden
 
