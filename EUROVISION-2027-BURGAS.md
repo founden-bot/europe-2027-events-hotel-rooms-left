@@ -28,6 +28,15 @@ The hotels that had a room, by name, with links to their dates: **https://boutiq
 | Primorsko | 52 km | 23 | 57 |
 | Varna | 128 km | 47 | 693 |
 
+## What hotels say on their own websites
+
+We opened the websites of 149 places to stay around Burgas and found 4 that write about Eurovision. This is what each said on 30 December 2026.
+
+- **Villa Diana** (Sozopol): Early prices for a limited number of rooms: €80 a night for a double, €120 for a room for three and €160 for an apartment for four. At least four nights. The public bus takes 40 minutes to Burgas.
+- **Hotel Wela** (Sunny Beach): A spring package with all meals and drinks, 35 km from the arena or 35 to 45 minutes by car. It helps to arrange a ride there and back, and advises booking as early as possible.
+- **Obzor Beach Resort** (Obzor): Open for Eurovision week with apartments of one, two and three bedrooms on the beach. It runs transport to selected shows in Burgas for an extra charge.
+- **Kormoran House** (Burgas): Three studios and two rooms by the beach in Kraimorie, 10 km from the centre. It gives a personal offer when you send your dates.
+
 ## Hotels that had a room, by name
 
 Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The first link opens them on these nights, the second a map of what can be booked there today, with prices.
