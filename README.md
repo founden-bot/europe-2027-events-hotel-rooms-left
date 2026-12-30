@@ -158,3 +158,12 @@ When budgeting a 2027 event trip or winter city break, check local municipal hot
 
 - **Interactive 5-language 2027 City Tax & Extras Calculator:** [EN](https://boutiqo.co/europe-hotel-tax-calculator?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027) · [DE](https://boutiqo.co/de/hotelsteuer-rechner?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027) · [FR](https://boutiqo.co/fr/calculateur-taxe-sejour?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027) · [NL](https://boutiqo.co/nl/toeristenbelasting-hotel-rekenhulp?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027) · [ES](https://boutiqo.co/es/calculadora-tasa-turistica?utm_source=github&utm_medium=events-repo&utm_campaign=city-taxes-2027)
 - **January & Valentine's 2027 Boutique City Breaks:** [January 2027 Planner](https://boutiqo.co/january-2027?utm_source=github&utm_medium=events-repo&utm_campaign=january-q1-2027) · [Valentine's Weekend 2027 (Feb 12-15)](https://boutiqo.co/valentines-2027?utm_source=github&utm_medium=events-repo&utm_campaign=january-q1-2027)
+
+## Related Jan to March 2027 European Boutique Hotel Guides
+
+- [Alpine Ski-Train Stopovers (6 Rail Gateways)](https://boutiqo.co/ski-stopovers-2027?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [Italy: Small Hotels That Fit Five in One Room](https://boutiqo.co/family-rooms/italy?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [Paris Independent Boutique Hotels](https://boutiqo.co/cities/paris?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull) & [Geneva](https://boutiqo.co/cities/geneva?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [Valentine's Weekend 2027 (Feb 12-15)](https://boutiqo.co/valentines-2027?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [January 2027 European City Breaks](https://boutiqo.co/january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [Venice Carnival 2027](https://boutiqo.co/events/venice-carnival?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull) | [FOSDEM Brussels](https://boutiqo.co/events/fosdem-brussels?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull) | [Six Nations 2027](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
